@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnbansheeranger.png" width="64" alt="Ranger">
 
-*Map version 1.4*
+*Map version 1.5*
 
 > An archer who hits hardest when she holds her ground.
 
@@ -33,8 +33,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | Q | <img src="images/btnmarksmanship.png" width="24" alt="Aimed Shot"> Aimed Shot | <img src="images/btnscatterrockets.png" width="24" alt="Split Shot"> Split Shot | <img src="images/btngoblinlandmine.png" width="24" alt="Snare Trap"> Snare Trap |
 | W | <img src="images/btnimprovedbows.png" width="24" alt="Deadeye"> Deadeye | <img src="images/btnsearingarrows.png" width="24" alt="Volley"> Volley | <img src="images/btnensnare.png" width="24" alt="Net Volley"> Net Volley |
 | E | <img src="images/btnphaseshift.png" width="24" alt="Roll Back"> Roll Back | <img src="images/btnscout.png" width="24" alt="Fall Back"> Fall Back | <img src="images/btnmagiclariet.png" width="24" alt="Tripwire"> Tripwire |
-| R | <img src="images/btnsentinel.png" width="24" alt="Hunter's Blind"> Hunter's Blind | <img src="images/btnhowlofterror.png" width="24" alt="Keep Away"> Keep Away | <img src="images/btncloudoffog.png" width="24" alt="Smoke Bomb"> Smoke Bomb |
-| T | <img src="images/btntheblackarrow.png" width="24" alt="Killshot"> Killshot | <img src="images/btnclusterrockets.png" width="24" alt="Hail of Arrows"> Hail of Arrows | <img src="images/btnstasistrap.png" width="24" alt="Killing Field"> Killing Field |
+| D | <img src="images/btnsentinel.png" width="24" alt="Hunter's Blind"> Hunter's Blind | <img src="images/btnhowlofterror.png" width="24" alt="Keep Away"> Keep Away | <img src="images/btncloudoffog.png" width="24" alt="Smoke Bomb"> Smoke Bomb |
+| R | <img src="images/btntheblackarrow.png" width="24" alt="Killshot"> Killshot | <img src="images/btnclusterrockets.png" width="24" alt="Hail of Arrows"> Hail of Arrows | <img src="images/btnstasistrap.png" width="24" alt="Killing Field"> Killing Field |
 
 - **Marksman**: line shots, the Deadeye channel and Killshot. Big single hits that love full Focus.
 - **Volley**: arrows at the closest enemies. They only fly at enemies in your attack range; with fewer enemies than arrows, the spare ones are lost. They are attack hits: on-hit effects apply.
@@ -185,7 +185,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Killing Floor**: Enemies inside the triangle take 30% more damage from traps and wires.
   - **Anchor**: The corners of the wires become armed traps.
 
-### R - Defense
+### D - Defense
 
 #### Hunter's Blind
 
@@ -232,7 +232,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Scatter Charges**: Throws 3 smaller bombs around you instead of one.
   - **Trap Cache**: When the smoke fades, every enemy inside gets an armed trap under it.
 
-### T - Ultimate
+### R - Ultimate
 
 #### Killshot
 

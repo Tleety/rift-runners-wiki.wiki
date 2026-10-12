@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnnecromancer.png" width="64" alt="Gravecaller">
 
-*Map version 1.4*
+*Map version 1.5*
 
 > A frail necromancer whose undead fight for him.
 
@@ -33,8 +33,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | Q | <img src="images/btnskeletonwarrior.png" width="24" alt="Raise Skeleton"> Raise Skeleton | <img src="images/btnsoulburn.png" width="24" alt="Reap"> Reap | <img src="images/btnensnare.png" width="24" alt="Flesh Hook"> Flesh Hook |
 | W | <img src="images/btnskeletalorcchampion.png" width="24" alt="Raise Champion"> Raise Champion | <img src="images/btndeathcoil.png" width="24" alt="Soul Volley"> Soul Volley | <img src="images/btnplaguecloud.png" width="24" alt="Bile Burst"> Bile Burst |
 | E | <img src="images/btngraveyard.png" width="24" alt="Grave Step"> Grave Step | <img src="images/btnghost.png" width="24" alt="Wraith Walk"> Wraith Walk | <img src="images/btnmeatapult.png" width="24" alt="Golem Toss"> Golem Toss |
-| R | <img src="images/btnsacrifice.png" width="24" alt="Sacrifice"> Sacrifice | <img src="images/btnspiritlink.png" width="24" alt="Soul Ward"> Soul Ward | <img src="images/btnfleshgolem.png" width="24" alt="Meat Shield"> Meat Shield |
-| T | <img src="images/btnanimatedead.png" width="24" alt="Army of the Dead"> Army of the Dead | <img src="images/btnpossession.png" width="24" alt="Reaper's Form"> Reaper's Form | <img src="images/btncannibalize.png" width="24" alt="Unleashed"> Unleashed |
+| D | <img src="images/btnsacrifice.png" width="24" alt="Sacrifice"> Sacrifice | <img src="images/btnspiritlink.png" width="24" alt="Soul Ward"> Soul Ward | <img src="images/btnfleshgolem.png" width="24" alt="Meat Shield"> Meat Shield |
+| R | <img src="images/btnanimatedead.png" width="24" alt="Army of the Dead"> Army of the Dead | <img src="images/btnpossession.png" width="24" alt="Reaper's Form"> Reaper's Form | <img src="images/btncannibalize.png" width="24" alt="Unleashed"> Unleashed |
 
 - **Legion**: an army of skeletons, a champion and the Army of the Dead. Its paths change what rises (archers, grunts, abominations, frost wyrms, crypt fiends, grave knights).
 - **Reaper**: once you know a Reaper skill, every free Soul slot holds a **wisp** that circles you and zaps the nearest enemy every 2 seconds. A wisp a Reaper skill uses flies back to you from where it was used (1.5 seconds). Raising a minion takes over the Souls it needs, wisps included.
@@ -194,7 +194,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Shoulder Ride**: You can't be hurt for 3 seconds after you land.
   - **Crushing Leap**: The golem's landing hits as hard as yours.
 
-### R - Defense
+### D - Defense
 
 #### Sacrifice
 
@@ -241,7 +241,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Thick Hide**: While taunting it takes 40% less damage.
   - **Payback**: When it ends the golem slams back for 50% of the damage it took.
 
-### T - Ultimate
+### R - Ultimate
 
 #### Army of the Dead
 

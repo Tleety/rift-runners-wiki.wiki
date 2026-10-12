@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnarthas.png" width="64" alt="Blood Knight">
 
-*Map version 1.4*
+*Map version 1.5*
 
 > A death-sworn knight who fights on the brink.
 
@@ -34,8 +34,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | Q | <img src="images/btnvampiricaura.png" width="24" alt="Leeching Strike"> Leeching Strike | <img src="images/btncriticalstrike.png" width="24" alt="Rending Strike"> Rending Strike | <img src="images/btnhowlofterror.png" width="24" alt="Reckless Swing"> Reckless Swing |
 | W | <img src="images/btnfrostmourne.png" width="24" alt="Crimson Slam"> Crimson Slam | <img src="images/btnsacrifice.png" width="24" alt="Exsanguinate"> Exsanguinate | <img src="images/btnunholyfrenzy.png" width="24" alt="Blood Price"> Blood Price |
 | E | <img src="images/btnstampede.png" width="24" alt="Sanguine Leap"> Sanguine Leap | <img src="images/btnshadowstrike.png" width="24" alt="Hunter's Lunge"> Hunter's Lunge | Sanguine Charge, Hunter's Lunge |
-| R | <img src="images/btnantimagicshell.png" width="24" alt="Crimson Ward"> Crimson Ward | <img src="images/btnspikedbarricades.png" width="24" alt="Thorned Blood"> Thorned Blood | <img src="images/btnunholyarmor.png" width="24" alt="Iron Pact"> Iron Pact |
-| T | <img src="images/btndarkritual.png" width="24" alt="Bloodbath"> Bloodbath | <img src="images/btndeathanddecay.png" width="24" alt="Crimson Tide"> Crimson Tide | <img src="images/btnavatar.png" width="24" alt="Undying Rage"> Undying Rage |
+| D | <img src="images/btnantimagicshell.png" width="24" alt="Crimson Ward"> Crimson Ward | <img src="images/btnspikedbarricades.png" width="24" alt="Thorned Blood"> Thorned Blood | <img src="images/btnunholyarmor.png" width="24" alt="Iron Pact"> Iron Pact |
+| R | <img src="images/btndarkritual.png" width="24" alt="Bloodbath"> Bloodbath | <img src="images/btndeathanddecay.png" width="24" alt="Crimson Tide"> Crimson Tide | <img src="images/btnavatar.png" width="24" alt="Undying Rage"> Undying Rage |
 
 - **Leech**: heal off your damage, and turn overhealing into shields.
 - **Bleed**: stack bleeds, then burst or spread them.
@@ -186,7 +186,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Shadowstep**: You can't be hurt for 1 second after the lunge.
   - **Rending Lunge**: Adds 3 bleed stacks instead of 1.
 
-### R - Defense
+### D - Defense
 
 #### Iron Pact
 
@@ -233,7 +233,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Spiteful**: The stacks an attacker gains also go to the nearest other enemy within 300.
   - **Clot**: You also take 20% less damage from enemies that aren't bleeding.
 
-### T - Ultimate
+### R - Ultimate
 
 #### Undying Rage
 

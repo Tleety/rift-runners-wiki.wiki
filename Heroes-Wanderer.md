@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnheroblademaster.png" width="64" alt="Wanderer">
 
-*Map version 1.4*
+*Map version 1.5*
 
 > A swift blademaster who fights on the move.
 
@@ -33,8 +33,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | Q | <img src="images/btncriticalstrike.png" width="24" alt="Gale Slash"> Gale Slash | <img src="images/btnfanofknives.png" width="24" alt="Throwing Knife"> Throwing Knife | <img src="images/btnshadowstrike.png" width="24" alt="Shadow Strike"> Shadow Strike |
 | W | <img src="images/btntornado.png" width="24" alt="Tempest Strike"> Tempest Strike | <img src="images/btnupgrademoonglaive.png" width="24" alt="Recall"> Recall | <img src="images/btnmirrorimage.png" width="24" alt="Echo Blade"> Echo Blade |
 | E | <img src="images/btnwindwalkon.png" width="24" alt="Slipstream"> Slipstream | <img src="images/btnblink.png" width="24" alt="Blade Step"> Blade Step | <img src="images/btninvisibility.png" width="24" alt="Shadow Step"> Shadow Step |
-| R | <img src="images/btnevasion.png" width="24" alt="Tailwind Guard"> Tailwind Guard | <img src="images/btndefend.png" width="24" alt="Blade Ward"> Blade Ward | <img src="images/btnetherealformon.png" width="24" alt="Switch"> Switch |
-| T | <img src="images/btncyclone.png" width="24" alt="Hurricane Run"> Hurricane Run | <img src="images/btnstarfall.png" width="24" alt="Steel Rain"> Steel Rain | <img src="images/btnomnislash.png" width="24" alt="Thousand Roads"> Thousand Roads |
+| D | <img src="images/btnevasion.png" width="24" alt="Tailwind Guard"> Tailwind Guard | <img src="images/btndefend.png" width="24" alt="Blade Ward"> Blade Ward | <img src="images/btnetherealformon.png" width="24" alt="Switch"> Switch |
+| R | <img src="images/btncyclone.png" width="24" alt="Hurricane Run"> Hurricane Run | <img src="images/btnstarfall.png" width="24" alt="Steel Rain"> Steel Rain | <img src="images/btnomnislash.png" width="24" alt="Thousand Roads"> Thousand Roads |
 
 - **Windrunner**: damage that grows with Momentum. Keep moving and cash it in.
 - **Blademaster**: thrown **blades** stick in an enemy or the ground for 8 seconds, with no limit on how many are out. Momentum throws them farther. Recall and Blade Step use them.
@@ -185,7 +185,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Vanish**: You are invisible for 2 seconds after stepping.
   - **Behind You**: Stepping next to an enemy puts you behind it with a slash.
 
-### R - Defense
+### D - Defense
 
 #### Tailwind Guard
 
@@ -232,7 +232,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Fade Back**: You can cast it again within 3 seconds for free.
   - **Regroup**: All your afterimages move next to you after the swap.
 
-### T - Ultimate
+### R - Ultimate
 
 #### Hurricane Run
 

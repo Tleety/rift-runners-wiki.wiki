@@ -1,6 +1,6 @@
 # Relics
 
-*Map version 1.4*
+*Map version 1.5*
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
@@ -58,9 +58,9 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btnpotiongreensmall.png" width="32" alt="Apothecary's Satchel"> **Apothecary's Satchel** | Your tonics last 2 more rooms, and your potions heal 50% more. | All |
 | <img src="images/btnthunderclap.png" width="32" alt="Overture"> **Overture** | Every regular spell you cast takes 1 second off your ultimate's cooldown. | All |
 | <img src="images/btndivineintervention.png" width="32" alt="Afterglow"> **Afterglow** | After you cast your ultimate, the next 3 regular spells you cast have 50% shorter cooldowns. | All |
-| <img src="images/btnwarstomp.png" width="32" alt="Bulwark Sigil"> **Bulwark Sigil** | Your defensive skill (R) also releases a nova that knocks enemies within 350 back and deals 20 damage per hero level. | All |
-| <img src="images/btnmagicimmunity.png" width="32" alt="Counterstance"> **Counterstance** | For 3 seconds after you use your defensive skill (R), damage you take is stored (up to 50% of your max life). Your next skill hit deals it on top. | All |
-| <img src="images/btndevotion.png" width="32" alt="Aegis Link"> **Aegis Link** | Your defensive skill (R) also shields the nearest ally within 900 (yourself if none) for 15% of their max life for 6 seconds. | All |
+| <img src="images/btnwarstomp.png" width="32" alt="Bulwark Sigil"> **Bulwark Sigil** | Your defensive skill (D) also releases a nova that knocks enemies within 350 back and deals 20 damage per hero level. | All |
+| <img src="images/btnmagicimmunity.png" width="32" alt="Counterstance"> **Counterstance** | For 3 seconds after you use your defensive skill (D), damage you take is stored (up to 50% of your max life). Your next skill hit deals it on top. | All |
+| <img src="images/btndevotion.png" width="32" alt="Aegis Link"> **Aegis Link** | Your defensive skill (D) also shields the nearest ally within 900 (yourself if none) for 15% of their max life for 6 seconds. | All |
 
 ## Co-op
 
@@ -85,6 +85,7 @@ Only offered to the [Wanderer](Heroes-Wanderer).
 | <img src="images/btnrelicafterimagesandals.png" width="32" alt="Afterimage Sandals"> **Afterimage Sandals** | Shadow Dancer | Every movement skill leaves an afterimage where it started (Shadow Step one more where it lands). |
 | <img src="images/btnorboflightning.png" width="32" alt="Tempest Heart"> **Tempest Heart** *(locked)* | Windrunner | Every time your Momentum fills up, a gust flies at the nearest enemy for 3x your attack damage. |
 | <img src="images/btnsteelmelee.png" width="32" alt="Bandolier"> **Bandolier** | Blademaster | Your blades stay 2x as long. |
+| <img src="images/btnvorpalblades.png" width="32" alt="Paired Knives"> **Paired Knives** | Blademaster | Every blade you stick, from any skill, comes with a second one beside it (in the same enemy, or next to it on the ground). |
 | <img src="images/btnrelictwinblades.png" width="32" alt="Circling Blade"> **Circling Blade** | Blademaster | A blade always circles you, hitting each enemy it passes once per turn for 60% of Throwing Knife's damage. Recall throws it too. |
 | <img src="images/btngem.png" width="32" alt="Lodestone"> **Lodestone** | Blademaster | Every blade Recall brings back takes 0.5 second off all your cooldowns. |
 | <img src="images/btnrelicmirrorpath.png" width="32" alt="Mirror Path"> **Mirror Path** *(locked)* | Shadow Dancer | An afterimage that fades dashes to the nearest enemy and bursts, dealing 1.5x your attack damage to every enemy within 250. |

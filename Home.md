@@ -1,6 +1,6 @@
 # Rift Runners Wiki
 
-*Map version 1.4*
+*Map version 1.5*
 
 **Rift Runners** is a co-op roguelite custom map for **Warcraft III: Reforged**, for **1 to 6 players**.
 Pick a hero, fight through the rifts room by room, choose your path through portals, and build your hero up with new skills,
@@ -21,7 +21,7 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 
 ## Quick start
 
-- Your skills are on **Q W E R T**: light, heavy, movement, defense, ultimate. Heroes have no mana; only cooldowns limit you.
+- Your skills are on **Q W E D R**: light (Q), heavy (W), movement (E), defense (D), ultimate (R). Heroes have no mana; only cooldowns limit you.
 - Every slot offers a skill from each of your hero's three **builds**. Sticking to one build unlocks its relics.
 - Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus): it is the key to every hero.
 - Read the portal labels. **Elite** rooms are harder but give their reward twice.
@@ -52,4 +52,4 @@ New players: start with the **Wanderer** (fast melee) or the **Ranger** (stand s
 - **Players:** 1-6, all on one team. Enemy numbers and life grow with every extra hero.
 - **Saving:** your Shards and unlocks are saved on your computer in
   `Documents\Warcraft III\CustomMapData\roguelite\profile.pld`. Every player has their own.
-- **Version:** this wiki describes map version 1.4. Numbers may change in later versions.
+- **Version:** this wiki describes map version 1.5. Numbers may change in later versions.

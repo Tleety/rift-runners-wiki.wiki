@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnjaina.png" width="64" alt="Frostfire Magus">
 
-*Map version 1.4*
+*Map version 1.5*
 
 > A caster who juggles fire and ice.
 
@@ -39,8 +39,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | Q | <img src="images/btnfireball.png" width="24" alt="Fire Bolt"> Fire Bolt | <img src="images/btnfrostboltshard.png" width="24" alt="Ice Shard"> Ice Shard | <img src="images/btnfireball.png" width="24" alt="Flicker Bolt"> Flicker Bolt |
 | W | <img src="images/btnflamecombustion.png" width="24" alt="Combustion"> Combustion | <img src="images/btnfrozenexplode.png" width="24" alt="Frost Nova"> Frost Nova | <img src="images/btncloudoffog.png" width="24" alt="Vent"> Vent |
 | E | <img src="images/btnwalloffire.png" width="24" alt="Flame Dash"> Flame Dash | <img src="images/btnbreathoffrost.png" width="24" alt="Ice Slide"> Ice Slide | <img src="images/btnblink.png" width="24" alt="Blink"> Blink |
-| R | <img src="images/btnimmolationon.png" width="24" alt="Cauterize"> Cauterize | <img src="images/btnfrozenshield.png" width="24" alt="Glacial Barrier"> Glacial Barrier | <img src="images/btnneutralmanashield.png" width="24" alt="Thermal Ward"> Thermal Ward |
-| T | <img src="images/btnfrostfire.png" width="24" alt="Cataclysm"> Cataclysm | <img src="images/btnfreezingbreath.png" width="24" alt="Absolute Zero"> Absolute Zero | <img src="images/btnfrostfirenova.png" width="24" alt="Absolute"> Absolute |
+| D | <img src="images/btnimmolationon.png" width="24" alt="Cauterize"> Cauterize | <img src="images/btnfrozenshield.png" width="24" alt="Glacial Barrier"> Glacial Barrier | <img src="images/btnneutralmanashield.png" width="24" alt="Thermal Ward"> Thermal Ward |
+| R | <img src="images/btnfrostfire.png" width="24" alt="Cataclysm"> Cataclysm | <img src="images/btnfreezingbreath.png" width="24" alt="Absolute Zero"> Absolute Zero | <img src="images/btnfrostfirenova.png" width="24" alt="Absolute"> Absolute |
 
 - **Fire**: big hits and burning ground, powered by Heat. Watch the overheat.
 - **Frost**: Chill, freezes and Frostbite damage on chilled and frozen enemies.
@@ -191,7 +191,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Third Charge**: 3 charges.
   - **Blink Strike**: Enemies within 200 of where you leave and land take damage.
 
-### R - Defense
+### D - Defense
 
 #### Cauterize
 
@@ -238,7 +238,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Steady Hands**: While warded you can't overheat or freeze.
   - **Long Ward**: The ward lasts twice as long.
 
-### T - Ultimate
+### R - Ultimate
 
 #### Cataclysm
 

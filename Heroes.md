@@ -1,6 +1,6 @@
 # Heroes
 
-*Map version 1.4*
+*Map version 1.5*
 
 Five heroes, each with their own resource, an innate passive and three builds. Pick one at the start of every run from
 3 random cards (only unlocked heroes are offered). In co-op every player gets a different hero while there are enough to go round.
@@ -18,11 +18,11 @@ Locked heroes are bought in the [Shard Shop](Shard-Shop).
 ## How skills work
 
 - **No mana.** Heroes have no mana; skills are only limited by their cooldowns (and, for the Blood Knight, life costs).
-- **Five slots.** Skills sit on **Q** (light), **W** (heavy), **E** (movement), **R** (defense) and **T** (ultimate). Each slot holds one skill.
+- **Five slots.** Skills sit on **Q** (light), **W** (heavy), **E** (movement), **D** (defense) and **R** (ultimate). Each slot holds one skill.
 - **Three builds.** Every slot offers one skill of each of the hero's three builds. Mix freely, but many hero relics need
   "a skill of" one build before they are offered, and the builds are designed to work together.
 - **Learning.** You start with your innate and one free New Ability pick. More skills come from New Ability rewards
-  (pick 1 of 3 unlearned skills for empty slots). The ultimate is only offered once Q, W, E and R are filled.
+  (pick 1 of 3 unlearned skills for empty slots). The ultimate is only offered once Q, W, E and D are filled.
 - **Upgrading.** Upgrade Ability rewards and the Shop raise a skill one level at a time. Regular skills have 10 levels, ultimates 3.
   Ultimates can only be upgraded with the Shop's skill upgrade, never by Upgrade Ability rewards.
   Maxing everything in one run is not expected: pick what your build needs.

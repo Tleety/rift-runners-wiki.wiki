@@ -1,6 +1,6 @@
 # Shards and the Shard Shop
 
-*Map version 1.4*
+*Map version 1.5*
 
 **Shards** are the currency you keep between runs and between games. They show in the resource bar in place of lumber,
 and on the hero pick screen.
@@ -52,8 +52,8 @@ These buff whatever skill your hero has in that slot, for every hero.
 | <img src="images/btnglove.png" width="32" alt="Practiced Hand"> **Practiced Hand** (Q) | Every cast of your light skill starts a cooldown 5% / 10% / 15% shorter. | 3 | 5 / 65 / 125 | 195 |
 | <img src="images/btnstormbolt.png" width="32" alt="Encore"> **Encore** (W) | Your heavy skill gets a spare charge: when a cast puts it on cooldown and the spare is ready, the spare is used and the skill is ready again at once. The spare comes back after 4 / 3 / 2 times the skill's cooldown. | 3 | 5 / 95 / 185 | 285 |
 | <img src="images/btnbootsofspeed.png" width="32" alt="Flowing Step"> **Flowing Step** (E) | Casting your movement skill takes 0.5 / 1 / 1.5 seconds off the cooldowns of your light, heavy and defense skills. | 3 | 5 / 65 / 125 | 195 |
-| <img src="images/btndefend.png" width="32" alt="Steadfast"> **Steadfast** (R) | Casting your defense skill heals 4% / 8% / 12% of your max life. | 3 | 5 / 65 / 125 | 195 |
-| <img src="images/btnavatar.png" width="32" alt="Crescendo"> **Crescendo** (T) | Casting your ultimate ends the cooldowns of your light and heavy skills (rank 1), and of your movement and defense skills too (rank 2). | 2 | 5 / 125 | 130 |
+| <img src="images/btndefend.png" width="32" alt="Steadfast"> **Steadfast** (D) | Casting your defense skill heals 4% / 8% / 12% of your max life. | 3 | 5 / 65 / 125 | 195 |
+| <img src="images/btnavatar.png" width="32" alt="Crescendo"> **Crescendo** (R) | Casting your ultimate ends the cooldowns of your light and heavy skills (rank 1), and of your movement and defense skills too (rank 2). | 2 | 5 / 125 | 130 |
 
 ### Heroes
 

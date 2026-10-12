@@ -1,6 +1,6 @@
 # Runs and Rooms
 
-*Map version 1.4*
+*Map version 1.5*
 
 ## A run
 
@@ -47,8 +47,8 @@ After a clear, portals appear at the north end of the arena. Each is labelled wi
 
 ### Skills, levels and paths
 
-- Skills sit on **Q W E R T**: light, heavy, movement, defense and ultimate. Each slot holds one skill, picked from the hero's three builds.
-- The ultimate (T) is only offered once Q, W, E and R are all filled.
+- Skills sit on **Q W E D R**: light (Q), heavy (W), movement (E), defense (D) and ultimate (R). Each slot holds one skill, picked from the hero's three builds.
+- The ultimate (R) is only offered once Q, W, E and D are all filled.
 - Regular skills have 10 levels, ultimates 3. At skill level 3 and 6 (ultimates: 2 and 3) an upgrade asks you to pick one of two **upgrade paths** instead of raising numbers; the second pick is one of the two branches under your first.
 - Upgrade cards show every number that changes as old » new.
 - Hero levels come only from clears (Combat +1, Elite +2, Miniboss +2) and only raise stats. Skills come only from rewards.
