@@ -142,19 +142,19 @@ Creeps: lava spawns (they split), voidwalkers, red dragon whelps and drakes, sat
 
 - **Flame Breath:** a fire sweep across a marked cone in front of him.
 - **Tail Swipe:** if you stand behind him, a wide swipe with a knockback.
-- **Fireball Volley:** five marked spots around the target that leave burning ground for 6 seconds.
+- **Fireball Volley:** seven marked spots around the target that leave burning ground for 6 seconds.
 
 **Phase 2**
 
-- **Takes Wing:** at once, then every 30 seconds. He rises out of reach (he can't be hurt), strafes three lines of fire across the arena and drops a meteor on every hero.
+- **Takes Wing:** at once, then every 25 seconds. He rises out of reach (he can't be hurt), strafes three lines of fire across the arena and drops a meteor on every hero.
   After 8 seconds he lands on a marked spot and is **staggered for 2 seconds**.
 
 **Phase 3**
 
-- **Molten Floor:** lava creeps in from the edges over 15 seconds to a safe square.
+- **Molten Floor:** lava creeps in from the edges over 12 seconds to a safe square.
 - **Basalt rocks** rise as cover.
-- **Inferno:** a long channel ending in a huge nova. **Only cover behind a rock or wall saves you.** He is staggered afterwards.
-- **Whelps:** every 20 seconds three whelps hatch and run to him. Each one that arrives makes him hit 15% harder (up to 5 times). Kill them first.
+- **Inferno:** a channel, then **two waves of fire roll outward** from him across the whole arena. **Only cover behind a rock or wall saves you**: stay behind it until both waves have passed. He is staggered as they go out.
+- **Whelps:** every 16 seconds four whelps hatch and run to him. Each one that arrives makes him hit 15% harder (up to 5 times). Kill them first.
 - *Second loop:* whelps from phase 1.
 
 *Tips:* stay out of the cone and away from his tail; the side is safest. When the status line says "Inferno! Get behind a rock!", do exactly that.
