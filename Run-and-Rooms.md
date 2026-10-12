@@ -28,6 +28,8 @@ tougher enemies and bosses that bring their later moves sooner. See [Bosses](Bos
 
 After the boss, two portals lead to room 1 of the next floor.
 
+The **floor map** at the top of the screen shows the floor: a dot per room, big circles for the miniboss and the boss. Cleared rooms fill in gold and a ring marks the room you are in. It hides during miniboss and boss fights.
+
 ## Portals and rewards
 
 After a clear, portals appear at the north end of the arena. Each is labelled with the **reward** you get when you

@@ -187,8 +187,8 @@ Only offered to the [Ranger](Heroes-Ranger).
 | Relic | Needs | Effect |
 |---|---|---|
 | <img src="images/btnultravision.png" width="32" alt="Hawkeye Lens"> **Hawkeye Lens** | Marksman | Your attacks and skills deal +4% damage for every 100 the target is farther than 300, up to +40%. |
-| <img src="images/btnsearingarrows.png" width="32" alt="Hollow Point"> **Hollow Point** | Marksman | Enemies your Aimed Shot kills explode, hitting enemies within 200 for 50% of the shot's damage. |
-| <img src="images/btndeathcoil.png" width="32" alt="Last Breath"> **Last Breath** | Marksman | Every enemy you kill takes 4 seconds off Killshot's cooldown. |
+| <img src="images/btnsearingarrows.png" width="32" alt="Hollow Point"> **Hollow Point** | Aimed Shot | Enemies it kills explode, hitting enemies within 200 for 50% of the shot's damage. |
+| <img src="images/btndeathcoil.png" width="32" alt="Last Breath"> **Last Breath** | Killshot | Every enemy you kill takes 4 seconds off Killshot's cooldown. |
 | <img src="images/btnstrengthofthemoon.png" width="32" alt="Steady Hand"> **Steady Hand** | Marksman | The first second of walking doesn't drain your Focus. |
 | <img src="images/btnimprovedbows.png" width="32" alt="Overdraw"> **Overdraw** | <img src="images/btnsearingarrows.png" width="24" alt="Volley"> Volley | When fewer enemies are in range than you have arrows, the spare arrows go round the closest enemies again instead of being lost. |
 | <img src="images/btnarcher.png" width="32" alt="Quiver of Plenty"> **Quiver of Plenty** | <img src="images/btnsearingarrows.png" width="24" alt="Volley"> Volley | Every effect that shoots the closest enemies (your Focus arrows too) shoots one more. |
@@ -198,7 +198,7 @@ Only offered to the [Ranger](Heroes-Ranger).
 | <img src="images/btndemolish.png" width="32" alt="Hair Trigger"> **Hair Trigger** | Trapper | Your traps arm at once, and Snare Trap holds 1 more charge. |
 | <img src="images/btnweb.png" width="32" alt="Chain Snare"> **Chain Snare** | Trapper | A trap going off sets off your other traps within 300 on the enemies nearest them. |
 | <img src="images/btnmoonstone.png" width="32" alt="Lure"> **Lure** | Trapper | Your armed traps pull enemies within 250 toward them once a second. |
-| <img src="images/btnspikedbarricades.png" width="32" alt="Razor Wire"> **Razor Wire** | Trapper | Tripwire's wires last twice as long and hit twice. |
+| <img src="images/btnspikedbarricades.png" width="32" alt="Razor Wire"> **Razor Wire** | Tripwire | Its wires last twice as long and hit twice. |
 | <img src="images/btnbootsofspeed.png" width="32" alt="Stalker's Boots"> **Stalker's Boots** | - | Walking drains your Focus 50% slower. |
 | <img src="images/btncoldarrows.png" width="32" alt="Twin String"> **Twin String** | - | At full Focus your auto attack fires a second arrow at its target. |
 
