@@ -26,6 +26,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 - Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus): it is the key to every hero.
 - Read the portal labels. **Elite** rooms are harder but give their reward twice.
 - Relics show at the top left; hover them. Consumables go in your six item slots, one per slot.
+- A skill, relic or consumable choice can be put away with its **Hide** button (top left) to see the game; the
+  **Show** button under your relics brings it back. Nothing is picked while it is hidden.
 - In co-op, stand on a portal to vote for it. A fallen ally lies in a green circle: stand in it to revive them.
 - The in-game quest log (**F9**) has a short guide.
 
