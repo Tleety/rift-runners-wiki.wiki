@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnbansheeranger.png" width="64" alt="Ranger">
 
-*Map version 1.0*
+*Map version 1.1*
 
 > An archer who hits hardest when she holds her ground.
 

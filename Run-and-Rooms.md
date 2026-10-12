@@ -1,6 +1,6 @@
 # Runs and Rooms
 
-*Map version 1.0*
+*Map version 1.1*
 
 ## A run
 
