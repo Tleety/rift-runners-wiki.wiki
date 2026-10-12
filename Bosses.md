@@ -52,7 +52,7 @@ Creeps: timber and dire wolves, forest and giant spiders, furbolgs, forest troll
 
 - **Maul Combo:** when you are close, three cone swipes; the last one is bigger, wider and knocks you back. He is then **staggered for 1.2 seconds**.
 - **Charge:** a long marked line. If he slams into a rock, a tree or the arena edge, he is **staggered for 3 seconds**.
-- **Ground Pound:** two shockwave rings roll out from him. Each ring has a **gap**: step through it.
+- **Ground Pound** *(Hard Mode, and from floor 4 on)*: two shockwave rings roll out from him. Each ring has a **gap**: step through it.
 
 **Phase 2**
 
