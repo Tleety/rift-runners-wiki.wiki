@@ -2,6 +2,8 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 # Gravecaller
 
+<img src="images/btnnecromancer.png" width="64" alt="Gravecaller">
+
 *Map version 1.0*
 
 > A frail necromancer whose undead fight for him.
@@ -19,7 +21,7 @@ Every skill raises his **Soul** cap; minions hold Souls while they live. Every s
 
 **Souls**: every skill you learn raises your Soul cap by 1, and by 1 more at skill levels 4 and 8 (ultimates: 1 per level). Every minion holds Souls while it lives and frees them when it dies. Raising a minion when your Souls are full sacrifices your cheapest minions to make room. Your minions fight on their own: they stay near you, go after whatever hits you, and otherwise attack the nearest enemy. The Soul bar shows a portrait block per minion, as wide as its Soul cost.
 
-**Soul Harvest** (innate): every enemy that dies within 800 of you heals your minions for 4% of their max life and brings one of your wisps that is away straight back.
+<img src="images/btnsoulgem.png" width="32" alt="Soul Harvest"> **Soul Harvest** (innate): every enemy that dies within 800 of you heals your minions for 4% of their max life and brings one of your wisps that is away straight back.
 
 ## Builds
 
@@ -28,11 +30,11 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 | Slot | Legion | Reaper | Golem |
 |---|---|---|---|
-| Q | Raise Skeleton | Reap | Flesh Hook |
-| W | Raise Champion | Soul Volley | Bile Burst |
-| E | Grave Step | Wraith Walk | Golem Toss |
-| R | Sacrifice | Soul Ward | Meat Shield |
-| T | Army of the Dead | Reaper's Form | Unleashed |
+| Q | <img src="images/btnskeletonwarrior.png" width="24" alt="Raise Skeleton"> Raise Skeleton | <img src="images/btnsoulburn.png" width="24" alt="Reap"> Reap | <img src="images/btnensnare.png" width="24" alt="Flesh Hook"> Flesh Hook |
+| W | <img src="images/btnskeletalorcchampion.png" width="24" alt="Raise Champion"> Raise Champion | <img src="images/btndeathcoil.png" width="24" alt="Soul Volley"> Soul Volley | <img src="images/btnplaguecloud.png" width="24" alt="Bile Burst"> Bile Burst |
+| E | <img src="images/btngraveyard.png" width="24" alt="Grave Step"> Grave Step | <img src="images/btnghost.png" width="24" alt="Wraith Walk"> Wraith Walk | <img src="images/btnmeatapult.png" width="24" alt="Golem Toss"> Golem Toss |
+| R | <img src="images/btnsacrifice.png" width="24" alt="Sacrifice"> Sacrifice | <img src="images/btnspiritlink.png" width="24" alt="Soul Ward"> Soul Ward | <img src="images/btnfleshgolem.png" width="24" alt="Meat Shield"> Meat Shield |
+| T | <img src="images/btnanimatedead.png" width="24" alt="Army of the Dead"> Army of the Dead | <img src="images/btnpossession.png" width="24" alt="Reaper's Form"> Reaper's Form | <img src="images/btncannibalize.png" width="24" alt="Unleashed"> Unleashed |
 
 - **Legion**: an army of skeletons, a champion and the Army of the Dead. Its paths change what rises (archers, grunts, abominations, frost wyrms, crypt fiends, grave knights).
 - **Reaper**: once you know a Reaper skill, every free Soul slot holds a **wisp** that circles you and zaps the nearest enemy every 2 seconds. A wisp a Reaper skill uses flies back to you from where it was used (1.5 seconds). Raising a minion takes over the Souls it needs, wisps included.
@@ -55,7 +57,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 #### Raise Skeleton
 
-*Legion · cooldown 5.5→4.72 s*
+<img src="images/btnskeletonwarrior.png" width="40" alt="Raise Skeleton"> *Legion · cooldown 5.5→4.72 s*
 
 Raise a Skeleton Warrior that holds 1 Soul. With no Souls free it rises anyway, for 12 seconds. 310→800 life, 17→44 damage.
 
@@ -70,7 +72,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Reap
 
-*Reaper · cooldown 2.85→2.62 s*
+<img src="images/btnsoulburn.png" width="40" alt="Reap"> *Reaper · cooldown 2.85→2.62 s*
 
 Swing a scythe toward the target point, dealing 50→130 damage to enemies within 300 in front of you. Each of your wisps then zaps one of the enemies hit.
 
@@ -85,7 +87,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Flesh Hook
 
-*Golem · cooldown 5.7→5.23 s*
+<img src="images/btnensnare.png" width="40" alt="Flesh Hook"> *Golem · cooldown 5.7→5.23 s*
 
 Throw a hook that deals 37→99 damage and drags the enemy to your golem, which hits it at once. Bosses and minibosses aren't dragged.
 
@@ -102,7 +104,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Raise Champion
 
-*Legion · cooldown 11.25→10.08 s*
+<img src="images/btnskeletalorcchampion.png" width="40" alt="Raise Champion"> *Legion · cooldown 11.25→10.08 s*
 
 Raise a Skeletal Champion that holds 3 Souls. When your Souls are full, your cheapest minions are sacrificed to make room. 960→2426 life, 43→112 damage.
 
@@ -117,7 +119,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Soul Volley
 
-*Reaper · cooldown 6.6→5.98 s*
+<img src="images/btndeathcoil.png" width="40" alt="Soul Volley"> *Reaper · cooldown 6.6→5.98 s*
 
 Fire every wisp you have at an enemy. Each deals 32→85 damage, then flies back to you.
 
@@ -132,7 +134,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Bile Burst
 
-*Golem · cooldown 7.5→6.72 s*
+<img src="images/btnplaguecloud.png" width="40" alt="Bile Burst"> *Golem · cooldown 7.5→6.72 s*
 
 Your golem spews bile toward the target point. Enemies in the cone rot for 90→243 damage over 4 seconds.
 
@@ -149,7 +151,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Grave Step
 
-*Legion · cooldown 10.5→9.72 s*
+<img src="images/btngraveyard.png" width="40" alt="Grave Step"> *Legion · cooldown 10.5→9.72 s*
 
 Sink into the ground and rise up to 650 away. A Bone Effigy left where you stood draws enemies within 650 for 2 seconds. Your minions stay and fight.
 
@@ -164,7 +166,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Wraith Walk
 
-*Reaper · cooldown 8.5→7.72 s*
+<img src="images/btnghost.png" width="40" alt="Wraith Walk"> *Reaper · cooldown 8.5→7.72 s*
 
 Dash up to 600 as a ghost, passing through enemies. Each enemy you pass takes 45→121 damage.
 
@@ -179,7 +181,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Golem Toss
 
-*Golem · cooldown 9.5→8.72 s*
+<img src="images/btnmeatapult.png" width="40" alt="Golem Toss"> *Golem · cooldown 9.5→8.72 s*
 
 Get thrown up to 700 away and land with a shockwave that deals 53→144 damage to enemies within 260.
 
@@ -196,7 +198,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Sacrifice
 
-*Legion · cooldown 13.25→12.08 s*
+<img src="images/btnsacrifice.png" width="40" alt="Sacrifice"> *Legion · cooldown 13.25→12.08 s*
 
 Eat your nearest minion within 700 for a shield of 90→188% of its life for 8 seconds. Its Souls are freed.
 
@@ -211,7 +213,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Soul Ward
 
-*Reaper · cooldown 14.25→13.08 s*
+<img src="images/btnspiritlink.png" width="40" alt="Soul Ward"> *Reaper · cooldown 14.25→13.08 s*
 
 For 8 seconds, each hit you take is blocked by one of your wisps, which then flies back to you.
 
@@ -226,7 +228,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Meat Shield
 
-*Golem · cooldown 14.25→13.08 s*
+<img src="images/btnfleshgolem.png" width="40" alt="Meat Shield"> *Golem · cooldown 14.25→13.08 s*
 
 For 5 seconds, damage you take goes to your golem instead. The golem heals 14→30% of its max life.
 
@@ -243,7 +245,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Army of the Dead
 
-*Legion · cooldown 65 s*
+<img src="images/btnanimatedead.png" width="40" alt="Army of the Dead"> *Legion · cooldown 65 s*
 
 Raise an army of 6 ghouls for 15 seconds. They hold no Souls. 260 life, 17 damage.
 
@@ -258,7 +260,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Reaper's Form
 
-*Reaper · cooldown 70 s*
+<img src="images/btnpossession.png" width="40" alt="Reaper's Form"> *Reaper · cooldown 70 s*
 
 Become a reaper for 12 seconds: you hold an extra wisp per Soul of your cap, and your wisps zap 2x as fast.
 
@@ -273,7 +275,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Unleashed
 
-*Golem · cooldown 65 s*
+<img src="images/btncannibalize.png" width="40" alt="Unleashed"> *Golem · cooldown 65 s*
 
 Your golem grows huge for 12 seconds: it heals 30% of its life, deals +50% damage and attacks 60% faster. A dead golem rises for it.
 

@@ -2,6 +2,8 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 # Blood Knight
 
+<img src="images/btnarthas.png" width="64" alt="Blood Knight">
+
 *Map version 1.0*
 
 > A death-sworn knight who fights on the brink.
@@ -17,7 +19,7 @@ His skills cost **life**. The more life he is missing, the harder he hits (**Blo
 
 ## Resource and innate
 
-**Bloodrage** (innate): the more life you are missing, the harder you hit: up to +60% damage near death. Your attacks heal you for 5% of their damage, rising to 25% near death.
+<img src="images/pasbtnvampiricaura.png" width="32" alt="Bloodrage"> **Bloodrage** (innate): the more life you are missing, the harder you hit: up to +60% damage near death. Your attacks heal you for 5% of their damage, rising to 25% near death.
 
 - **Life costs**: most of the Blood Knight's skills cost a share of his max life (shown on each skill). A cost never takes your last point of life.
 - **Bleeds**: stack up to 5 times on an enemy (relics such as Crimson Reservoir raise the cap); each stack deals 10 damage per second, whatever applied it, and every new stack resets the bleed to 5 seconds. Bleed damage heals you for 15% of it.
@@ -29,11 +31,11 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 | Slot | Leech | Bleed | Low Life |
 |---|---|---|---|
-| Q | Leeching Strike | Rending Strike | Reckless Swing |
-| W | Crimson Slam | Exsanguinate | Blood Price |
-| E | Sanguine Leap | Hunter's Lunge | Sanguine Charge, Hunter's Lunge |
-| R | Crimson Ward | Thorned Blood | Iron Pact |
-| T | Bloodbath | Crimson Tide | Undying Rage |
+| Q | <img src="images/btnvampiricaura.png" width="24" alt="Leeching Strike"> Leeching Strike | <img src="images/btncriticalstrike.png" width="24" alt="Rending Strike"> Rending Strike | <img src="images/btnhowlofterror.png" width="24" alt="Reckless Swing"> Reckless Swing |
+| W | <img src="images/btnfrostmourne.png" width="24" alt="Crimson Slam"> Crimson Slam | <img src="images/btnsacrifice.png" width="24" alt="Exsanguinate"> Exsanguinate | <img src="images/btnunholyfrenzy.png" width="24" alt="Blood Price"> Blood Price |
+| E | <img src="images/btnstampede.png" width="24" alt="Sanguine Leap"> Sanguine Leap | <img src="images/btnshadowstrike.png" width="24" alt="Hunter's Lunge"> Hunter's Lunge | Sanguine Charge, Hunter's Lunge |
+| R | <img src="images/btnantimagicshell.png" width="24" alt="Crimson Ward"> Crimson Ward | <img src="images/btnspikedbarricades.png" width="24" alt="Thorned Blood"> Thorned Blood | <img src="images/btnunholyarmor.png" width="24" alt="Iron Pact"> Iron Pact |
+| T | <img src="images/btndarkritual.png" width="24" alt="Bloodbath"> Bloodbath | <img src="images/btndeathanddecay.png" width="24" alt="Crimson Tide"> Crimson Tide | <img src="images/btnavatar.png" width="24" alt="Undying Rage"> Undying Rage |
 
 - **Leech**: heal off your damage, and turn overhealing into shields.
 - **Bleed**: stack bleeds, then burst or spread them.
@@ -47,7 +49,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 #### Rending Strike
 
-*Bleed · cooldown 3.75→3.36 s*
+<img src="images/btncriticalstrike.png" width="40" alt="Rending Strike"> *Bleed · cooldown 3.75→3.36 s*
 
 Strike an enemy for 30→95 damage and add 2 bleed stacks (3 if it is already bleeding). Costs 2% of your max life.
 
@@ -62,7 +64,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Leeching Strike
 
-*Leech · cooldown 3.75→3.36 s*
+<img src="images/btnvampiricaura.png" width="40" alt="Leeching Strike"> *Leech · cooldown 3.75→3.36 s*
 
 Strike an enemy for 40→126 damage and heal 50→66% of the damage dealt, twice that against a bleeding enemy. Costs no life.
 
@@ -77,7 +79,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Reckless Swing
 
-*Low Life · cooldown 3.3→2.99 s*
+<img src="images/btnhowlofterror.png" width="40" alt="Reckless Swing"> *Low Life · cooldown 3.3→2.99 s*
 
 Swing at an enemy for 50→158 damage, up to +100% the more life you are missing. Below 30% life it hits twice. Costs 4% of your max life.
 
@@ -94,7 +96,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Exsanguinate
 
-*Bleed · cooldown 9.5→8.72 s*
+<img src="images/btnsacrifice.png" width="40" alt="Exsanguinate"> *Bleed · cooldown 9.5→8.72 s*
 
 Hit an enemy for 40→126 damage, then burst every bleed on it and on enemies within 250: they take 100→233% of the bleed damage left at once and the bleeds end. The burst heals you like bleed damage. Costs 5% of your max life.
 
@@ -109,7 +111,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Crimson Slam
 
-*Leech · cooldown 6.5→5.72 s*
+<img src="images/btnfrostmourne.png" width="40" alt="Crimson Slam"> *Leech · cooldown 6.5→5.72 s*
 
 Slam the target area, hitting enemies within 260 for 65→212 damage and add a bleed stack. Heal 2.0→4.9% of your max life for each enemy hit. Costs 5% of your max life.
 
@@ -124,7 +126,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Blood Price
 
-*Low Life · cooldown 11.5→10.72 s*
+<img src="images/btnunholyfrenzy.png" width="40" alt="Blood Price"> *Low Life · cooldown 11.5→10.72 s*
 
 Pay 20% of your current life and deal 1.20→2.69x the life paid to the target. Enemies within 220 of it take 50% of that. The healthier you are, the more it costs and the harder it hits. Never takes your last point of life.
 
@@ -141,7 +143,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Sanguine Charge
 
-*Low Life · cooldown 12→10.44 s*
+<img src="images/btnbloodlust.png" width="40" alt="Sanguine Charge"> *Low Life · cooldown 12→10.44 s*
 
 Charge to the target point. Enemies in your path take 55→181 damage plus 15→40% of your missing life, and are stunned for 0.8→2.0 seconds, and gain a bleed stack. Costs 8% of your max life.
 
@@ -156,7 +158,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Sanguine Leap
 
-*Leech · cooldown 10.5→9.72 s*
+<img src="images/btnstampede.png" width="40" alt="Sanguine Leap"> *Leech · cooldown 10.5→9.72 s*
 
 Leap to the target point. On landing, drain every enemy within 250 for 40→126 damage and heal 50% of the damage dealt. Costs 3% of your max life.
 
@@ -171,7 +173,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Hunter's Lunge
 
-*Bleed / Low Life · cooldown 9.5→8.72 s*
+<img src="images/btnshadowstrike.png" width="40" alt="Hunter's Lunge"> *Bleed / Low Life · cooldown 9.5→8.72 s*
 
 Lunge at an enemy, dealing 50→158 damage and adding a bleed stack. If it dies within 2 seconds (up to 4 the more life you are missing), the cooldown resets. Costs 4% of your max life.
 
@@ -188,7 +190,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Iron Pact
 
-*Low Life · cooldown 18.5→16.17 s*
+<img src="images/btnunholyarmor.png" width="40" alt="Iron Pact"> *Low Life · cooldown 18.5→16.17 s*
 
 Harden your wounds into a shield that absorbs 7.5→20.2% of your max life plus 30→81% of your missing life, for 6 seconds. When it breaks, Bloodrage is at full strength for 3 seconds. Costs no life.
 
@@ -203,7 +205,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Crimson Ward
 
-*Leech · cooldown 17→15.44 s*
+<img src="images/btnantimagicshell.png" width="40" alt="Crimson Ward"> *Leech · cooldown 17→15.44 s*
 
 For 4.0→4.8 seconds all your healing is doubled, and healing past full life becomes a shield (up to 20→49% of your max life) that lasts 4 seconds after the ward ends. Costs no life.
 
@@ -218,7 +220,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Thorned Blood
 
-*Bleed · cooldown 15→13.44 s*
+<img src="images/btnspikedbarricades.png" width="40" alt="Thorned Blood"> *Bleed · cooldown 15→13.44 s*
 
 Add a bleed stack to enemies within 300. For 5 seconds every enemy that hits you gains a bleed stack, and bleeding enemies deal you 15→40% less damage. Costs no life.
 
@@ -235,7 +237,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Undying Rage
 
-*Low Life · cooldown 65 s*
+<img src="images/btnavatar.png" width="40" alt="Undying Rage"> *Low Life · cooldown 65 s*
 
 For 4 seconds you can't drop below 1 life and Bloodrage is at full strength. When it ends, heal 50% of the damage you took meanwhile. Costs no life.
 
@@ -250,7 +252,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Bloodbath
 
-*Leech · cooldown 52.5 s*
+<img src="images/btndarkritual.png" width="40" alt="Bloodbath"> *Leech · cooldown 52.5 s*
 
 Drain every enemy within 450 range 5 times over 2.5 seconds, dealing 45 damage each time (+20% per bleed stack on the enemy) and healing you for 50% of the damage dealt. Costs 10% of your max life.
 
@@ -265,7 +267,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Crimson Tide
 
-*Bleed · cooldown 52.5 s*
+<img src="images/btndeathanddecay.png" width="40" alt="Crimson Tide"> *Bleed · cooldown 52.5 s*
 
 For 6 seconds your bleeds deal 2.5x damage, and a bleeding enemy that dies passes its stacks to the 2 nearest enemies. Costs 8% of your max life.
 

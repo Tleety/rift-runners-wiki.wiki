@@ -2,6 +2,8 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 # Wanderer
 
+<img src="images/btnheroblademaster.png" width="64" alt="Wanderer">
+
 *Map version 1.0*
 
 > A swift blademaster who fights on the move.
@@ -19,7 +21,7 @@ Moving builds **Momentum**, standing still drains it. He can't be slowed. Every 
 
 **Momentum** (0-10): moving builds stacks, standing still drains them. Many of the Wanderer's skills grow stronger with it. The Wanderer can't be slowed.
 
-**Roadwind** (innate): moving builds Momentum 30% faster. At full Momentum you gain +80 movement speed and +30% attack speed.
+<img src="images/paswindlance.png" width="32" alt="Roadwind"> **Roadwind** (innate): moving builds Momentum 30% faster. At full Momentum you gain +80 movement speed and +30% attack speed.
 
 ## Builds
 
@@ -28,11 +30,11 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 | Slot | Windrunner | Blademaster | Shadow Dancer |
 |---|---|---|---|
-| Q | Gale Slash | Throwing Knife | Shadow Strike |
-| W | Tempest Strike | Recall | Echo Blade |
-| E | Slipstream | Blade Step | Shadow Step |
-| R | Tailwind Guard | Blade Ward | Switch |
-| T | Hurricane Run | Steel Rain | Thousand Roads |
+| Q | <img src="images/btncriticalstrike.png" width="24" alt="Gale Slash"> Gale Slash | <img src="images/btnfanofknives.png" width="24" alt="Throwing Knife"> Throwing Knife | <img src="images/btnshadowstrike.png" width="24" alt="Shadow Strike"> Shadow Strike |
+| W | <img src="images/btntornado.png" width="24" alt="Tempest Strike"> Tempest Strike | <img src="images/btnupgrademoonglaive.png" width="24" alt="Recall"> Recall | <img src="images/btnmirrorimage.png" width="24" alt="Echo Blade"> Echo Blade |
+| E | <img src="images/btnwindwalkon.png" width="24" alt="Slipstream"> Slipstream | <img src="images/btnblink.png" width="24" alt="Blade Step"> Blade Step | <img src="images/btninvisibility.png" width="24" alt="Shadow Step"> Shadow Step |
+| R | <img src="images/btnevasion.png" width="24" alt="Tailwind Guard"> Tailwind Guard | <img src="images/btndefend.png" width="24" alt="Blade Ward"> Blade Ward | <img src="images/btnetherealformon.png" width="24" alt="Switch"> Switch |
+| T | <img src="images/btncyclone.png" width="24" alt="Hurricane Run"> Hurricane Run | <img src="images/btnstarfall.png" width="24" alt="Steel Rain"> Steel Rain | <img src="images/btnomnislash.png" width="24" alt="Thousand Roads"> Thousand Roads |
 
 - **Windrunner**: damage that grows with Momentum. Keep moving and cash it in.
 - **Blademaster**: thrown **blades** stick in an enemy or the ground for 8 seconds, up to 5 at once (the oldest goes). Momentum throws them farther. Recall and Blade Step use them.
@@ -46,7 +48,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 #### Gale Slash
 
-*Windrunner · cooldown 3.8→3.49 s*
+<img src="images/btncriticalstrike.png" width="40" alt="Gale Slash"> *Windrunner · cooldown 3.8→3.49 s*
 
 Slash in a cone toward the target point, dealing (35→104 + 7→21 x Momentum) [105→311 at full] damage to enemies within 320. Spends no Momentum.
 
@@ -61,7 +63,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Throwing Knife
 
-*Blademaster · cooldown 2.4→2.24 s*
+<img src="images/btnfanofknives.png" width="40" alt="Throwing Knife"> *Blademaster · cooldown 2.4→2.24 s*
 
 Throw a knife in a line. It deals 45→121 damage to the first enemy it hits and sticks in it, or sticks in the ground at the end of its range.
 
@@ -76,7 +78,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Shadow Strike
 
-*Shadow Dancer · cooldown 3.35→3.12 s*
+<img src="images/btnshadowstrike.png" width="40" alt="Shadow Strike"> *Shadow Dancer · cooldown 3.35→3.12 s*
 
 Slash an enemy for 50→130 damage, leaving an afterimage behind it. Every afterimage dashes to it and slashes too, for 50% damage.
 
@@ -93,7 +95,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Tempest Strike
 
-*Windrunner · cooldown 8.5→7.72 s*
+<img src="images/btntornado.png" width="40" alt="Tempest Strike"> *Windrunner · cooldown 8.5→7.72 s*
 
 Spend all your Momentum on a strike along a 650 line, dealing (65→185 + 16→45 x Momentum) [225→635 at full] damage. A kill gives back 50% of the Momentum spent.
 
@@ -108,7 +110,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Recall
 
-*Blademaster · cooldown 6.6→5.98 s*
+<img src="images/btnupgrademoonglaive.png" width="40" alt="Recall"> *Blademaster · cooldown 6.6→5.98 s*
 
 Every blade flies back to you, dealing 37→99 damage to each enemy on its way (and to the enemy it was stuck in).
 
@@ -123,7 +125,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Echo Blade
 
-*Shadow Dancer · cooldown 7.6→6.98 s*
+<img src="images/btnmirrorimage.png" width="40" alt="Echo Blade"> *Shadow Dancer · cooldown 7.6→6.98 s*
 
 Leave an afterimage at the target point that swings around itself, dealing 75→202 damage to enemies within 250. Then every other afterimage swings the same way where it stands.
 
@@ -140,7 +142,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Slipstream
 
-*Windrunner · cooldown 7.6→6.98 s*
+<img src="images/btnwindwalkon.png" width="40" alt="Slipstream"> *Windrunner · cooldown 7.6→6.98 s*
 
 Dash up to 450, leaving a wind lane for 4 seconds. In the lane you move faster and build Momentum twice as fast.
 
@@ -155,7 +157,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Blade Step
 
-*Blademaster · cooldown 6.6→5.98 s*
+<img src="images/btnblink.png" width="40" alt="Blade Step"> *Blademaster · cooldown 6.6→5.98 s*
 
 Teleport to the blade nearest the target point (within 1100 of you), pick it up and slash, dealing 45→121 damage to enemies within 220. With no blade out, dash 350 instead.
 
@@ -170,7 +172,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Shadow Step
 
-*Shadow Dancer · cooldown 5.7→5.23 s*
+<img src="images/btninvisibility.png" width="40" alt="Shadow Step"> *Shadow Dancer · cooldown 5.7→5.23 s*
 
 Blink up to 500, leaving an afterimage where you started.
 
@@ -187,7 +189,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Tailwind Guard
 
-*Windrunner · cooldown 13.4→12.47 s*
+<img src="images/btnevasion.png" width="40" alt="Tailwind Guard"> *Windrunner · cooldown 13.4→12.47 s*
 
 For 2.5→2.9 seconds you dodge every attack. Each dodge gives you 1.5 Momentum.
 
@@ -202,7 +204,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Blade Ward
 
-*Blademaster · cooldown 14.4→13.47 s*
+<img src="images/btndefend.png" width="40" alt="Blade Ward"> *Blademaster · cooldown 14.4→13.47 s*
 
 3 blades spin around you for 4 seconds, each cutting the damage you take by 11→14%. Then they fly out and stick in the ground.
 
@@ -217,7 +219,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Switch
 
-*Shadow Dancer · cooldown 11.5→10.72 s*
+<img src="images/btnetherealformon.png" width="40" alt="Switch"> *Shadow Dancer · cooldown 11.5→10.72 s*
 
 Swap places with your oldest afterimage. It becomes a decoy that draws enemies within 500 for 2 seconds. With no afterimage out, the decoy appears where you stand.
 
@@ -234,7 +236,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Hurricane Run
 
-*Windrunner · cooldown 70 s*
+<img src="images/btncyclone.png" width="40" alt="Hurricane Run"> *Windrunner · cooldown 70 s*
 
 For 8 seconds your Momentum stays full and you move faster. Every 1 second you spend moving fires a wind blade at the nearest enemy for 100 damage.
 
@@ -249,7 +251,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Steel Rain
 
-*Blademaster · cooldown 65 s*
+<img src="images/btnstarfall.png" width="40" alt="Steel Rain"> *Blademaster · cooldown 65 s*
 
 blades rain down within 300 of the target point for 3 seconds. Each deals 70 damage where it lands and sticks in the ground (these don't count toward the limit).
 
@@ -264,7 +266,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Thousand Roads
 
-*Shadow Dancer · cooldown 65 s*
+<img src="images/btnomnislash.png" width="40" alt="Thousand Roads"> *Shadow Dancer · cooldown 65 s*
 
 Become untargetable and blink between nearby enemies 6 times. Each blink is an auto attack plus 80 damage and leaves an afterimage. At the end every one of them strikes the nearest enemy for 60 damage.
 

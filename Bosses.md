@@ -7,9 +7,9 @@ this order, getting harder every time round:
 
 | Floor | Theme | Miniboss | Boss |
 |---|---|---|---|
-| 1, 4, 7, ... | The Whispering Woods | [Broodmother](#broodmother) | [Old Mossback, Warden of the Grove](#old-mossback-warden-of-the-grove) |
-| 2, 5, 8, ... | The Frozen Wastes | [Ancient Wendigo](#ancient-wendigo) | [Hrimgar the Glacier Tyrant](#hrimgar-the-glacier-tyrant) |
-| 3, 6, 9, ... | The Burning Depths | [Doom Guard](#doom-guard) | [Cindermaw, the Molten Wyrm](#cindermaw-the-molten-wyrm) |
+| 1, 4, 7, ... | The Whispering Woods | <img src="images/btnbroodmother.png" width="32" alt="Broodmother"> [Broodmother](#broodmother) | <img src="images/btnfurbolgelder.png" width="32" alt="Old Mossback, Warden of the Grove"> [Old Mossback, Warden of the Grove](#old-mossback-warden-of-the-grove) |
+| 2, 5, 8, ... | The Frozen Wastes | <img src="images/btnwendigoancient.png" width="32" alt="Ancient Wendigo"> [Ancient Wendigo](#ancient-wendigo) | <img src="images/btnbluemagnataur.png" width="32" alt="Hrimgar the Glacier Tyrant"> [Hrimgar the Glacier Tyrant](#hrimgar-the-glacier-tyrant) |
+| 3, 6, 9, ... | The Burning Depths | <img src="images/btndoomguard.png" width="32" alt="Doom Guard"> [Doom Guard](#doom-guard) | <img src="images/btnreddragon.png" width="32" alt="Cindermaw, the Molten Wyrm"> [Cindermaw, the Molten Wyrm](#cindermaw-the-molten-wyrm) |
 
 ## How boss fights work
 
@@ -30,6 +30,8 @@ Creeps: timber and dire wolves, forest and giant spiders, furbolgs, forest troll
 
 ### Broodmother
 
+<img src="images/btnbroodmother.png" width="64" alt="Broodmother">
+
 *Miniboss, floor 1. Phase change at 50% life.*
 
 - **Egg Sacs:** every 22 seconds she places 3 egg sacs around the arena (each marked by a ring). Unbroken sacs hatch into spiderlings after 8 seconds.
@@ -41,6 +43,8 @@ Creeps: timber and dire wolves, forest and giant spiders, furbolgs, forest troll
 *Tip:* spread out against Web Shot, and clear the sacs before 50% so the phase change doesn't flood the arena.
 
 ### Old Mossback, Warden of the Grove
+
+<img src="images/btnfurbolgelder.png" width="64" alt="Old Mossback, Warden of the Grove">
 
 *Boss, floor 1 (a giant furbolg). Phases at 70% and 35%.*
 
@@ -71,6 +75,8 @@ Creeps: white wolves, ice trolls, polar furbolgs, tuskarr, wendigos, magnataurs,
 
 ### Ancient Wendigo
 
+<img src="images/btnwendigoancient.png" width="64" alt="Ancient Wendigo">
+
 *Miniboss, floor 2. Phase change at 50% life.*
 
 - **Leap:** he jumps onto a marked spot at the target, knocking heroes back.
@@ -81,6 +87,8 @@ Creeps: white wolves, ice trolls, polar furbolgs, tuskarr, wendigos, magnataurs,
 *Tip:* in the storm, watch the footprints, step off the mark and hit him while he recovers.
 
 ### Hrimgar the Glacier Tyrant
+
+<img src="images/btnbluemagnataur.png" width="64" alt="Hrimgar the Glacier Tyrant">
 
 *Boss, floor 2 (a magnataur). Phases at 70% and 35%.*
 
@@ -113,6 +121,8 @@ Creeps: lava spawns (they split), voidwalkers, red dragon whelps and drakes, sat
 
 ### Doom Guard
 
+<img src="images/btndoomguard.png" width="64" alt="Doom Guard">
+
 *Miniboss, floor 3. Phase change at 50% life.*
 
 - **Rain of Fire:** five marked circles fall one after another around the target (the first one on every hero too), leaving burning ground.
@@ -123,6 +133,8 @@ Creeps: lava spawns (they split), voidwalkers, red dragon whelps and drakes, sat
 *Tip:* switch to the portal as soon as it opens, then turn on him during the stagger.
 
 ### Cindermaw, the Molten Wyrm
+
+<img src="images/btnreddragon.png" width="64" alt="Cindermaw, the Molten Wyrm">
 
 *Boss, floor 3 (a red dragon). Phases at 70% and 35%.*
 

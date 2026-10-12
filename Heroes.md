@@ -7,11 +7,11 @@ Five heroes, each with their own resource, an innate passive and three builds. P
 
 | Hero | Plays as | Resource | Innate | Builds | Starting life | Attack | Availability |
 |---|---|---|---|---|---|---|---|
-| [Wanderer](Heroes-Wanderer) | Fast melee duelist who must keep moving | Momentum | Roadwind | Windrunner, Blademaster, Shadow Dancer | 450 | Melee | Free |
-| [Frostfire Magus](Heroes-Frostfire-Magus) | Caster who swings between fire and ice | Temperature (Heat / Cold), Flux | Thermal Shock | Fire, Frost, Spam | 375 | Ranged | Free |
-| [Gravecaller](Heroes-Gravecaller) | Frail necromancer with an undead army | Souls | Soul Harvest | Legion, Reaper, Golem | 350 | Ranged | 60 Shards |
-| [Blood Knight](Heroes-Blood-Knight) | Tough melee knight who pays life for power | Life (Bloodrage, bleeds) | Bloodrage | Leech, Bleed, Low Life | 635 | Melee | 60 Shards |
-| [Ranger](Heroes-Ranger) | Archer who hits hardest standing still | Focus | Steady Aim | Marksman, Volley, Trapper | 400 | Ranged | Free |
+| <img src="images/btnheroblademaster.png" width="32" alt="Wanderer"> [Wanderer](Heroes-Wanderer) | Fast melee duelist who must keep moving | Momentum | <img src="images/paswindlance.png" width="24" alt="Roadwind"> Roadwind | Windrunner, Blademaster, Shadow Dancer | 450 | Melee | Free |
+| <img src="images/btnjaina.png" width="32" alt="Frostfire Magus"> [Frostfire Magus](Heroes-Frostfire-Magus) | Caster who swings between fire and ice | Temperature (Heat / Cold), Flux | <img src="images/pasfireiceattack.png" width="24" alt="Thermal Shock"> Thermal Shock | Fire, Frost, Spam | 375 | Ranged | Free |
+| <img src="images/btnnecromancer.png" width="32" alt="Gravecaller"> [Gravecaller](Heroes-Gravecaller) | Frail necromancer with an undead army | Souls | <img src="images/btnsoulgem.png" width="24" alt="Soul Harvest"> Soul Harvest | Legion, Reaper, Golem | 350 | Ranged | 60 Shards |
+| <img src="images/btnarthas.png" width="32" alt="Blood Knight"> [Blood Knight](Heroes-Blood-Knight) | Tough melee knight who pays life for power | Life (Bloodrage, bleeds) | <img src="images/pasbtnvampiricaura.png" width="24" alt="Bloodrage"> Bloodrage | Leech, Bleed, Low Life | 635 | Melee | 60 Shards |
+| <img src="images/btnbansheeranger.png" width="32" alt="Ranger"> [Ranger](Heroes-Ranger) | Archer who hits hardest standing still | Focus | <img src="images/pasbtntrueshot.png" width="24" alt="Steady Aim"> Steady Aim | Marksman, Volley, Trapper | 400 | Ranged | Free |
 
 Locked heroes are bought in the [Shard Shop](Shard-Shop).
 

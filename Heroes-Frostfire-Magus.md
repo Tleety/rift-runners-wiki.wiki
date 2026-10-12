@@ -2,6 +2,8 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 # Frostfire Magus
 
+<img src="images/btnjaina.png" width="64" alt="Frostfire Magus">
+
 *Map version 1.0*
 
 > A caster who juggles fire and ice.
@@ -25,7 +27,7 @@ Fire spells build **Heat**, ice spells build **Cold**; every swing of the gauge 
 - **Frostbite**: Ice Shard, Frost Nova and Absolute Zero deal +10% damage per Chill stack on the target, +30% to frozen enemies.
 - **Flux**: every 50 points the gauge moves, in either direction, takes 1 second off your cooldowns and bursts around you for 10 x your level damage.
 
-**Thermal Shock** (innate): casting an ice spell at 50+ Heat releases a steam burst around you. Casting a fire spell at 50+ Cold shatters the ice around its target. Either deals 2.5 x your Heat or Cold (250 at full).
+<img src="images/pasfireiceattack.png" width="32" alt="Thermal Shock"> **Thermal Shock** (innate): casting an ice spell at 50+ Heat releases a steam burst around you. Casting a fire spell at 50+ Cold shatters the ice around its target. Either deals 2.5 x your Heat or Cold (250 at full).
 
 ## Builds
 
@@ -34,11 +36,11 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 | Slot | Fire | Frost | Spam |
 |---|---|---|---|
-| Q | Fire Bolt | Ice Shard | Flicker Bolt |
-| W | Combustion | Frost Nova | Vent |
-| E | Flame Dash | Ice Slide | Blink |
-| R | Cauterize | Glacial Barrier | Thermal Ward |
-| T | Cataclysm | Absolute Zero | Absolute |
+| Q | <img src="images/btnfireball.png" width="24" alt="Fire Bolt"> Fire Bolt | <img src="images/btnfrostboltshard.png" width="24" alt="Ice Shard"> Ice Shard | <img src="images/btnfireball.png" width="24" alt="Flicker Bolt"> Flicker Bolt |
+| W | <img src="images/btnflamecombustion.png" width="24" alt="Combustion"> Combustion | <img src="images/btnfrozenexplode.png" width="24" alt="Frost Nova"> Frost Nova | <img src="images/btncloudoffog.png" width="24" alt="Vent"> Vent |
+| E | <img src="images/btnwalloffire.png" width="24" alt="Flame Dash"> Flame Dash | <img src="images/btnbreathoffrost.png" width="24" alt="Ice Slide"> Ice Slide | <img src="images/btnblink.png" width="24" alt="Blink"> Blink |
+| R | <img src="images/btnimmolationon.png" width="24" alt="Cauterize"> Cauterize | <img src="images/btnfrozenshield.png" width="24" alt="Glacial Barrier"> Glacial Barrier | <img src="images/btnneutralmanashield.png" width="24" alt="Thermal Ward"> Thermal Ward |
+| T | <img src="images/btnfrostfire.png" width="24" alt="Cataclysm"> Cataclysm | <img src="images/btnfreezingbreath.png" width="24" alt="Absolute Zero"> Absolute Zero | <img src="images/btnfrostfirenova.png" width="24" alt="Absolute"> Absolute |
 
 - **Fire**: big hits and burning ground, powered by Heat. Watch the overheat.
 - **Frost**: Chill, freezes and Frostbite damage on chilled and frozen enemies.
@@ -52,7 +54,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 #### Fire Bolt
 
-*Fire · cooldown 2.75→2.36 s*
+<img src="images/btnfireball.png" width="40" alt="Fire Bolt"> *Fire · cooldown 2.75→2.36 s*
 
 Hurl a bolt of fire at an enemy, dealing 80→198 damage. *+15 Heat.*
 
@@ -67,7 +69,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Ice Shard
 
-*Frost · cooldown 2.25→1.86 s*
+<img src="images/btnfrostboltshard.png" width="40" alt="Ice Shard"> *Frost · cooldown 2.25→1.86 s*
 
 Fire a shard of ice at an enemy, dealing 60→162 damage (+0.6→1.6 per Cold) and adding 1 Chill stack. *+15 Cold.*
 
@@ -82,7 +84,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Flicker Bolt
 
-*Spam · cooldown 1.55→1.47 s*
+<img src="images/btnfireball.png" width="40" alt="Flicker Bolt"> *Spam · cooldown 1.55→1.47 s*
 
 Fire a bolt of the element you have least of, dealing 40→99 damage. While you are on the Heat side it is ice: it adds 25 Cold and 1 Chill stack. Otherwise it is fire and adds 25 Heat.
 
@@ -99,7 +101,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Combustion
 
-*Fire · cooldown 12.5→10.17 s*
+<img src="images/btnflamecombustion.png" width="40" alt="Combustion"> *Fire · cooldown 12.5→10.17 s*
 
 After 0.6 seconds the target area explodes, dealing 160→395 damage to enemies within 260→291. Heat raises its damage by up to another +60%. *+40 Heat.*
 
@@ -114,7 +116,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Frost Nova
 
-*Frost · cooldown 11→9.44 s*
+<img src="images/btnfrozenexplode.png" width="40" alt="Frost Nova"> *Frost · cooldown 11→9.44 s*
 
 Blast frost around you, dealing 100→261 damage and adding 2 Chill stacks to enemies within 380. *+25 Cold.*
 
@@ -129,7 +131,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Vent
 
-*Spam · cooldown 9.5→8.72 s*
+<img src="images/btncloudoffog.png" width="40" alt="Vent"> *Spam · cooldown 9.5→8.72 s*
 
 Release all your Heat or Cold at once: your Temperature drops to neutral and enemies within 350 take 30→81 damage, +0.9→2.4 per point released. The points released count as Flux.
 
@@ -146,7 +148,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Flame Dash
 
-*Fire · cooldown 7.5→6.72 s*
+<img src="images/btnwalloffire.png" width="40" alt="Flame Dash"> *Fire · cooldown 7.5→6.72 s*
 
 Blink to the target point, leaving a trail of fire for 3 seconds that burns enemies on it for 25→72 damage per second. *+15 Heat.*
 
@@ -161,7 +163,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Ice Slide
 
-*Frost · cooldown 8.5→7.72 s*
+<img src="images/btnbreathoffrost.png" width="40" alt="Ice Slide"> *Frost · cooldown 8.5→7.72 s*
 
 Slide to the target point, leaving a line of ice for 4 seconds. Enemies on it gain 1 Chill stack every 1 second. *+15 Cold.*
 
@@ -176,7 +178,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Blink
 
-*Spam · cooldown 0.5 s*
+<img src="images/btnblink.png" width="40" alt="Blink"> *Spam · cooldown 0.5 s*
 
 Blink to the target point. Holds 2 charges; each comes back after 7.5→6.7 seconds, and every other spell you cast takes 1 second off the recharge.
 
@@ -193,7 +195,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Cauterize
 
-*Fire · cooldown 17→15.44 s*
+<img src="images/btnimmolationon.png" width="40" alt="Cauterize"> *Fire · cooldown 17→15.44 s*
 
 Sear your wounds, healing 14→30% of your max life at once. Mind the Heat: it can make you overheat. *+40 Heat.*
 
@@ -208,7 +210,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Glacial Barrier
 
-*Frost · cooldown 14→10.89 s*
+<img src="images/btnfrozenshield.png" width="40" alt="Glacial Barrier"> *Frost · cooldown 14→10.89 s*
 
 Encase yourself in ice that absorbs 100→288 damage (+1.5→4 per Cold) for 8 seconds. Enemies that hit you gain 1 Chill stack (at most once a second each). *+20 Cold.*
 
@@ -223,7 +225,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Thermal Ward
 
-*Spam · cooldown 13→11.44 s*
+<img src="images/btnneutralmanashield.png" width="40" alt="Thermal Ward"> *Spam · cooldown 13→11.44 s*
 
 A ward that absorbs 60→162 damage for 6 seconds. Every spell you cast while it holds adds 23→63 to it.
 
@@ -240,7 +242,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Cataclysm
 
-*Fire · cooldown 60 s*
+<img src="images/btnfrostfire.png" width="40" alt="Cataclysm"> *Fire · cooldown 60 s*
 
 Call down 6 meteors on the target area over 2 seconds, each dealing 50 damage, up to double with full Heat.
 
@@ -255,7 +257,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Absolute Zero
 
-*Frost · cooldown 55 s*
+<img src="images/btnfreezingbreath.png" width="40" alt="Absolute Zero"> *Frost · cooldown 55 s*
 
 Freeze every enemy within 450 of the target point for 2 seconds (half on bosses), dealing 210 damage. While frozen they take +25% damage from everything.
 
@@ -270,7 +272,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Absolute
 
-*Spam · cooldown 75 s*
+<img src="images/btnfrostfirenova.png" width="40" alt="Absolute"> *Spam · cooldown 75 s*
 
 For 8 seconds your Temperature is locked: you can't overheat or freeze, you get the full bonus of both Heat and Cold, every spell triggers Thermal Shock at full strength, and your cooldowns recover twice as fast.
 

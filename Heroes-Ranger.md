@@ -2,6 +2,8 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 # Ranger
 
+<img src="images/btnbansheeranger.png" width="64" alt="Ranger">
+
 *Map version 1.0*
 
 > An archer who hits hardest when she holds her ground.
@@ -19,20 +21,20 @@ Standing still builds **Focus**, walking drains it. At half Focus her attacks fi
 
 **Focus** (0-100): fills by 25 per second while you stand still, drains by 35 per second while you walk (your movement skills don't drain it). At half your auto attack fires 2 arrows, at full 3, each at the next closest enemy in your attack range.
 
-**Steady Aim** (innate): your attack range grows with your Focus, up to +200 at full.
+<img src="images/pasbtntrueshot.png" width="32" alt="Steady Aim"> **Steady Aim** (innate): your attack range grows with your Focus, up to +200 at full.
 
 ## Builds
 
 Every slot offers one skill from each of the hero's three builds. You can mix them freely, but many relics need a skill of one build
 ("Needs a ... skill"), so staying on a build pays off.
 
-| Slot | Marksman | Volley | Trapper |
+| Slot | Marksman | <img src="images/btnsearingarrows.png" width="24" alt="Volley"> Volley | Trapper |
 |---|---|---|---|
-| Q | Aimed Shot | Split Shot | Snare Trap |
-| W | Deadeye | Volley | Net Volley |
-| E | Roll Back | Fall Back | Tripwire |
-| R | Hunter's Blind | Keep Away | Smoke Bomb |
-| T | Killshot | Hail of Arrows | Killing Field |
+| Q | <img src="images/btnmarksmanship.png" width="24" alt="Aimed Shot"> Aimed Shot | <img src="images/btnscatterrockets.png" width="24" alt="Split Shot"> Split Shot | <img src="images/btngoblinlandmine.png" width="24" alt="Snare Trap"> Snare Trap |
+| W | <img src="images/btnimprovedbows.png" width="24" alt="Deadeye"> Deadeye | <img src="images/btnsearingarrows.png" width="24" alt="Volley"> Volley | <img src="images/btnensnare.png" width="24" alt="Net Volley"> Net Volley |
+| E | <img src="images/btnphaseshift.png" width="24" alt="Roll Back"> Roll Back | <img src="images/btnscout.png" width="24" alt="Fall Back"> Fall Back | <img src="images/btnmagiclariet.png" width="24" alt="Tripwire"> Tripwire |
+| R | <img src="images/btnsentinel.png" width="24" alt="Hunter's Blind"> Hunter's Blind | <img src="images/btnhowlofterror.png" width="24" alt="Keep Away"> Keep Away | <img src="images/btncloudoffog.png" width="24" alt="Smoke Bomb"> Smoke Bomb |
+| T | <img src="images/btntheblackarrow.png" width="24" alt="Killshot"> Killshot | <img src="images/btnclusterrockets.png" width="24" alt="Hail of Arrows"> Hail of Arrows | <img src="images/btnstasistrap.png" width="24" alt="Killing Field"> Killing Field |
 
 - **Marksman**: line shots, the Deadeye channel and Killshot. Big single hits that love full Focus.
 - **Volley**: arrows at the closest enemies. They only fly at enemies in your attack range; with fewer enemies than arrows, the spare ones are lost. They are attack hits: on-hit effects apply.
@@ -46,7 +48,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 #### Aimed Shot
 
-*Marksman · cooldown 3.8→3.49 s*
+<img src="images/btnmarksmanship.png" width="40" alt="Aimed Shot"> *Marksman · cooldown 3.8→3.49 s*
 
 Fire an arrow in a line that hits the first enemy for 60→162 damage, up to 200% at full Focus. At full Focus it pierces every enemy in its line.
 
@@ -61,7 +63,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Split Shot
 
-*Volley · cooldown 2.9→2.74 s*
+<img src="images/btnscatterrockets.png" width="40" alt="Split Shot"> *Volley · cooldown 2.9→2.74 s*
 
 Shoot the 4 closest enemies, one arrow each, for 80→198% of your attack damage.
 
@@ -76,7 +78,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Snare Trap
 
-*Trapper · cooldown 5.7→5.23 s*
+<img src="images/btngoblinlandmine.png" width="40" alt="Snare Trap"> *Trapper · cooldown 5.7→5.23 s*
 
 Throw a trap that deals 53→144 damage to the enemy that steps on it. Holds 3 charges, one back every 5.7→5.2 seconds.
 
@@ -93,7 +95,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Deadeye
 
-*Marksman · cooldown 9.5→8.72 s*
+<img src="images/btnimprovedbows.png" width="40" alt="Deadeye"> *Marksman · cooldown 9.5→8.72 s*
 
 Aim for 1.5 seconds (your Focus fills), then fire a shot across the arena that pierces every enemy, dealing 120→324 damage, +50% for every 1000 it has flown.
 
@@ -108,7 +110,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Volley
 
-*Volley · cooldown 11.5→10.72 s*
+<img src="images/btnsearingarrows.png" width="40" alt="Volley"> *Volley · cooldown 11.5→10.72 s*
 
 For 4 seconds, shoot the 3 closest enemies every second for 65→157% of your attack damage. You can walk and attack meanwhile.
 
@@ -123,7 +125,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Net Volley
 
-*Trapper · cooldown 9.5→8.72 s*
+<img src="images/btnensnare.png" width="40" alt="Net Volley"> *Trapper · cooldown 9.5→8.72 s*
 
 Throw nets in a cone 600 long, dealing 37→99 damage and holding (stunning) enemies for 2 seconds; bosses are slowed instead. Netted enemies take 50% more damage from traps.
 
@@ -140,7 +142,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Roll Back
 
-*Marksman · cooldown 6.7→6.23 s*
+<img src="images/btnphaseshift.png" width="40" alt="Roll Back"> *Marksman · cooldown 6.7→6.23 s*
 
 Roll up to 400 toward the target point, keeping your Focus. Your next shot (Aimed Shot, Deadeye or auto attack, with all its arrows) deals 2x damage.
 
@@ -155,7 +157,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Fall Back
 
-*Volley · cooldown 7.6→6.98 s*
+<img src="images/btnscout.png" width="40" alt="Fall Back"> *Volley · cooldown 7.6→6.98 s*
 
 Leap 450 away from the closest enemy, keeping your Focus. On landing, shoot every enemy within 500 once for 65→157% of your attack damage.
 
@@ -170,7 +172,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Tripwire
 
-*Trapper · cooldown 7.6→6.98 s*
+<img src="images/btnmagiclariet.png" width="40" alt="Tripwire"> *Trapper · cooldown 7.6→6.98 s*
 
 Dash up to 450, keeping your Focus and leaving a wire between where you started and where you land for 6 seconds. Enemies crossing it take 45→121 damage and are slowed.
 
@@ -187,7 +189,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Hunter's Blind
 
-*Marksman · cooldown 15.4→14.47 s*
+<img src="images/btnsentinel.png" width="40" alt="Hunter's Blind"> *Marksman · cooldown 15.4→14.47 s*
 
 Set up a blind within 250 of you for 5→5.8 seconds. Inside it your Focus never drains and you take 40% less damage. It ends early if you leave it.
 
@@ -202,7 +204,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Keep Away
 
-*Volley · cooldown 13.4→12.47 s*
+<img src="images/btnhowlofterror.png" width="40" alt="Keep Away"> *Volley · cooldown 13.4→12.47 s*
 
 For 4 seconds, every enemy that comes within 300 of you is shot for 52→126% of your attack damage, each at most every 0.5 seconds.
 
@@ -217,7 +219,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Smoke Bomb
 
-*Trapper · cooldown 15.4→14.47 s*
+<img src="images/btncloudoffog.png" width="40" alt="Smoke Bomb"> *Trapper · cooldown 15.4→14.47 s*
 
 Drop a smoke cloud within 300 of you for 4→4.8 seconds. Enemies inside miss their attacks, and your traps inside arm again 1 second after going off.
 
@@ -234,7 +236,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Killshot
 
-*Marksman · cooldown 55 s*
+<img src="images/btntheblackarrow.png" width="40" alt="Killshot"> *Marksman · cooldown 55 s*
 
 Mark the strongest enemy within 1500 and fire at it 2.5 seconds later for 250 damage plus 25% of its missing life (up to 1500 more). A kill refunds 75% of the cooldown.
 
@@ -249,7 +251,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Hail of Arrows
 
-*Volley · cooldown 65 s*
+<img src="images/btnclusterrockets.png" width="40" alt="Hail of Arrows"> *Volley · cooldown 65 s*
 
 For 8 seconds your auto attack fires at 3 more enemies and you attack 40% faster.
 
@@ -264,7 +266,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Killing Field
 
-*Trapper · cooldown 65 s*
+<img src="images/btnstasistrap.png" width="40" alt="Killing Field"> *Trapper · cooldown 65 s*
 
 Drop a ring of 8 traps 300 around the target point, dealing 110 damage each, then pull the enemies inside toward the middle. They last 12 seconds and don't count toward the limit.
 

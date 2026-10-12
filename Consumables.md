@@ -28,12 +28,12 @@ These work once, at once or for a few seconds.
 
 | Consumable | Effect |
 |---|---|
-| **Healing Potion** | Restores 40% of your max life. |
-| **Renewal Potion** | Takes 8 seconds off all your skill cooldowns. |
-| **Rejuvenation Draught** | Restores 60% of your max life over 10 seconds. |
-| **Elixir of Fury** | +50% attack speed for 15 seconds. |
-| **Swiftness Tonic** | +120 movement speed for 10 seconds. |
-| **Fire Bomb** | Throw a bomb (range 700) that explodes after a moment, dealing 40 + 20 per hero level damage to enemies within 250. |
+| <img src="images/btnitemhealingpotion.png" width="32" alt="Healing Potion"> **Healing Potion** | Restores 40% of your max life. |
+| <img src="images/btnitemrenewalpotion.png" width="32" alt="Renewal Potion"> **Renewal Potion** | Takes 8 seconds off all your skill cooldowns. |
+| <img src="images/btnitemrejuvenation.png" width="32" alt="Rejuvenation Draught"> **Rejuvenation Draught** | Restores 60% of your max life over 10 seconds. |
+| <img src="images/btnitemelixiroffury.png" width="32" alt="Elixir of Fury"> **Elixir of Fury** | +50% attack speed for 15 seconds. |
+| <img src="images/btnitemswiftness.png" width="32" alt="Swiftness Tonic"> **Swiftness Tonic** | +120 movement speed for 10 seconds. |
+| <img src="images/btnitemfirebomb.png" width="32" alt="Fire Bomb"> **Fire Bomb** | Throw a bomb (range 700) that explodes after a moment, dealing 40 + 20 per hero level damage to enemies within 250. |
 
 ## Tonics
 
@@ -42,12 +42,12 @@ room start tells you which tonics are still on.
 
 | Tonic | Effect | Lasts |
 |---|---|---|
-| **Elixir of Might** | You and your minions deal 20% more damage. | 5 rooms |
-| **Bottled Heart** | Restores 30% of your max life at the start of every room (and right away when drunk during a fight). | 6 rooms |
-| **Lucky Chest** | Every enemy you help kill gives you 4 gold. | 6 rooms |
-| **Seer's Eye** | Every relic choice offers 4 relics to choose from. | 7 rooms |
-| **Volatile Brew** | Enemies you kill explode, dealing 20% of their max life to enemies near them. | 5 rooms |
-| **Quicksilver** | Your skill cooldowns are 25% shorter. | 4 rooms |
+| <img src="images/btnitemmight.png" width="32" alt="Elixir of Might"> **Elixir of Might** | You and your minions deal 20% more damage. | 5 rooms |
+| <img src="images/btnitembottledheart.png" width="32" alt="Bottled Heart"> **Bottled Heart** | Restores 30% of your max life at the start of every room (and right away when drunk during a fight). | 6 rooms |
+| <img src="images/btnitemluckychest.png" width="32" alt="Lucky Chest"> **Lucky Chest** | Every enemy you help kill gives you 4 gold. | 6 rooms |
+| <img src="images/btnitemseerseye.png" width="32" alt="Seer's Eye"> **Seer's Eye** | Every relic choice offers 4 relics to choose from. | 7 rooms |
+| <img src="images/btnitemvolatilebrew.png" width="32" alt="Volatile Brew"> **Volatile Brew** | Enemies you kill explode, dealing 20% of their max life to enemies near them. | 5 rooms |
+| <img src="images/btnitemquicksilver.png" width="32" alt="Quicksilver"> **Quicksilver** | Your skill cooldowns are 25% shorter. | 4 rooms |
 
 How the rooms are counted:
 
