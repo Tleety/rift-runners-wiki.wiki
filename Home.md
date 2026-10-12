@@ -17,6 +17,7 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
    The floors cycle through the Whispering Woods, the Frozen Wastes and the Burning Depths, harder every time.
 5. **The run ends** when every hero has fallen. Cleared rooms paid you **Shards**, which you keep for the
    [Shard Shop](Shard-Shop): permanent upgrades, new heroes and new relics.
+6. **Hard Mode.** Beat the floor 3 boss to unlock [Hard Mode](Run-and-Rooms#hard-mode): far tougher enemies, more Shards.
 
 ## Quick start
 

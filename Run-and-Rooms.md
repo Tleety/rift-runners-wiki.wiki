@@ -6,7 +6,7 @@
 
 1. **Hero pick.** Every player picks a hero from 3 random cards (only heroes you have unlocked). In co-op each player
    is offered heroes nobody has picked yet; if someone takes a hero you still have on your cards, your cards are rolled again.
-   The **Shard Shop** button sits under the cards.
+   The **Shard Shop** button sits under the cards, with the **Hard Mode** button above it (see [Hard Mode](#hard-mode)).
 2. **Start room.** You get your hero's innate skill and **1 free New Ability pick** (more with Prepared), then any Heirloom
    relic picks. Gold starts at 0 (plus Fortune).
 3. **Rooms.** Every room is built in the same arena with a new layout. Clear it, take your rewards, then choose the next room through a portal.
@@ -110,6 +110,16 @@ Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and 
 After the first miniboss, life grows 5% and damage 2.5% per room, compounding. After the floor 3 boss it gets much
 steeper: every room adds another 15% life and 10% damage on top, also compounding. Creeps also step up one tier per floor
 and once more after each miniboss (elites one tier higher still). Bosses have 5 times the life of their base unit on top.
+
+## Hard Mode
+
+Beat the **floor 3 boss** once (every floor theme cleared) to unlock Hard Mode. Quick runs don't count. After that, the **Hard Mode**
+button on the hero pick turns it on or off for the whole party; anyone who has it unlocked can switch it, and it stays as set for
+the next runs of the game.
+
+In Hard Mode, from the first room on:
+- enemies, minibosses and bosses have **2.5x life** and deal **1.75x damage** (on top of everything in the scaling table);
+- cleared rooms pay **50% more Shards**.
 
 **Room sizes (solo).** Combat rooms hold 2 + floor number + (room ÷ 4) enemies, up to 10. Elite rooms hold fewer but stronger ones.
 Minibosses come with a few adds; bosses start alone and bring their own adds.
