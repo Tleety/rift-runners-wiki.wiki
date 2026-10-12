@@ -29,7 +29,7 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 |---|---|---|
 | <img src="images/btnrelicthunderring.png" width="32" alt="Thunder Ring"> **Thunder Ring** | Every 4th attack releases chain lightning that jumps to 4 more enemies, dealing 100% of the hit (15% less per jump). | All |
 | <img src="images/btnrelicforkededge.png" width="32" alt="Forked Edge"> **Forked Edge** | Your attacks also strike the 2 nearest enemies around your target for 50% of the damage. | All |
-| <img src="images/btnrelicglasscrown.png" width="32" alt="Glass Crown"> **Glass Crown** | You deal x2.0 damage, but take x1.5 damage. | All |
+| <img src="images/btnrelicglasscrown.png" width="32" alt="Glass Crown"> **Glass Crown** | You deal x2.0 damage with attacks and skills, but take x1.5 damage. | All |
 | <img src="images/btnrelicechostone.png" width="32" alt="Echo Stone"> **Echo Stone** *(locked)* | 25% chance that a regular spell casts again for free 0.4 seconds later. Movement spells and ultimates don't echo. Echoes cost nothing and don't shift Temperature. | Wanderer, Frostfire Magus, Blood Knight, Ranger |
 | <img src="images/btnreliclingeringrune.png" width="32" alt="Lingering Rune"> **Lingering Rune** *(locked)* | Your regular spells cast at a point strike that spot again for free 1.5 seconds later. | Wanderer, Frostfire Magus, Ranger |
 | <img src="images/btnrelichourglassshard.png" width="32" alt="Hourglass Shard"> **Hourglass Shard** | Every enemy you or your allies kill takes 1.0 second off all your cooldowns. | All |
@@ -46,14 +46,14 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btnchestofgold.png" width="32" alt="Greedy Idol"> **Greedy Idol** | Every room you clear pays 15 gold per floor, and Cash rewards are x1.5. But enemies have 25% more life. | All |
 | <img src="images/btnthoriumarmor.png" width="32" alt="Retribution Plate"> **Retribution Plate** | Damage you take charges the plate. Once it holds 30% of your max life, it releases a nova dealing 50% of the stored damage to every enemy within 350 of you. | All |
 | <img src="images/btnsoulgem.png" width="32" alt="Soul Lantern"> **Soul Lantern** *(locked)* | Every enemy you or your allies kill releases a wisp that seeks the nearest enemy, dealing 15 damage per hero level. | All |
-| <img src="images/btnstone.png" width="32" alt="Anchor Stone"> **Anchor Stone** | After standing still for 1 second, you deal 40% more damage until you move. Your minions share the bonus. | Frostfire Magus, Gravecaller, Blood Knight, Ranger |
-| <img src="images/btnstormhammer.png" width="32" alt="Giant Slayer"> **Giant Slayer** | You deal 60% more damage to minibosses and bosses, but 15% less to every other enemy. Your minions share it. | All |
-| <img src="images/btndrum.png" width="32" alt="War Drum"> **War Drum** | For the first 8 seconds of every room you deal 50% more damage and your cooldowns recover twice as fast. | All |
+| <img src="images/btnstone.png" width="32" alt="Anchor Stone"> **Anchor Stone** | After standing still for 1 second, you deal 40% more damage with attacks and skills until you move. Your minions share the bonus. | Frostfire Magus, Gravecaller, Blood Knight, Ranger |
+| <img src="images/btnstormhammer.png" width="32" alt="Giant Slayer"> **Giant Slayer** | You deal 60% more damage with attacks and skills to minibosses and bosses, but 15% less to every other enemy. Your minions share it. | All |
+| <img src="images/btndrum.png" width="32" alt="War Drum"> **War Drum** | For the first 8 seconds of every room you deal 50% more damage with attacks and skills and your cooldowns recover twice as fast. Your minions share the damage bonus. | All |
 | <img src="images/btnicytreasurebox.png" width="32" alt="Hoarder's Crown"> **Hoarder's Crown** *(locked)* | Floor bosses give you 2 relic picks instead of 1. | All |
 | <img src="images/btnmerchant.png" width="32" alt="Merchant's Ledger"> **Merchant's Ledger** | The Shop never runs out: everything you buy there is replaced right away by something new of the same kind (another relic, consumable or skill upgrade). | All |
 | <img src="images/btncannibalize.png" width="32" alt="Sanguine Feast"> **Sanguine Feast** | Every enemy you (or your minions) kill heals you for 3% of your max life. | All |
 | <img src="images/btnmagicalsentry.png" width="32" alt="Widening Lens"> **Widening Lens** | Your area skills hit a 25% bigger area (circles, lines and the range they search for targets). | All |
-| <img src="images/btncommand.png" width="32" alt="Killing Spree"> **Killing Spree** | Every enemy you kill within 3 seconds of the last adds a stack: +5% damage per stack, up to 10. 3 seconds without a kill and they are gone. Your minions share it. | All |
+| <img src="images/btncommand.png" width="32" alt="Killing Spree"> **Killing Spree** | Every enemy you kill within 3 seconds of the last adds a stack: +5% damage with attacks and skills per stack, up to 10. 3 seconds without a kill and they are gone. Your minions share it. | All |
 | <img src="images/btnpotiongreensmall.png" width="32" alt="Apothecary's Satchel"> **Apothecary's Satchel** | Your tonics last 2 more rooms, and your potions heal 50% more. | All |
 | <img src="images/btnthunderclap.png" width="32" alt="Overture"> **Overture** | Every regular spell you cast takes 1 second off your ultimate's cooldown. | All |
 | <img src="images/btndivineintervention.png" width="32" alt="Afterglow"> **Afterglow** | After you cast your ultimate, the next 3 regular spells you cast have 50% shorter cooldowns. | All |
@@ -92,7 +92,7 @@ Only offered to the [Wanderer](Heroes-Wanderer).
 | <img src="images/btnwandofcyclone.png" width="32" alt="Storm Crown"> **Storm Crown** *(locked)* | - | Every enemy you kill during an ultimate makes it last 1.0 second longer (Thousand Roads: one more blink). |
 | <img src="images/btnshade.png" width="32" alt="Night Veil"> **Night Veil** | Shadow Dancer | You take 10% less damage for every afterimage you have out (up to 40%). A hit of 20% of your max life or more is taken by your oldest afterimage instead, which fades. |
 | <img src="images/btnmirrorimage.png" width="32" alt="Shadow Chorus"> **Shadow Chorus** | Shadow Dancer | Every attack, your afterimages strike your target too, for 40% of the hit each. |
-| <img src="images/btnarcanitemelee.png" width="32" alt="Whetstone"> **Whetstone** | Blademaster | Every blade stuck in an enemy makes it take 8% more damage from you. |
+| <img src="images/btnarcanitemelee.png" width="32" alt="Whetstone"> **Whetstone** | Blademaster | Every blade stuck in an enemy makes it take 8% more damage from your attacks and skills. |
 | <img src="images/btnwhirlwind.png" width="32" alt="Headwind"> **Headwind** | Windrunner | At full Momentum you take 25% less damage. |
 | <img src="images/btndrunkendodge.png" width="32" alt="Hall of Mirrors"> **Hall of Mirrors** | Shadow Dancer | You can have 2 more afterimages out, and they last 1.5x as long. |
 
@@ -171,9 +171,9 @@ Only offered to the [Blood Knight](Heroes-Blood-Knight).
 | <img src="images/btnimprovedspikedbarricades.png" width="32" alt="Barbed Hooks"> **Barbed Hooks** | - | Every time you make an enemy bleed, it gets +1 more bleed stack. |
 | <img src="images/btnplaguecloud.png" width="32" alt="Blood Plague"> **Blood Plague** *(locked)* | - | When an enemy dies while bleeding, all its bleed stacks spread to the 2 nearest enemies. |
 | <img src="images/btnorbofcorruption.png" width="32" alt="Vein Opener"> **Vein Opener** | - | Your bleeds deal x2 damage. |
-| <img src="images/btnbloodkey.png" width="32" alt="Rupture"> **Rupture** *(locked)* | Bleed | Hitting an enemy at its bleed cap ruptures it: all the bleed damage left is dealt at once, x1.5, then it starts bleeding anew. |
+| <img src="images/btnbloodkey.png" width="32" alt="Rupture"> **Rupture** *(locked)* | Bleed | Hitting an enemy (attack or skill) at its bleed cap ruptures it: all the bleed damage left is dealt at once, x1.5, then it starts bleeding anew. |
 | <img src="images/btnheartofaszune.png" width="32" alt="Blood Bank"> **Blood Bank** | Leech | Healing past full life is stored, and so is 30% of all your other healing (up to 50% of your max life). Your next skill, or the bank filling up, releases it as a blood blast dealing x2.5 the stored life. |
-| <img src="images/btnhealingwave.png" width="32" alt="Transfusion"> **Transfusion** | Leech | Healing beyond your full life goes to the most hurt ally within 600. With no hurt ally near, it gives you +10% damage for 4 seconds instead. |
+| <img src="images/btnhealingwave.png" width="32" alt="Transfusion"> **Transfusion** | Leech | Healing beyond your full life goes to the most hurt ally within 600. With no hurt ally near, it gives you +10% damage with attacks and skills for 4 seconds instead. |
 | <img src="images/btninnerfire.png" width="32" alt="Red Mist"> **Red Mist** | Low Life | Below 30% life your cooldowns recover twice as fast. |
 
 ## Ranger
@@ -184,7 +184,7 @@ Only offered to the [Ranger](Heroes-Ranger).
 
 | Relic | Needs | Effect |
 |---|---|---|
-| <img src="images/btnultravision.png" width="32" alt="Hawkeye Lens"> **Hawkeye Lens** | Marksman | Your hits deal +4% damage for every 100 the target is farther than 300, up to +40%. |
+| <img src="images/btnultravision.png" width="32" alt="Hawkeye Lens"> **Hawkeye Lens** | Marksman | Your attacks and skills deal +4% damage for every 100 the target is farther than 300, up to +40%. |
 | <img src="images/btnsearingarrows.png" width="32" alt="Hollow Point"> **Hollow Point** | Marksman | Enemies your Aimed Shot kills explode, hitting enemies within 200 for 50% of the shot's damage. |
 | <img src="images/btndeathcoil.png" width="32" alt="Last Breath"> **Last Breath** | Marksman | Every enemy you kill takes 4 seconds off Killshot's cooldown. |
 | <img src="images/btnstrengthofthemoon.png" width="32" alt="Steady Hand"> **Steady Hand** | Marksman | The first second of walking doesn't drain your Focus. |

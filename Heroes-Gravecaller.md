@@ -236,7 +236,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Bulwark**: While it lasts the golem takes 40% less damage.
   - **Regrowth**: While it lasts the golem heals 4% of its max life per second.
-  - **Spiked Hide**: While it lasts enemies that hit the golem take 30% of the damage back.
+  - **Spiked Hide**: While it lasts enemies that attack the golem take 30% of the damage back.
 - **Taunt**: The golem draws the attacks of every enemy within 600 while it lasts.
   - **Thick Hide**: While taunting it takes 40% less damage.
   - **Payback**: When it ends the golem slams back for 50% of the damage it took.
