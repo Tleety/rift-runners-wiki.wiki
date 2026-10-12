@@ -24,6 +24,7 @@ Locked heroes are bought in the [Shard Shop](Shard-Shop).
 - **Learning.** You start with your innate and one free New Ability pick. More skills come from New Ability rewards
   (pick 1 of 3 unlearned skills for empty slots). The ultimate is only offered once Q, W, E and R are filled.
 - **Upgrading.** Upgrade Ability rewards and the Shop raise a skill one level at a time. Regular skills have 10 levels, ultimates 3.
+  Ultimates can only be upgraded with the Shop's skill upgrade, never by Upgrade Ability rewards.
   Maxing everything in one run is not expected: pick what your build needs.
 - **Upgrade paths.** At level 3 a regular skill asks you to pick one of two paths; at level 6, one of that path's two branches.
   Ultimates pick at levels 2 and 3. Path levels change how the skill works instead of raising its numbers.

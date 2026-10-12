@@ -36,13 +36,13 @@ After a clear, portals appear at the north end of the arena. Each is labelled wi
 | Reward | What you get |
 |---|---|
 | **New Ability** | Learn a skill for an empty slot: pick 1 of 3 cards (4 with Wider Choice). |
-| **Upgrade Ability** | Raise one of your skills by a level: pick 1 of 3 cards. |
+| **Upgrade Ability** | Raise one of your regular skills by a level: pick 1 of 3 cards (ultimates only level up in the Shop). |
 | **Relic** | Pick 1 of 3 relics. Rare: drawn a quarter as often as each other reward. |
 | **Supplies** | 3 consumable picks. |
 | **Cash** | 100 gold. |
 
 - Fights usually offer two portals with **different** rewards, and a reward is not offered right after you just got it (unless nothing else is left).
-- New Ability only appears while a slot is free, Upgrade Ability while a skill can still level, Relic while a relic is left to offer. In co-op a reward shows up if any hero can use it.
+- New Ability only appears while a slot is free, Upgrade Ability while a regular skill can still level, Relic while a relic is left to offer. In co-op a reward shows up if any hero can use it.
 - **Every hero gets their own reward** in their own window. The portals appear once everyone is done.
 
 ### Skills, levels and paths
@@ -70,7 +70,7 @@ Room 9 of every floor can be the Shop instead of a fight. The merchant has a sep
 |---|---|
 | 2 relics | 200 gold each |
 | 2 consumables | 50 gold each |
-| 1 skill upgrade | 100 gold |
+| 1 skill upgrade (the only way to upgrade your ultimate) | 100 gold |
 
 Bargain (Shard Shop) lowers the prices by 20% per rank. The window opens when you enter; select the merchant to open it again (with **Keep Hero Selected** on, your hero stays selected and clicking other units selects it again; the button sits where Patrol was, hotkey P, and turns it on and off).
 Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and is only spent here. It does not carry over to the next run.
