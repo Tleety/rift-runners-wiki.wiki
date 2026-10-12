@@ -72,7 +72,7 @@ Room 9 of every floor can be the Shop instead of a fight. The merchant has a sep
 | 2 consumables | 50 gold each |
 | 1 skill upgrade | 100 gold |
 
-Bargain (Shard Shop) lowers the prices by 20% per rank. The window opens when you enter; select the merchant to open it again.
+Bargain (Shard Shop) lowers the prices by 20% per rank. The window opens when you enter; select the merchant to open it again (your hero stays selected; it can't be deselected while it's alive).
 Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and is only spent here. It does not carry over to the next run.
 
 ## Voting on portals (co-op)
