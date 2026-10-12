@@ -206,11 +206,11 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnhowlofterror.png" width="40" alt="Keep Away"> *Volley · cooldown 13.4→12.47 s*
 
-For 4 seconds, every enemy that comes within 300 of you is shot for 52→126% of your attack damage, each at most every 0.5 seconds.
+For 4 seconds, every enemy that comes within 300 of you is shot for 52→126% of your attack damage, each at most every 0.5 seconds, and knocked back out to 300 (bosses are not moved).
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Repel**: Its shots knock enemies back out to 300; bosses are not moved.
+- **Crippling Shots**: Its shots also slow enemies for 2 seconds, bosses too.
   - **Pileup**: Enemies knocked into each other are stunned for 1 second.
   - **Escort**: It also shoots enemies that come close to allies within 600 of you.
 - **Thorn Ring**: The ring stays where you cast it for 6 seconds; you can walk away from it.
