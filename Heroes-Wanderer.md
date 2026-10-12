@@ -19,7 +19,7 @@ Moving builds **Momentum**, standing still drains it. He can't be slowed. Every 
 
 ## Resource and innate
 
-**Momentum** (0-10): moving builds stacks, standing still drains them. Many of the Wanderer's skills grow stronger with it. The Wanderer can't be slowed.
+**Momentum** (0-10): moving builds stacks, standing still drains them. Moving on at full Momentum fills a **buffer** of 3 more (the white segment at the end of the bar); standing still drains the buffer first, so you keep full Momentum for 1.5 seconds longer. Spending Momentum empties the buffer. Many of the Wanderer's skills grow stronger with it. The Wanderer can't be slowed.
 
 <img src="images/paswindlance.png" width="32" alt="Roadwind"> **Roadwind** (innate): moving builds Momentum 30% faster. At full Momentum you gain +80 movement speed and +30% attack speed.
 
