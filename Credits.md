@@ -1,6 +1,6 @@
 # Credits
 
-*Map version 1.1*
+*Map version 1.2*
 
 **Rift Runners** is made by **Tleety**.
 

@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnarthas.png" width="64" alt="Blood Knight">
 
-*Map version 1.1*
+*Map version 1.2*
 
 > A death-sworn knight who fights on the brink.
 
