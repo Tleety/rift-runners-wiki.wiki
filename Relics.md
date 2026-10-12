@@ -50,6 +50,7 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btnstormhammer.png" width="32" alt="Giant Slayer"> **Giant Slayer** | You deal 60% more damage to minibosses and bosses, but 15% less to every other enemy. Your minions share it. | All |
 | <img src="images/btndrum.png" width="32" alt="War Drum"> **War Drum** | For the first 8 seconds of every room you deal 50% more damage and your cooldowns recover twice as fast. | All |
 | <img src="images/btnicytreasurebox.png" width="32" alt="Hoarder's Crown"> **Hoarder's Crown** *(locked)* | Floor bosses give you 2 relic picks instead of 1. | All |
+| <img src="images/btnmerchant.png" width="32" alt="Merchant's Ledger"> **Merchant's Ledger** | The Shop never runs out: everything you buy there is replaced right away by something new of the same kind (another relic, consumable or skill upgrade). | All |
 | <img src="images/btncannibalize.png" width="32" alt="Sanguine Feast"> **Sanguine Feast** | Every enemy you (or your minions) kill heals you for 3% of your max life. | All |
 | <img src="images/btnmagicalsentry.png" width="32" alt="Widening Lens"> **Widening Lens** | Your area skills hit a 25% bigger area (circles, lines and the range they search for targets). | All |
 | <img src="images/btncommand.png" width="32" alt="Killing Spree"> **Killing Spree** | Every enemy you kill within 3 seconds of the last adds a stack: +5% damage per stack, up to 10. 3 seconds without a kill and they are gone. Your minions share it. | All |
