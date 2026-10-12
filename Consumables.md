@@ -1,6 +1,6 @@
 # Consumables
 
-*Map version 1.5*
+*Map version 1.6*
 
 Consumables are the only things that go in your hero's **6 inventory slots** (relics never do), one per slot: they don't
 stack, so you carry at most 6. Use them like any item: click the item or press its inventory key.

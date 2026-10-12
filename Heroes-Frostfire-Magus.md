@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnjaina.png" width="64" alt="Frostfire Magus">
 
-*Map version 1.5*
+*Map version 1.6*
 
 > A caster who juggles fire and ice.
 

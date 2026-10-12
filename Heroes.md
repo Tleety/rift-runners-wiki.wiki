@@ -1,6 +1,6 @@
 # Heroes
 
-*Map version 1.5*
+*Map version 1.6*
 
 Five heroes, each with their own resource, an innate passive and three builds. Pick one at the start of every run from
 3 random cards (only unlocked heroes are offered). In co-op every player gets a different hero while there are enough to go round.
