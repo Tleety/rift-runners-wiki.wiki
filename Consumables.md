@@ -37,8 +37,8 @@ These work once, at once or for a few seconds.
 
 ## Tonics
 
-Tonics last a number of **fight rooms** instead of seconds. While one is on, your hero shows its status icon, and every fight
-room start tells you which tonics are still on.
+Tonics last a number of **fight rooms** instead of seconds. While one is on, your hero shows its status icon (hover it for the
+rooms left), and every fight room start tells you which tonics are still on.
 
 | Tonic | Effect | Lasts |
 |---|---|---|
