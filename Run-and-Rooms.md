@@ -79,7 +79,7 @@ Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and 
 
 - Every active hero (alive and not downed) standing on a portal votes for it.
 - If every active hero stands on the same portal for 1 second, it is taken at once (solo: stand on it for 1 second).
-- Otherwise the first vote starts a **10 second** countdown; when it ends, the portal with the most votes wins (ties at random).
+- Otherwise the first vote starts a **10 second** countdown; when it ends, the portal with the most votes wins (ties at random). If everyone steps off the portals, the countdown stops; the next vote starts it again.
 - A hero standing on a portal when it appears only votes for it after stepping off once, so nobody walks into the next room by accident.
 
 ## Down and revive (co-op)
