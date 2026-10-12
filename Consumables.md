@@ -2,8 +2,8 @@
 
 *Map version 1.0*
 
-Consumables are the only things that go in your hero's **6 inventory slots** (relics never do). Several of the same kind
-stack in one slot, up to 10. Use them like any item: click the item or press its inventory key.
+Consumables are the only things that go in your hero's **6 inventory slots** (relics never do), one per slot: they don't
+stack, so you carry at most 6. Use them like any item: click the item or press its inventory key.
 
 ## Getting consumables
 
@@ -15,10 +15,10 @@ Consumables are never dropped on the ground. Instead you **pick 1 of 3** cards:
 | Clearing a Miniboss room | 1 pick |
 | Clearing a Boss room | 2 picks |
 | **Supplies** reward | 3 picks (6 from an elite room) |
-| **Shop** merchant | 2 consumables for sale, 50 gold each |
+| **Shop** merchant | 2 consumables for sale, 50 gold each (not with a full bag) |
 
 - The 3 cards are always different consumables. Healing Potion and Renewal Potion are three times as common as the others.
-- A card whose item doesn't fit in your bag (no free slot and no stack of it with room) can't be taken.
+- A card whose item doesn't fit in your bag (no free slot) can't be taken.
 - **Skip** passes a pick. **Reroll** draws new cards and uses one of the run's rerolls (Rerolls in the [Shard Shop](Shard-Shop)).
 - The consumable picks of a room come before its other reward.
 
