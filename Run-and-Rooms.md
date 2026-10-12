@@ -1,0 +1,139 @@
+# Runs and Rooms
+
+*Map version 1.0*
+
+## A run
+
+1. **Hero pick.** Every player picks a hero from 3 random cards (only heroes you have unlocked). In co-op each player
+   is offered heroes nobody has picked yet; if someone takes a hero you still have on your cards, your cards are rolled again.
+   The **Shard Shop** button sits under the cards.
+2. **Start room.** You get your hero's innate skill and **1 free New Ability pick** (more with Prepared), then any Heirloom
+   relic picks. Gold starts at 0 (plus Fortune).
+3. **Rooms.** Every room is built in the same arena with a new layout. Clear it, take your rewards, then choose the next room through a portal.
+4. **Floors.** Each floor has 10 rooms and ends with a boss. Beating the boss moves you to the next floor.
+5. **The end.** The run ends when no hero is left standing. A new run starts with a new hero pick. Shards you earned are kept.
+
+There is no last floor: the three floor themes repeat (floor 4 is the Whispering Woods again) with stronger creeps,
+tougher enemies and bosses that bring their later moves sooner. See [Bosses](Bosses).
+
+## Floor layout
+
+| Room | What it is |
+|---|---|
+| 1-4 | Fights (Combat or Elite), chosen by their reward |
+| 5 | **Miniboss** (its reward is a relic pick) |
+| 6-8 | Fights |
+| 9 | A choice: the **Shop** or one more fight |
+| 10 | **Boss** (a relic pick after the fight, and your hero heals to full) |
+
+After the boss, two portals lead to room 1 of the next floor.
+
+## Portals and rewards
+
+After a clear, portals appear at the north end of the arena. Each is labelled with the **reward** you get when you
+**clear the room behind it** (for example "Cash", "Elite: New Ability x2", "Miniboss: Relic", "Shop").
+
+| Reward | What you get |
+|---|---|
+| **New Ability** | Learn a skill for an empty slot: pick 1 of 3 cards (4 with Wider Choice). |
+| **Upgrade Ability** | Raise one of your skills by a level: pick 1 of 3 cards. |
+| **Relic** | Pick 1 of 3 relics. Rare: drawn a quarter as often as each other reward. |
+| **Supplies** | 3 consumable picks. |
+| **Cash** | 100 gold. |
+
+- Fights usually offer two portals with **different** rewards, and a reward is not offered right after you just got it (unless nothing else is left).
+- New Ability only appears while a slot is free, Upgrade Ability while a skill can still level, Relic while a relic is left to offer. In co-op a reward shows up if any hero can use it.
+- **Every hero gets their own reward** in their own window. The portals appear once everyone is done.
+
+### Skills, levels and paths
+
+- Skills sit on **Q W E R T**: light, heavy, movement, defense and ultimate. Each slot holds one skill, picked from the hero's three builds.
+- The ultimate (T) is only offered once Q, W, E and R are all filled.
+- Regular skills have 10 levels, ultimates 3. At skill level 3 and 6 (ultimates: 2 and 3) an upgrade asks you to pick one of two **upgrade paths** instead of raising numbers; the second pick is one of the two branches under your first.
+- Upgrade cards show every number that changes as old » new.
+- Hero levels come only from clears (Combat +1, Elite +2, Miniboss +2) and only raise stats. Skills come only from rewards.
+
+## Elite rooms
+
+From room 3 on, each offered fight has a 25% chance to be **Elite**:
+
+- creeps one tier stronger (fewer of them),
+- **double reward** (two skill or relic picks, 200 gold, 6 consumable picks),
+- 2 hero levels and twice the Shards of a normal fight,
+- the Gravecaller's golem gets a body part.
+
+## The Shop
+
+Room 9 of every floor can be the Shop instead of a fight. The merchant has a separate stock for each player, and each item can be bought once:
+
+| Item | Price |
+|---|---|
+| 2 relics | 200 gold each |
+| 2 consumables | 50 gold each |
+| 1 skill upgrade | 100 gold |
+
+Bargain (Shard Shop) lowers the prices by 20% per rank. The window opens when you enter; select the merchant to open it again.
+Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and is only spent here. It does not carry over to the next run.
+
+## Voting on portals (co-op)
+
+- Every active hero (alive and not downed) standing on a portal votes for it.
+- If every active hero stands on the same portal for 1 second, it is taken at once (solo: stand on it for 1 second).
+- Otherwise the first vote starts a **10 second** countdown; when it ends, the portal with the most votes wins (ties at random).
+- A hero standing on a portal when it appears only votes for it after stepping off once, so nobody walks into the next room by accident.
+
+## Down and revive (co-op)
+
+- A killing blow on a hero while another hero is still fighting puts that hero **down** instead: it lies in a green revive circle (radius 180), can't act and can't be hurt.
+- Stand in the circle to revive: one ally takes 4 seconds; each extra ally adds 50% speed (up to twice as fast). An empty circle drains back to 0 over 8 seconds.
+- Each hero can be revived **twice per fight**: with 60% life the first time, 30% the second. The next killing blow kills it until the room is cleared.
+- Getting up gives 1 second of invulnerability.
+- Clearing the room gets every downed and fallen hero back up with at least 50% life.
+- The last hero standing is never downed: its killing blow kills it. When no hero is active, the run ends.
+- Second Chance (Shard Shop) and Phoenix Feather (relic) save you before you would go down.
+
+## Enemies and scaling
+
+**Run progress.** Enemies start soft and grow every room. Progress counts rooms across floors (10 per floor).
+
+| Room of the run | Enemy life | Enemy damage |
+|---|---|---|
+| Floor 1, room 1 | 65% | 60% |
+| Floor 1, room 5 (first miniboss) | 100% | 100% |
+| Floor 1, boss | 128% | 113% |
+| Floor 2, boss | 208% | 145% |
+| Floor 3, boss | 339% | 185% |
+
+After the first miniboss, life grows 5% and damage 2.5% per room, compounding. Creeps also step up one tier per floor
+and once more after each miniboss (elites one tier higher still). Bosses have 5 times the life of their base unit on top.
+
+**Room sizes (solo).** Combat rooms hold 2 + floor number + (room ÷ 4) enemies, up to 10. Elite rooms hold fewer but stronger ones.
+Minibosses come with a few adds; bosses start alone and bring their own adds.
+
+**Party size.** Rooms are tuned for one hero. Every extra hero (downed ones too) adds:
+
+| Heroes | Enemies per room (cap) | Enemy life | Miniboss / boss life |
+|---|---|---|---|
+| 1 | 10 | 100% | 100% |
+| 2 | 15 | 125% | 170% |
+| 3 | 20 | 150% | 240% |
+| 4 | 25 | 175% | 310% |
+| 5 | 30 | 200% | 380% |
+| 6 | 30 | 225% | 450% |
+
+Enemy counts grow 50% per extra hero; enemy damage stays the same (every hero has their own life).
+
+**Kill credit.** A kill counts for the last hitter and for every hero who dealt at least 20% of the party's damage to that enemy.
+On-kill effects (relics, Lucky Chest, Volatile Brew) use it.
+
+## Rewards per clear at a glance
+
+| Room | Hero levels | Shards | Consumable picks | Other |
+|---|---|---|---|---|
+| Combat | +1 | 1 x floor | 25% chance of 1 | its portal reward |
+| Elite | +2 | 2 x floor | 25% chance of 1 | its portal reward x2 |
+| Miniboss | +2 | 5 x floor | 1 | a relic pick |
+| Boss | - | 10 x floor | 2 | a relic pick, full heal |
+
+Recovery (Shard Shop) heals you on every clear. A damage meter (top right) ranks the party by damage, healing and damage taken,
+per room or per run, and shows a breakdown when you click a player. The in-game quest log (F9) explains how to show or hide it.

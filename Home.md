@@ -1,1 +1,52 @@
-Welcome to the rift-runners-wiki wiki!
+# Rift Runners Wiki
+
+*Map version 1.0*
+
+**Rift Runners** is a co-op roguelite custom map for **Warcraft III: Reforged**, for **1 to 6 players**.
+Pick a hero, fight through the rifts room by room, choose your path through portals, and build your hero up with new skills,
+upgrade paths, relics and consumables until you fall. Then spend the Shards you earned and go again.
+
+## How a run goes
+
+1. **Pick a hero** from three random cards: the [Wanderer](Heroes-Wanderer), [Frostfire Magus](Heroes-Frostfire-Magus),
+   [Gravecaller](Heroes-Gravecaller), [Blood Knight](Heroes-Blood-Knight) or [Ranger](Heroes-Ranger).
+2. **Learn your first skill**, then step onto a portal.
+3. **Clear rooms.** Every room is a fresh arena full of enemies. When it is clear you get the reward its portal promised
+   (New Ability, Upgrade Ability, Relic, Supplies or Cash), and new portals show what the next rooms offer.
+4. **Floors** are 10 rooms: four fights, a **miniboss**, more fights, a chance to visit the **Shop**, and a **boss**.
+   The floors cycle through the Whispering Woods, the Frozen Wastes and the Burning Depths, harder every time.
+5. **The run ends** when every hero has fallen. Cleared rooms paid you **Shards**, which you keep for the
+   [Shard Shop](Shard-Shop): permanent upgrades, new heroes and new relics.
+
+## Quick start
+
+- Your skills are on **Q W E R T**: light, heavy, movement, defense, ultimate. Heroes have no mana; only cooldowns limit you.
+- Every slot offers a skill from each of your hero's three **builds**. Sticking to one build unlocks its relics.
+- Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus): it is the key to every hero.
+- Read the portal labels. **Elite** rooms are harder but give their reward twice.
+- Relics show at the top left; hover them. Consumables go in your six item slots and stack.
+- In co-op, stand on a portal to vote for it. A fallen ally lies in a green circle: stand in it to revive them.
+- The in-game quest log (**F9**) has a short guide.
+
+New players: start with the **Wanderer** (fast melee) or the **Ranger** (stand still and shoot). Buy **Rerolls**,
+**Vitality** and **Recovery** early in the Shard Shop; the Gravecaller and Blood Knight cost 60 Shards each.
+
+## Pages
+
+| Page | What's in it |
+|---|---|
+| [Heroes](Heroes) | Overview of the five heroes and how skills, builds, levels and upgrade paths work |
+| [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus) · [Gravecaller](Heroes-Gravecaller) · [Blood Knight](Heroes-Blood-Knight) · [Ranger](Heroes-Ranger) | Every skill with numbers, cooldowns and upgrade paths, plus tips |
+| [Relics](Relics) | All 119 relics: any hero, co-op and per hero, with build requirements and locks |
+| [Consumables](Consumables) | Potions, bombs and tonics, and how you get them |
+| [Runs and Rooms](Run-and-Rooms) | Floor layout, rewards, elites, the Shop, portal voting, down and revive, enemy and party scaling |
+| [Bosses](Bosses) | The three floors, their minibosses and bosses, every move and how to beat it |
+| [Shard Shop](Shard-Shop) | Earning Shards, every upgrade with costs, unlocks, and where your save lives |
+| [Credits](Credits) | Icon authors |
+
+## Good to know
+
+- **Players:** 1-6, all on one team. Enemy numbers and life grow with every extra hero.
+- **Saving:** your Shards and unlocks are saved on your computer in
+  `Documents\Warcraft III\CustomMapData\roguelite\profile.pld`. Every player has their own.
+- **Version:** this wiki describes map version 1.0. Numbers may change in later versions.
