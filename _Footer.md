@@ -1,1 +1,1 @@
-Rift Runners v1.2 — a co-op roguelite Warcraft III map
+Rift Runners v1.3 — a co-op roguelite Warcraft III map

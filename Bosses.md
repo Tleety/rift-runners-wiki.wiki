@@ -1,6 +1,6 @@
 # Floors and Bosses
 
-*Map version 1.2*
+*Map version 1.3*
 
 Every floor has a theme with its own terrain, weather, creeps, miniboss (room 5) and boss (room 10). The themes repeat in
 this order, getting harder every time round:

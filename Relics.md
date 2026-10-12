@@ -1,6 +1,6 @@
 # Relics
 
-*Map version 1.2*
+*Map version 1.3*
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).

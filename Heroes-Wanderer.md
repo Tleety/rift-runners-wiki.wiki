@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnheroblademaster.png" width="64" alt="Wanderer">
 
-*Map version 1.2*
+*Map version 1.3*
 
 > A swift blademaster who fights on the move.
 

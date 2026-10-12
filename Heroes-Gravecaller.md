@@ -4,7 +4,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 <img src="images/btnnecromancer.png" width="64" alt="Gravecaller">
 
-*Map version 1.2*
+*Map version 1.3*
 
 > A frail necromancer whose undead fight for him.
 
