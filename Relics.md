@@ -83,7 +83,7 @@ Only offered to the [Wanderer](Heroes-Wanderer).
 | <img src="images/btnrelicrestlessspur.png" width="32" alt="Restless Spur"> **Restless Spur** | - | Momentum no longer drains while you stand still, but every room starts you at 0 Momentum. |
 | <img src="images/btnrelicafterimagesandals.png" width="32" alt="Afterimage Sandals"> **Afterimage Sandals** | Shadow Dancer | Every movement skill leaves an afterimage where it started (Shadow Step one more where it lands). |
 | <img src="images/btnorboflightning.png" width="32" alt="Tempest Heart"> **Tempest Heart** *(locked)* | Windrunner | Every time your Momentum fills up, a gust flies at the nearest enemy for 3x your attack damage. |
-| <img src="images/btnsteelmelee.png" width="32" alt="Bandolier"> **Bandolier** | Blademaster | You can have 3 more blades out, and they stay 2x as long. |
+| <img src="images/btnsteelmelee.png" width="32" alt="Bandolier"> **Bandolier** | Blademaster | Your blades stay 2x as long. |
 | <img src="images/btnrelictwinblades.png" width="32" alt="Circling Blade"> **Circling Blade** | Blademaster | A blade always circles you, hitting each enemy it passes once per turn for 60% of Throwing Knife's damage. Recall throws it too. |
 | <img src="images/btngem.png" width="32" alt="Lodestone"> **Lodestone** | Blademaster | Every blade Recall brings back takes 0.5 second off all your cooldowns. |
 | <img src="images/btnrelicmirrorpath.png" width="32" alt="Mirror Path"> **Mirror Path** *(locked)* | Shadow Dancer | An afterimage that fades dashes to the nearest enemy and bursts, dealing 1.5x your attack damage to every enemy within 250. |
