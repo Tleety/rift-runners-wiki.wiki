@@ -138,7 +138,7 @@ Minibosses come with a few adds; bosses start alone and bring their own adds.
 Enemy counts grow 50% per extra hero; enemy damage stays the same (every hero has their own life).
 
 **Kill credit.** A kill counts for the last hitter and for every hero who dealt at least 20% of the party's damage to that enemy.
-On-kill effects (relics, Lucky Chest, Volatile Brew) use it.
+On-kill effects (relics, Lucky Chest) use it.
 
 ## Rewards per clear at a glance
 

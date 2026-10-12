@@ -46,7 +46,6 @@ rooms left), and every fight room start tells you which tonics are still on.
 | <img src="images/btnitembottledheart.png" width="32" alt="Bottled Heart"> **Bottled Heart** | Restores 30% of your max life at the start of every room (and right away when drunk during a fight). | 6 rooms |
 | <img src="images/btnitemluckychest.png" width="32" alt="Lucky Chest"> **Lucky Chest** | Every enemy you help kill gives you 4 gold. | 6 rooms |
 | <img src="images/btnitemseerseye.png" width="32" alt="Seer's Eye"> **Seer's Eye** | Every relic choice offers 4 relics to choose from. | 7 rooms |
-| <img src="images/btnitemvolatilebrew.png" width="32" alt="Volatile Brew"> **Volatile Brew** | Enemies you kill explode, dealing 20% of their max life to enemies near them. | 5 rooms |
 | <img src="images/btnitemquicksilver.png" width="32" alt="Quicksilver"> **Quicksilver** | Your skill cooldowns are 25% shorter. | 4 rooms |
 
 How the rooms are counted:
@@ -55,7 +54,7 @@ How the rooms are counted:
 - Drunk **during a fight**, that room is its first. Drunk **between rooms** (after a clear, or in the Shop), the next fight room is its first.
 - A tonic stays on through the reward of its last room and wears off when the next fight room starts.
 - Drinking a tonic that is still on adds its rooms.
-- "Help kill" (Lucky Chest, Volatile Brew) uses kill credit: the last hitter and everyone who dealt at least 20% of the party's damage to that enemy.
+- "Help kill" (Lucky Chest) uses kill credit: the last hitter and everyone who dealt at least 20% of the party's damage to that enemy.
 
 ## Relics that help
 
