@@ -100,14 +100,14 @@ Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and 
 |---|---|---|
 | Floor 1, room 1 | 65% | 60% |
 | Floor 1, room 5 (first miniboss) | 100% | 100% |
-| Floor 1, boss | 128% | 113% |
-| Floor 2, boss | 208% | 145% |
-| Floor 3, boss | 339% | 185% |
-| Floor 4, miniboss | 869% | 338% |
-| Floor 4, boss | 2232% | 616% |
-| Floor 5, boss | 14705% | 2044% |
+| Floor 1, boss | 135% | 116% |
+| Floor 2, boss | 248% | 156% |
+| Floor 3, boss | 455% | 209% |
+| Floor 4, miniboss | 1240% | 391% |
+| Floor 4, boss | 3377% | 730% |
+| Floor 5, boss | 25047% | 2544% |
 
-After the first miniboss, life grows 5% and damage 2.5% per room, compounding. After the floor 3 boss it gets much
+After the first miniboss, life grows 6.25% and damage 3% per room, compounding. After the floor 3 boss it gets much
 steeper: every room adds another 15% life and 10% damage on top, also compounding. Creeps also step up one tier per floor
 and once more after each miniboss (elites one tier higher still). Bosses have 5 times the life of their base unit on top.
 
