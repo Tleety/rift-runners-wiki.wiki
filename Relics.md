@@ -199,7 +199,7 @@ Only offered to the [Ranger](Heroes-Ranger).
 | <img src="images/btnweb.png" width="32" alt="Chain Snare"> **Chain Snare** | Trapper | A trap going off sets off your other traps within 300 on the enemies nearest them. |
 | <img src="images/btnmoonstone.png" width="32" alt="Lure"> **Lure** | Trapper | Your armed traps pull enemies within 250 toward them once a second. |
 | <img src="images/btnspikedbarricades.png" width="32" alt="Razor Wire"> **Razor Wire** | Trapper | Tripwire's wires last twice as long and hit twice. |
-| <img src="images/btnbootsofspeed.png" width="32" alt="Stalker's Boots"> **Stalker's Boots** | - | Walking doesn't drain your Focus while it is above half. |
+| <img src="images/btnbootsofspeed.png" width="32" alt="Stalker's Boots"> **Stalker's Boots** | - | Walking drains your Focus 50% slower. |
 | <img src="images/btncoldarrows.png" width="32" alt="Twin String"> **Twin String** | - | At full Focus your auto attack fires a second arrow at its target. |
 
 ## Locked relics

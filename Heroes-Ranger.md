@@ -8,7 +8,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 > An archer who hits hardest when she holds her ground.
 
-Standing still builds **Focus**, walking drains it. At half Focus her attacks fire 2 arrows, at full 3, each at another enemy. Every slot offers a Marksman, a Volley and a Trapper skill.
+Standing still builds **Focus**, walking drains it. At full Focus her attacks fire 2 arrows, the second at another enemy. Every slot offers a Marksman, a Volley and a Trapper skill.
 
 | | |
 |---|---|
@@ -19,7 +19,7 @@ Standing still builds **Focus**, walking drains it. At half Focus her attacks fi
 
 ## Resource and innate
 
-**Focus** (0-100): fills by 25 per second while you stand still, drains by 35 per second while you walk (your movement skills don't drain it). At half your auto attack fires 2 arrows, at full 3, each at the next closest enemy in your attack range.
+**Focus** (0-100): fills by 25 per second while you stand still, drains by 35 per second while you walk (your movement skills don't drain it). At full Focus your auto attack fires 2 arrows, the second at the next closest enemy in your attack range.
 
 <img src="images/pasbtntrueshot.png" width="32" alt="Steady Aim"> **Steady Aim** (innate): your attack range grows with your Focus, up to +200 at full.
 
@@ -282,6 +282,6 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 ## Tips
 
-- Plant your feet: half Focus means two arrows per attack, full Focus three.
+- Plant your feet: full Focus means two arrows per attack.
 - Roll Back, Fall Back and Tripwire keep your Focus, so use them instead of walking.
 - Trappers gain Focus from traps going off, so a trap line lets you reposition without losing much.
