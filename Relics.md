@@ -1,6 +1,6 @@
 # Relics
 
-*Map version 1.3*
+*Map version 1.4*
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
@@ -42,7 +42,7 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btnrelicspellblade.png" width="32" alt="Spellblade"> **Spellblade** | Casting a spell empowers your next 2 attacks: each also blasts enemies around the target for 60% of the hit. | All |
 | <img src="images/btnrelicphoenixfeather.png" width="32" alt="Phoenix Feather"> **Phoenix Feather** *(locked)* | Once per floor, a killing blow instead leaves you at 50% life and erupts in flame, dealing 30 damage per hero level around you. | All |
 | <img src="images/btnrelicbloodpact.png" width="32" alt="Blood Pact"> **Blood Pact** | All your skills' cooldowns are 40% shorter, but every cast costs 5% of your max life. It never takes your last point of life. | All |
-| <img src="images/btnrelicvampiricgoblet.png" width="32" alt="Vampiric Goblet"> **Vampiric Goblet** | Your attacks and spells heal you for 20% of their damage. Healing beyond full life becomes a shield (up to 30% of your max life) that slowly fades. | All |
+| <img src="images/btnrelicvampiricgoblet.png" width="32" alt="Vampiric Goblet"> **Vampiric Goblet** | Your attacks heal you for 10% of their damage, your skills for 5%. | All |
 | <img src="images/btnchestofgold.png" width="32" alt="Greedy Idol"> **Greedy Idol** | Every room you clear pays 15 gold per floor, and Cash rewards are x1.5. But enemies have 25% more life. | All |
 | <img src="images/btnthoriumarmor.png" width="32" alt="Retribution Plate"> **Retribution Plate** | Damage you take charges the plate. Once it holds 30% of your max life, it releases a nova dealing 50% of the stored damage to every enemy within 350 of you. | All |
 | <img src="images/btnsoulgem.png" width="32" alt="Soul Lantern"> **Soul Lantern** *(locked)* | Every enemy you or your allies kill releases a wisp that seeks the nearest enemy, dealing 15 damage per hero level. | All |
@@ -51,6 +51,7 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btndrum.png" width="32" alt="War Drum"> **War Drum** | For the first 8 seconds of every room you deal 50% more damage with attacks and skills and your cooldowns recover twice as fast. Your minions share the damage bonus. | All |
 | <img src="images/btnicytreasurebox.png" width="32" alt="Hoarder's Crown"> **Hoarder's Crown** *(locked)* | Floor bosses give you 2 relic picks instead of 1. | All |
 | <img src="images/btnmerchant.png" width="32" alt="Merchant's Ledger"> **Merchant's Ledger** | The Shop never runs out: everything you buy there is replaced right away by something new of the same kind (another relic, consumable or skill upgrade). | All |
+| <img src="images/btnfountainoflife.png" width="32" alt="Brimming Font"> **Brimming Font** | Healing beyond your full life (from any source) becomes a shield, up to 30% of your max life, that slowly fades. | All |
 | <img src="images/btncannibalize.png" width="32" alt="Sanguine Feast"> **Sanguine Feast** | Every enemy you (or your minions) kill heals you for 3% of your max life. | All |
 | <img src="images/btnmagicalsentry.png" width="32" alt="Widening Lens"> **Widening Lens** | Your area skills hit a 25% bigger area (circles, lines and the range they search for targets). | All |
 | <img src="images/btncommand.png" width="32" alt="Killing Spree"> **Killing Spree** | Every enemy you kill within 3 seconds of the last adds a stack: +5% damage with attacks and skills per stack, up to 10. 3 seconds without a kill and they are gone. Your minions share it. | All |

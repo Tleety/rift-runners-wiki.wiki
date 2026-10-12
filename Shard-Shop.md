@@ -1,6 +1,6 @@
 # Shards and the Shard Shop
 
-*Map version 1.3*
+*Map version 1.4*
 
 **Shards** are the currency you keep between runs and between games. They show in the resource bar in place of lumber,
 and on the hero pick screen.
