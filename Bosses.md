@@ -13,6 +13,7 @@ this order, getting harder every time round:
 
 ## How boss fights work
 
+- **Introduction:** when a miniboss or boss room starts, the picture freezes and zooms in on it while its name is shown. Then you can move again, and 1 second later the fight starts (it can't be hurt before that).
 - Minibosses and bosses get a big life bar at the top of the screen with their name, phase marks and a status line that tells you what to do in special moments.
 - **Telegraphs:** almost every move is marked on the ground in red first (circles, lines, cones, rings with a gap). Step out of the red before it lands.
 - **Phases:** bosses change phase at 70% and 35% life, minibosses at 50%. A phase change starts with a roar: 1.5 seconds where the boss can't be hurt or moved.
