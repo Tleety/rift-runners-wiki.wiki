@@ -37,7 +37,7 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | R | <img src="images/btncyclone.png" width="24" alt="Hurricane Run"> Hurricane Run | <img src="images/btnstarfall.png" width="24" alt="Steel Rain"> Steel Rain | <img src="images/btnomnislash.png" width="24" alt="Thousand Roads"> Thousand Roads |
 
 - **Windrunner**: damage that grows with Momentum. Keep moving and cash it in.
-- **Blademaster**: thrown **blades** stick in an enemy or the ground for 8 seconds, with no limit on how many are out. Momentum throws them farther. Recall and Blade Step use them.
+- **Blademaster**: thrown **blades** stick in an enemy or the ground for 8 seconds, with no limit on how many are out. Momentum throws them farther. Recall and Blade Step use them. Once you know a Blademaster skill, the label above the Momentum bar shows how many blades you have out.
 - **Shadow Dancer**: **afterimages** are copies of you that stay for 6 seconds, up to 3 at once (the oldest goes), one more at full Momentum. Once a second each one auto attacks an enemy within 300 for 50% of your attack damage, and they copy your Shadow Dancer strikes.
 
 ## Skills
