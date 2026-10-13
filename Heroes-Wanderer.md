@@ -44,6 +44,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 Numbers written as **a→b** are the skill at level 1 → level 10. Regular skills have 10 levels, ultimates 3. At levels 3 and 6 (ultimates: 2 and 3) you pick an upgrade path instead of bigger numbers, so level 10 has eight steps of growth. Ultimate numbers never grow: their levels are all path picks.
 
+**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A mastered skill's button gets a gold border.
+
 ### Q - Light
 
 #### Gale Slash
@@ -56,10 +58,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Crosswind**: The slash also sends a wind blade forward for 60% of its damage, hitting every enemy in its line.
   - **Triple Gale**: Sends 3 wind blades: one straight ahead and one to each side.
+    - **Mastery** (level 10): Sends 5 wind blades in a wider fan.
   - **Piercing Gust**: The wind blade flies 50% farther and knocks enemies back.
+    - **Mastery** (level 10): The wind blade flies 1500 and knocks enemies back twice as far.
 - **Flowing Cut**: Every enemy hit gives you 1 Momentum.
   - **Riding High**: Cast at full Momentum, its cooldown is halved.
+    - **Mastery** (level 10): Cast at full Momentum, only 25% of its cooldown is left.
   - **Full Circle**: The slash becomes a full circle around you.
+    - **Mastery** (level 10): Slashes the full circle a second time 0.3 seconds later.
 
 #### Throwing Knife
 
@@ -71,10 +77,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Fan**: Throws 3 knives in a cone.
   - **Wide Fan**: Throws 5 knives.
+    - **Mastery** (level 10): Throws 9 knives.
   - **Barbed**: Every blade stuck in an enemy deals it damage every second while it stays in.
+    - **Mastery** (level 10): Stuck blades deal double damage.
 - **Heavy Knife**: Throws one big knife for 150% damage that passes through every enemy and sticks in the ground at the end.
   - **Ricochet**: It bounces between 3 enemies, then sticks in the last.
+    - **Mastery** (level 10): It bounces between 6 enemies and leaves a blade in every one.
   - **Pinning**: Every enemy it passes through is pinned in place (stunned) for 1 second.
+    - **Mastery** (level 10): Enemies stay pinned for 2 seconds.
 
 #### Shadow Strike
 
@@ -86,10 +96,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Shared Shadow**: Your afterimages hit for 80% instead of 50%.
   - **Crossfire**: Each afterimage cuts a line from where it stands through the target, hitting every enemy on it.
+    - **Mastery** (level 10): The lines are twice as wide and reach twice as far past the target.
   - **Doubling**: 25% chance to leave a new afterimage where you stand.
+    - **Mastery** (level 10): Always leaves a new afterimage.
 - **Shadow Bind**: Marks the target for 3 seconds. Your afterimages keep striking it every 0.8 seconds.
   - **Shadow Feast**: If the marked target dies, every afterimage lasts its full time again.
+    - **Mastery** (level 10): When the marked target dies, every afterimage also strikes the nearest enemy for Shadow Strike's full damage.
   - **Exposed**: The marked target takes +20% damage from you.
+    - **Mastery** (level 10): The marked target takes +40% damage from the whole party.
 
 ### W - Heavy
 
@@ -103,10 +117,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Overflow**: Spends only half your Momentum, for 75% of the damage.
   - **Chain Storm**: Every enemy hit sends lightning to 2 more enemies for 50% damage.
+    - **Mastery** (level 10): The lightning jumps to 4 more enemies.
   - **Afterwind**: Leaves a storm on the line for 3 seconds that deals 30% of the strike's damage per second.
+    - **Mastery** (level 10): The storm lasts 6 seconds.
 - **Lunge**: You dash along the line with the strike.
   - **Finisher**: Deals double damage to enemies below 30% life. A kill resets its cooldown.
+    - **Mastery** (level 10): Double damage below 60% life, and a kill gives back all the Momentum spent.
   - **Eye of the Storm**: Pulls enemies within 350 to where you land.
+    - **Mastery** (level 10): Pulls enemies within 700 and stuns them for 1 second.
 
 #### Recall
 
@@ -118,10 +136,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Ripping Recall**: Blades stuck in enemies tear out for 2x damage.
   - **Shrapnel**: Each blade explodes when it reaches you, hitting enemies within 220 for 50% damage.
+    - **Mastery** (level 10): The explosions reach 440.
   - **Hungry Steel**: Each blade that reaches you heals you 3% of your max life.
+    - **Mastery** (level 10): Each blade heals you 6% of your max life.
 - **Redirect**: The blades fly to the enemy nearest you instead of to you.
   - **Converge**: Each blade explodes where they meet, hitting enemies within 250 for 60% damage.
+    - **Mastery** (level 10): Each blade explodes a second time 0.3 seconds later.
   - **Boomerang Loop**: They fly on through the enemy and back to you, hitting again.
+    - **Mastery** (level 10): They loop 2 times: to the enemy, back to you, and again.
 
 #### Echo Blade
 
@@ -133,10 +155,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Lingering Echo**: Every afterimage that swings starts its 6 seconds over.
   - **Double Echo**: They all swing again 0.4 seconds later.
+    - **Mastery** (level 10): They swing 3 times.
   - **Dark Wave**: Their swings reach 150% as far.
+    - **Mastery** (level 10): Their swings reach 200% as far and knock enemies back.
 - **Shadow Burst**: Your afterimages, the new one too, explode instead of swinging, hitting enemies within 250 for 120% damage.
   - **Terror**: Enemies hit by an explosion run away for 1 second.
+    - **Mastery** (level 10): Enemies run away for 2 seconds.
   - **Soul Return**: Each exploded afterimage takes 2 seconds off Echo Blade's cooldown.
+    - **Mastery** (level 10): Each exploded afterimage takes 4 seconds off the cooldown.
 
 ### E - Movement
 
@@ -150,10 +176,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Razor Lane**: Enemies in the lane are slowed and take damage every second.
   - **Gust Wall**: Ranged attacks can't hit you while you're in the lane.
+    - **Mastery** (level 10): Ranged attacks the lane stops hit their shooter instead.
   - **Jet Stream**: The lane also makes you attack 40% faster.
+    - **Mastery** (level 10): You attack 80% faster, until 3 seconds after you leave the lane.
 - **Double Dash**: Holds 2 charges.
   - **Backdraft**: A dash within 2 seconds of the last one takes you back to where that one started.
+    - **Mastery** (level 10): The dash back doesn't use a charge.
   - **Cutting Wind**: Dashes hit every enemy you pass through.
+    - **Mastery** (level 10): Dashes deal double damage and knock the enemies you pass aside.
 
 #### Blade Step
 
@@ -165,10 +195,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Whirl Step**: The slash deals +25% damage for each other blade within 500.
   - **Chain Step**: You can cast it again within 2 seconds to step to another blade.
+    - **Mastery** (level 10): You can step 2 more times within the window.
   - **Quick Hands**: Picking up a blade resets Throwing Knife's cooldown.
+    - **Mastery** (level 10): Picking up a blade also resets Recall's cooldown.
 - **Leave Steel**: The blade stays where it is after you step to it.
   - **Anchor**: Stepping to a blade stuck in an enemy stuns it for 1 second.
+    - **Mastery** (level 10): The stun lasts 2 seconds, and the enemy takes Recall's damage.
   - **Parting Throw**: You throw a knife onward when you arrive.
+    - **Mastery** (level 10): You throw 3 knives in a fan.
 
 #### Shadow Step
 
@@ -180,10 +214,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Twin Step**: Leaves two afterimages: one where you started and one halfway.
   - **Shadow Path**: Enemies along your path take damage for each afterimage you have.
+    - **Mastery** (level 10): The path deals double damage and slows enemies for 2 seconds.
   - **Quick Step**: Holds 2 charges.
+    - **Mastery** (level 10): Holds 3 charges.
 - **Ambush**: Your next attack within 4 seconds deals 2x damage.
   - **Vanish**: You are invisible for 2 seconds after stepping.
+    - **Mastery** (level 10): You are invisible for 4 seconds, and the Ambush waits until it ends.
   - **Behind You**: Stepping next to an enemy puts you behind it with a slash.
+    - **Mastery** (level 10): Every afterimage also strikes the enemy you step behind.
 
 ### D - Defense
 
@@ -197,10 +235,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Counter Gust**: Every dodged attack strikes the attacker back.
   - **Riposte Storm**: The counters also hit enemies within 200 of the attacker.
+    - **Mastery** (level 10): The counters deal double damage to enemies within 400.
   - **Untouchable**: Every dodge adds 0.5 seconds, up to 3 more.
+    - **Mastery** (level 10): Dodges keep adding time, with no limit.
 - **Wind Barrier**: Instead of dodging, you get a shield for 4 seconds that grows with your Momentum.
   - **Burst Barrier**: When the shield breaks or runs out, it knocks back enemies within 300.
+    - **Mastery** (level 10): The burst also deals the shield's full size as damage.
   - **Second Wind**: If the shield breaks, you heal 50% of its full size.
+    - **Mastery** (level 10): Heals 100% of the shield's size, and the first time it breaks it comes back at 50%.
 
 #### Blade Ward
 
@@ -212,10 +254,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Steel Storm**: The spinning blades hurt enemies they touch.
   - **Widening Orbit**: The circle grows to 450 over the duration.
+    - **Mastery** (level 10): 6 blades spin around you (the damage cut stays the same).
   - **Parry**: Ranged attacks can't hit you while it lasts.
+    - **Mastery** (level 10): Parried ranged attacks hit their shooter instead.
 - **Reflect**: Every hit you take while it lasts throws a knife back at the attacker.
   - **Iron Skin**: You have +1.5 armor for every blade out in the arena.
+    - **Mastery** (level 10): +3 armor for every blade out.
   - **Last Stand**: Once per room, a hit that would kill you uses up all your blades (at least 1) and makes you invulnerable for 2 seconds.
+    - **Mastery** (level 10): Works 2 times per room.
 
 #### Switch
 
@@ -227,10 +273,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Thorned Shade**: Enemies hitting the decoy take damage back.
   - **Shade Burst**: The decoy explodes when it dies or ends, hitting enemies within 300.
+    - **Mastery** (level 10): The explosion deals double damage within 600.
   - **Long Taunt**: The taunt lasts 4 seconds.
+    - **Mastery** (level 10): The decoy draws enemies within 1000.
 - **Shroud**: After a swap you take 50% less damage for 3 seconds.
   - **Fade Back**: You can cast it again within 3 seconds for free.
+    - **Mastery** (level 10): You can cast it 2 more times within the window.
   - **Regroup**: All your afterimages move next to you after the swap.
+    - **Mastery** (level 10): Each afterimage swings around itself when it arrives, for your attack damage.
 
 ### R - Ultimate
 

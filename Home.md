@@ -23,6 +23,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 
 - Your skills are on **Q W E D R**: light (Q), heavy (W), movement (E), defense (D), ultimate (R). Heroes have no mana; only cooldowns limit you.
 - Every slot offers a skill from each of your hero's three **builds**. Sticking to one build unlocks its relics.
+- Skills pick an upgrade path at levels 3 and 6. The Wanderer's skills also get a **Mastery** at level 10, a bigger
+  version of their second path (gold border on the button).
 - Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus): it is the key to every hero.
 - Read the portal labels. **Elite** rooms are harder but give their reward twice.
 - Watch for [room events](Run-and-Rooms#room-events): a Treasure Goblin to chase, a house to protect, and after some
