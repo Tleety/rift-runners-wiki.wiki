@@ -52,6 +52,7 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btnicytreasurebox.png" width="32" alt="Hoarder's Crown"> **Hoarder's Crown** *(locked)* | Floor bosses give you 2 relic picks instead of 1. | All |
 | <img src="images/btnmerchant.png" width="32" alt="Merchant's Ledger"> **Merchant's Ledger** | The Shop never runs out: everything you buy there is replaced right away by something new of the same kind (another relic, consumable or skill upgrade). | All |
 | <img src="images/btnfountainoflife.png" width="32" alt="Brimming Font"> **Brimming Font** | Healing beyond your full life (from any source) becomes a shield, up to 30% of your max life, that slowly fades. | All |
+| <img src="images/btnresistantskin.png" width="32" alt="Unbending Will"> **Unbending Will** | Stuns, freezes and roots from bosses and minibosses last 50% shorter on you. | All |
 | <img src="images/btncannibalize.png" width="32" alt="Sanguine Feast"> **Sanguine Feast** | Every enemy you (or your minions) kill heals you for 3% of your max life. | All |
 | <img src="images/btnmagicalsentry.png" width="32" alt="Widening Lens"> **Widening Lens** | Your area skills hit a 25% bigger area (circles, lines and the range they search for targets). | All |
 | <img src="images/btncommand.png" width="32" alt="Killing Spree"> **Killing Spree** | Every enemy you kill within 3 seconds of the last adds a stack: +5% damage with attacks and skills per stack, up to 10. 3 seconds without a kill and they are gone. Your minions share it. | All |
@@ -163,7 +164,7 @@ Only offered to the [Blood Knight](Heroes-Blood-Knight).
 |---|---|---|
 | <img src="images/btnpotionofvampirism.png" width="32" alt="Sanguine Chalice"> **Sanguine Chalice** | - | Life you pay for skills fills the chalice. When it holds 25% of your max life, it erupts, dealing 50% of the stored life to every enemy within 350 of you. |
 | <img src="images/btnthorns.png" width="32" alt="Martyr's Thorns"> **Martyr's Thorns** | - | Your attacks no longer heal you. Instead, every attack that hits you deals 60% of its damage back to the attacker and heals you for 15% of it. |
-| <img src="images/btnsacrificialskull.png" width="32" alt="Oath of the Brink"> **Oath of the Brink** | - | Your life can never rise above 50%, but Bloodrage's damage and lifesteal are x2. |
+| <img src="images/btnsacrificialskull.png" width="32" alt="Oath of the Brink"> **Oath of the Brink** | - | Your life can never rise above 50% (healing past it is lost, not overheal), but Bloodrage's damage and lifesteal are x2. |
 | <img src="images/btnringskull.png" width="32" alt="Bleeding Edge"> **Bleeding Edge** | - | Every attack adds a bleed stack to the target. |
 | <img src="images/btncleavingattack.png" width="32" alt="Red Harvest"> **Red Harvest** | Leech | Every 10% of your max life you heal releases a blood nova that deals that much damage to enemies around you. |
 | <img src="images/btnheartofsearinox.png" width="32" alt="Blood Comet"> **Blood Comet** *(locked)* | Low Life | Every movement skill ends in a blood blast that deals 50% of your missing life to enemies around you. |
