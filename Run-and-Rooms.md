@@ -62,7 +62,41 @@ From room 3 on, each offered fight has a 25% chance to be **Elite**:
 - creeps one tier stronger (fewer of them),
 - **double reward** (two skill or relic picks, 200 gold, 6 consumable picks),
 - 2 hero levels and twice the Shards of a normal fight,
-- the Gravecaller's golem gets a body part.
+- the Gravecaller's golem gets a body part,
+- every enemy has an **affix** (shown in front of its name):
+
+| Affix | Effect |
+|---|---|
+| Hasted | 35% faster moves, a third more attacks |
+| Shielded | a shield of half its max life soaks damage first |
+| Vampiric | heals for 60% of the damage it deals |
+| Explosive | 1.2 s after it dies, a red circle blows up for 3 times its attack (radius 260) |
+
+Minibosses and bosses never get an affix.
+
+## Room events
+
+From room 2 of a floor, Combat and Elite rooms can hold an event.
+
+**During the fight** (one at most):
+
+| Event | Chance | What happens |
+|---|---|---|
+| Treasure Goblin | 12% | 5 s into the fight a goblin appears and runs from you. Every 10% of its life you take off pays every hero 6 + 3 × floor gold. Killing it pays 40 + 20 × floor gold each and gives everyone a consumable pick after the clear. After 15 s it escapes. 10% of goblins are **golden** (50% more life): their kill gives a relic pick instead. The room isn't cleared while the goblin is still out. |
+| Hermit's House | 10% | A house stands in the arena and every second enemy goes for it. If it still stands when the room is clear, the hermit teaches everyone an upgrade (an Upgrade Ability pick). |
+
+**After the clear** (30% of the rooms without a fight event): something waits between the portals.
+Stand at it (every player's hero, for 1.5 s) to use it, or ignore it and take a portal.
+
+| Event | What happens |
+|---|---|
+| Cursed Chest | Everyone picks a relic, but the next fight room is **cursed** (the curse shows under the portal labels): either *Hardened* (enemies have 50% more life) or every enemy gets the same affix (Hasted, Shielded, Vampiric or Explosive). Minibosses and bosses are never cursed. |
+| Blood Altar | Personal: each player may use it once. You lose 30% of your max life (it never kills) and click one of your relics at the top left to give it up; you get 2 random relics for it. Only shows when someone has a relic. |
+| Champion's Banner | A champion steps in: a creep one tier stronger than the room's, with 9 times the life and 60% more damage, a name card and a life bar. Beat it and everyone picks a relic. |
+| Horde Brazier | Up to 4 waves (5, 7, 9 and 11 enemies solo, stronger every second wave). Each cleared wave adds to the spoils: 100 gold, then 3 consumable picks, then an upgrade, then a relic. After a wave, stand at the brazier for the next one or at the chest to take the spoils. |
+
+If the whole party falls against a champion or a horde, nobody dies: the enemies leave, everyone gets up and the
+challenge's reward (all the spoils) is lost. Bots never use these; they only show when a person plays.
 
 ## The Shop
 

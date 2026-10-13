@@ -25,6 +25,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 - Every slot offers a skill from each of your hero's three **builds**. Sticking to one build unlocks its relics.
 - Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus): it is the key to every hero.
 - Read the portal labels. **Elite** rooms are harder but give their reward twice.
+- Watch for [room events](Run-and-Rooms#room-events): a Treasure Goblin to chase, a house to protect, and after some
+  clears a chest, altar, champion or horde you can take on for more rewards.
 - Relics show at the top left; hover them. Consumables go in your six item slots, one per slot.
 - A skill, relic or consumable choice can be put away with its **Hide** button (top left) to see the game; the
   **Show** button under your relics brings it back. Nothing is picked while it is hidden.
@@ -42,7 +44,7 @@ New players: start with the **Wanderer** (fast melee) or the **Ranger** (stand s
 | [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus) · [Gravecaller](Heroes-Gravecaller) · [Blood Knight](Heroes-Blood-Knight) · [Ranger](Heroes-Ranger) | Every skill with numbers, cooldowns and upgrade paths, plus tips |
 | [Relics](Relics) | All 119 relics: any hero, co-op and per hero, with build requirements and locks |
 | [Consumables](Consumables) | Potions, bombs and tonics, and how you get them |
-| [Runs and Rooms](Run-and-Rooms) | Floor layout, rewards, elites, the Shop, portal voting, down and revive, enemy and party scaling |
+| [Runs and Rooms](Run-and-Rooms) | Floor layout, rewards, elites, room events, the Shop, portal voting, down and revive, enemy and party scaling |
 | [Bosses](Bosses) | The three floors, their minibosses and bosses, every move and how to beat it |
 | [Shard Shop](Shard-Shop) | Earning Shards, every upgrade with costs, unlocks, and where your save lives |
 | [Credits](Credits) | Icon authors |
