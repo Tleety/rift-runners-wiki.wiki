@@ -45,6 +45,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 Numbers written as **a→b** are the skill at level 1 → level 10. Regular skills have 10 levels, ultimates 3. At levels 3 and 6 (ultimates: 2 and 3) you pick an upgrade path instead of bigger numbers, so level 10 has eight steps of growth. Ultimate numbers never grow: their levels are all path picks.
 
+**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A mastered skill's button gets a gold border.
+
 ### Q - Light Attack
 
 #### Rending Strike
@@ -57,10 +59,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Twin Cut**: Strikes twice: a second strike follows 0.3 seconds later, with its own damage and stacks.
   - **Flay**: A strike on an enemy at the bleed cap also deals 50% of its bleed damage left at once (the stacks stay).
+    - **Mastery** (level 10): A strike on an enemy at the bleed cap deals 100% of its bleed damage left at once.
   - **Bloodletting**: Hitting an enemy at the bleed cap refunds 50% of the cooldown.
+    - **Mastery** (level 10): Hitting an enemy at the bleed cap resets the whole cooldown.
 - **Wide Rend**: Also hits enemies within 200 of the target for 50% damage and 1 bleed stack.
   - **Spreading Gash**: The enemies around the target take full damage and full stacks.
+    - **Mastery** (level 10): Hits every enemy within 400 of the target, instead of 200.
   - **Hemophilia**: Enemies hit take +25% bleed damage for 5 seconds.
+    - **Mastery** (level 10): Enemies hit take +50% bleed damage.
 
 #### Leeching Strike
 
@@ -72,10 +78,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Gorge**: Also heals 1.0% of your max life per bleed stack on the target.
   - **Sated**: Its healing past full life becomes a shield (up to 15% of your max life) for 5 seconds.
+    - **Mastery** (level 10): The shield holds up to 30% of your max life.
   - **Blood Debt**: A kill with it resets its cooldown.
+    - **Mastery** (level 10): After a kill resets it, your next Leeching Strike deals double damage.
 - **Draining Sweep**: Also hits the 2 nearest enemies around the target, healing for each.
   - **Vampiric Edge**: Every enemy it hits gains a bleed stack.
+    - **Mastery** (level 10): Every enemy it hits gains 2 bleed stacks.
   - **Lifeline**: For 4 seconds after, your attacks heal +10% of their damage.
+    - **Mastery** (level 10): Your attacks heal +20% of their damage.
 
 #### Reckless Swing
 
@@ -87,10 +97,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Frenzy**: Hits twice below 50% life instead of 30%. You also gain attack speed the more life you are missing (up to +30%, more as Reckless Swing levels).
   - **Third Blow**: Hits three times below 20% life.
+    - **Mastery** (level 10): Hits 4 times below 20% life.
   - **Wild Swings**: Every hit also strikes enemies within 200 of the target for 50%.
+    - **Mastery** (level 10): The enemies around the target take full damage.
 - **All In**: Costs 8% of your max life instead of 4%, and deals +50% damage.
   - **Blood for Blood**: A kill refunds its life cost and its cooldown.
+    - **Mastery** (level 10): A kill heals back double its life cost.
   - **Pain Returned**: The life it costs is dealt to the target as extra damage.
+    - **Mastery** (level 10): The life it costs is dealt to the target twice over.
 
 ### W - Heavy Attack
 
@@ -104,10 +118,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Lingering**: Half the stacks stay after the burst.
   - **Reopen**: The stacks that stay are refilled to the bleed cap.
+    - **Mastery** (level 10): Every enemy within 250 is left at the bleed cap, bleeding before or not.
   - **Cascade**: The burst deals +10% damage per stack it burst.
+    - **Mastery** (level 10): The burst deals +20% damage per stack it burst.
 - **Contagion**: Each burst bleed jumps with its stacks to the nearest enemy that isn't bleeding (within 450).
   - **Chain Burst**: An enemy the burst kills deals 50% of its burst damage to enemies within 220.
+    - **Mastery** (level 10): An enemy a chain burst kills bursts too (up to 4 links).
   - **Blood Harvest**: The burst heals you for 50% of its damage instead of 15%.
+    - **Mastery** (level 10): The burst heals you for 100% of its damage.
 
 #### Crimson Slam
 
@@ -119,10 +137,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Heavy Slam**: Stuns enemies hit for 0.5 seconds.
   - **Aftershock**: The area is slammed again 1 second later for 50% damage.
+    - **Mastery** (level 10): The area is slammed again 2 times, a second apart.
   - **Crushed**: Enemies hit deal 20% less damage for 4 seconds.
+    - **Mastery** (level 10): Enemies hit deal 40% less damage.
 - **Blood Pool**: Leaves a pool for 4 seconds that heals you 2% of your max life per second while you stand in it.
   - **Boiling Pool**: Enemies in the pool take 25% of the slam's damage per second.
+    - **Mastery** (level 10): Enemies in the pool take 50% of the slam's damage per second.
   - **Wellspring**: The pool heals twice as much while you are below 50% life.
+    - **Mastery** (level 10): The pool heals three times as much while you are below 50% life.
 
 #### Blood Price
 
@@ -134,10 +156,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Debt Collector**: If it kills the target, heal 50% of the life paid.
   - **Interest**: Your next Blood Price within 5 seconds deals +50%.
+    - **Mastery** (level 10): The +50% stacks up to 3 times and waits 15 seconds.
   - **Bankrupt**: Below 30% life it costs nothing and hits as hard as your last paid Blood Price.
+    - **Mastery** (level 10): Costs nothing below 60% life.
 - **Sacrifice**: Pays 30% of your current life instead of 20%.
   - **Blood Nova**: The splash reaches 50% farther and deals full damage.
+    - **Mastery** (level 10): The splash reaches 440.
   - **Surge**: Bloodrage is at full strength for 4 seconds after you cast it.
+    - **Mastery** (level 10): Bloodrage stays at full strength for 8 seconds.
 
 ### E - Movement
 
@@ -151,10 +177,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Barbed**: Enemies hit gain 2 bleed stacks instead of 1.
   - **Blood Trail**: Leaves a trail for 3 seconds; enemies on it gain a bleed stack every half second.
+    - **Mastery** (level 10): Enemies on the trail gain 2 bleed stacks every half second.
   - **Gore Rush**: Ends with a slam that deals the charge's damage to enemies within 250.
+    - **Mastery** (level 10): The slam deals double the charge's damage.
 - **Second Wind**: You can charge again within 3 seconds for free.
   - **Relentless**: The free charge stuns twice as long.
+    - **Mastery** (level 10): You get 2 free charges in a row.
   - **Bloodied Path**: Each charge heals 3% of your max life per enemy hit.
+    - **Mastery** (level 10): Each charge heals 6% of your max life per enemy hit.
 
 #### Sanguine Leap
 
@@ -166,10 +196,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Crater**: The landing hits a 50% bigger area.
   - **Undertow**: Enemies hit are pulled to the landing spot.
+    - **Mastery** (level 10): Enemies within 750 are pulled to the landing spot too (only the ones in the landing area are hit).
   - **Quake**: Enemies hit are stunned for 1 second.
+    - **Mastery** (level 10): Enemies hit are stunned for 2 seconds.
 - **Rebound**: You can leap again within 3 seconds for free.
   - **Double Drain**: The free leap's drain deals double damage.
+    - **Mastery** (level 10): The free leap's drain deals triple damage.
   - **Bloodied Landing**: The drain heals 100% of its damage instead of 50%.
+    - **Mastery** (level 10): The drain heals 200% of its damage.
 
 #### Hunter's Lunge
 
@@ -181,10 +215,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Executioner**: +50% damage against enemies below 30% life.
   - **Kill Frenzy**: When the cooldown resets, Bloodrage is at full strength for 3 seconds.
+    - **Mastery** (level 10): Bloodrage stays at full strength for 6 seconds.
   - **Feeding**: When the cooldown resets, heal 10% of your max life.
+    - **Mastery** (level 10): When the cooldown resets, heal 20% of your max life.
 - **Pack Hunter**: The cooldown also resets when any bleeding enemy dies within 350 of the target in time.
   - **Shadowstep**: You can't be hurt for 1 second after the lunge.
+    - **Mastery** (level 10): You can't be hurt for 2 seconds after the lunge.
   - **Rending Lunge**: Adds 3 bleed stacks instead of 1.
+    - **Mastery** (level 10): Adds 6 bleed stacks.
 
 ### D - Defense
 
@@ -198,10 +236,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Last Stand**: The shield is 50% bigger when cast below 30% life. You also take less damage the more life you are missing (up to 15% less, more as Iron Pact levels).
   - **Shatter**: When it breaks, it deals its size as damage to enemies within 300.
+    - **Mastery** (level 10): The break deals double its size as damage to enemies within 600.
   - **Unbroken**: If it runs out without breaking, 50% of the cooldown is refunded.
+    - **Mastery** (level 10): If it runs out without breaking, the whole cooldown is refunded.
 - **Blood Iron**: While the shield holds, your attacks heal +10% of their damage.
   - **Iron Thirst**: While it holds, the shield grows by 25% of your healing.
+    - **Mastery** (level 10): The shield grows by 50% of your healing.
   - **Bulwark**: The shield lasts 4 seconds longer.
+    - **Mastery** (level 10): The shield lasts 8 seconds longer.
 
 #### Crimson Ward
 
@@ -213,10 +255,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Overflow**: The shield can hold twice as much.
   - **Burst Ward**: When the ward ends, the shield explodes, dealing its size as damage to enemies within 300.
+    - **Mastery** (level 10): The explosion deals double the shield's size.
   - **Fortress**: The shield lasts until you leave the room.
+    - **Mastery** (level 10): The shield carries into the next room.
 - **Shared Blood**: While it is up, bleed damage heals you 30% more.
   - **Sanguine Aura**: While it is up, enemies within 300 gain a bleed stack every second.
+    - **Mastery** (level 10): Enemies within 300 gain 2 bleed stacks every second.
   - **Long Ward**: The ward lasts 2 seconds longer.
+    - **Mastery** (level 10): The ward lasts 4 seconds longer.
 
 #### Thorned Blood
 
@@ -228,10 +274,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Barbs**: Enemies that hit you gain 2 stacks instead of 1.
   - **Iron Maiden**: Enemies that hit you also take 30% of their hit back.
+    - **Mastery** (level 10): Enemies that hit you take 60% of their hit back.
   - **Thornwall**: Lasts 3 seconds longer.
+    - **Mastery** (level 10): Lasts 6 seconds longer.
 - **Blood Mirror**: Bleeding enemies deal you another 15% less damage.
   - **Spiteful**: The stacks an attacker gains also go to the nearest other enemy within 300.
+    - **Mastery** (level 10): The stacks also go to the 2 nearest other enemies.
   - **Clot**: You also take 20% less damage from enemies that aren't bleeding.
+    - **Mastery** (level 10): You take 40% less damage from enemies that aren't bleeding.
 
 ### R - Ultimate
 

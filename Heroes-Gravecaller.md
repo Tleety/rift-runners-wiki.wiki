@@ -53,6 +53,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 Numbers written as **a→b** are the skill at level 1 → level 10. Regular skills have 10 levels, ultimates 3. At levels 3 and 6 (ultimates: 2 and 3) you pick an upgrade path instead of bigger numbers, so level 10 has eight steps of growth. Ultimate numbers never grow: their levels are all path picks.
 
+**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A mastered skill's button gets a gold border.
+
 ### Q - Light
 
 #### Raise Skeleton
@@ -65,10 +67,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Bone Pile**: Raises 2 skeletons for the same Souls.
   - **Skeletal Horde**: Raises 3 skeletons for the same Souls.
+    - **Mastery** (level 10): Raises 4 skeletons for the same Souls.
   - **Skeletal Grunts**: Your skeletons rise as Skeletal Grunts: armored, with much more life and damage.
+    - **Mastery** (level 10): Your Grunts rise with +50% life and damage.
 - **Skeleton Archers**: Your skeletons rise as Skeleton Archers: they shoot from range and hit harder.
   - **Marksmen**: Raises 2 archers for the same Souls.
+    - **Mastery** (level 10): Raises 3 archers for the same Souls.
   - **Burning Archers**: Your archers rise as Burning Archers: their arrows splash 40% of their damage within 160 and burn the target for 60% more over 3 seconds.
+    - **Mastery** (level 10): Their arrows splash within 320.
 
 #### Reap
 
@@ -80,10 +86,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Chain Wisps**: Each wisp zap jumps to 2 more enemies for 60% damage.
   - **Feeding Wisps**: Zaps heal you for 25% of their damage.
+    - **Mastery** (level 10): Zaps heal you for 50% of their damage.
   - **Soul Strikes**: Zaps count as your attacks: your on-attack effects trigger from them. Wisps zap 2x slower for 2x damage.
+    - **Mastery** (level 10): Wisps zap 2x as fast (as fast as without the path), still hitting harder.
 - **Executioner**: Reap deals 2x damage to enemies below 40% life.
   - **Grim Harvest**: Each enemy Reap kills gives you an extra wisp beyond your free Souls for 8 seconds.
+    - **Mastery** (level 10): Each kill gives 2 extra wisps.
   - **Full Circle**: The arc becomes a full spin around you.
+    - **Mastery** (level 10): You spin a second time 0.35 seconds later.
 
 #### Flesh Hook
 
@@ -95,10 +105,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Meat Grinder**: The hooked enemy takes +40% damage from the golem for 4 seconds.
   - **Gut Hook**: The hook drags every enemy along its line.
+    - **Mastery** (level 10): The line is twice as wide (200) and goes on past the target, twice as far as it is from you.
   - **Double Hook**: Holds 2 charges.
+    - **Mastery** (level 10): Holds 3 charges.
 - **Chained**: The enemy is chained to the golem for 4 seconds and can't get away from it.
   - **Strangle**: Chained enemies deal 30% less damage and take the hook's damage again every second.
+    - **Mastery** (level 10): Chained enemies deal 60% less damage and take the hook's damage twice a second.
   - **Chain Gang**: The chain also catches the enemy nearest to the hooked one.
+    - **Mastery** (level 10): The chain catches the 3 enemies nearest to the hooked one.
 
 ### W - Heavy
 
@@ -112,10 +126,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Abomination**: Your champion is an Abomination: a huge tank that draws enemies' attacks and poisons everything near it.
   - **Twin Abominations**: Raises 2 Abominations for the same Souls, each with 75% life and damage.
+    - **Mastery** (level 10): Raises 3 Abominations.
   - **Plague Titan**: Your Abomination rises as a Plague Titan: +50% life and damage; every 5 seconds it drags the farthest enemy within 750 to itself, and when it dies it bursts for 30% of its max life and rises again for free once per room.
+    - **Mastery** (level 10): Its poison reaches 440.
 - **Frost Wyrm**: Your champion is a Frost Wyrm: a ranged dragon whose attacks splash and add 1 Chill stack.
   - **Ancient Wyrm**: Your wyrm rises as an Ancient Wyrm: +50% life and damage, and every 6 seconds it breathes frost in a line, dealing 1.5x its attack damage and adding 1 Chill stack.
+    - **Mastery** (level 10): Its attacks add Chill to every enemy in their splash, and Glacial Breath freezes every enemy it hits.
   - **Twin Wyrms**: Raises 2 wyrms for the same Souls, each with 60% life and damage.
+    - **Mastery** (level 10): Raises 3 wyrms.
 
 #### Soul Volley
 
@@ -127,10 +145,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Boomerang**: Fired wisps hit every enemy between the target and you on the way back for 50% damage.
   - **Piercing**: They also hit every enemy between you and the target.
+    - **Mastery** (level 10): They pass through a second time, hitting every enemy between you and the target again.
   - **Double Back**: They hit the target again on the way back for 50%.
+    - **Mastery** (level 10): They hit the target 2 times on the way back, 50% each.
 - **Soul Bomb**: The wisps merge into one bomb that hits enemies within 260 for 120% of their total damage.
   - **Haunted Ground**: The bomb leaves haunted ground for 4 seconds that deals 15% of its damage per second.
+    - **Mastery** (level 10): The haunted ground lasts 8 seconds.
   - **Soul Seeds**: Each enemy the bomb kills gives you an extra wisp beyond your free Souls for 8 seconds.
+    - **Mastery** (level 10): Each kill gives 2 extra wisps.
 
 #### Bile Burst
 
@@ -142,10 +164,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Plague**: Rot stacks, up to 5 times.
   - **Contagion**: When a rotting enemy dies, its rot spreads to enemies within 300.
+    - **Mastery** (level 10): It spreads within 600 at the full 5 stacks.
   - **Necrosis**: Rotting enemies deal 25% less damage.
+    - **Mastery** (level 10): Rotting enemies deal 50% less damage.
 - **Acid**: Rot also takes 4 armor.
   - **Bile Pool**: Leaves a pool at the target point for 4 seconds that keeps enemies in it rotting.
+    - **Mastery** (level 10): The pool is twice as big (500) and lasts 8 seconds.
   - **Dissolve**: Enemies whose armor drops to 0 or less take +40% damage from you and your minions.
+    - **Mastery** (level 10): They take +80% damage.
 
 ### E - Movement
 
@@ -159,10 +185,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Rally**: Your minions within 1000 come up with you.
   - **Ambush**: Each minion that comes up with you strikes the nearest enemy for 2x its damage.
+    - **Mastery** (level 10): Each minion strikes twice.
   - **Forced March**: You and your minions move and attack faster for 4 seconds.
+    - **Mastery** (level 10): They attack 60% faster and move +200 faster, for 8 seconds.
 - **Effigy**: The effigy draws enemies for 4 seconds.
   - **Bone Bomb**: The effigy explodes when it crumbles, hitting enemies within 320.
+    - **Mastery** (level 10): It explodes a second time 0.5 seconds later.
   - **Rallying Totem**: Minions within 450 of the effigy take 30% less damage.
+    - **Mastery** (level 10): They take 60% less damage.
 
 #### Wraith Walk
 
@@ -174,10 +204,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Escort**: Your wisps strike every enemy you pass, each for a zap's damage.
   - **Frenzy**: For 4 seconds after a dash your wisps zap twice as fast.
+    - **Mastery** (level 10): Your wisps zap 3x as fast.
   - **Stragglers**: Enemies you pass give extra wisps beyond your free Souls for 8 seconds.
+    - **Mastery** (level 10): Each enemy you pass gives 2 extra wisps.
 - **Soul Fuel**: If you have a wisp, a dash sends it away instead of going on cooldown.
   - **Soul Mines**: Every dash leaves a mine where it started that explodes near enemies (lasts 10 seconds).
+    - **Mastery** (level 10): A second mine is left where the dash ends.
   - **Wail**: A dash that goes on cooldown ends with a scream that throws back and stuns enemies within 380.
+    - **Mastery** (level 10): The scream reaches 760 and stuns for 3 seconds (bosses and minibosses 1.5).
 
 #### Golem Toss
 
@@ -189,10 +223,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Meteor**: The landing stuns enemies for 1 second.
   - **Crater**: The landing leaves a pool of rot for 4 seconds.
+    - **Mastery** (level 10): The pool is twice as big (500) and lasts 8 seconds.
   - **Aftershock**: A second shockwave hits 1 second later.
+    - **Mastery** (level 10): 2 more shockwaves follow, 1 second apart.
 - **Body Slam**: The golem leaps after you and slams down for 50% of your landing.
   - **Shoulder Ride**: You can't be hurt for 3 seconds after you land.
+    - **Mastery** (level 10): You can't be hurt for 6 seconds.
   - **Crushing Leap**: The golem's landing hits as hard as yours.
+    - **Mastery** (level 10): The golem's landing hits twice as hard as yours.
 
 ### D - Defense
 
@@ -206,10 +244,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Bone Armor**: Eats up to 3 minions; each adds to the shield.
   - **Corpse Explosion**: Eaten minions explode for 50% of their max life around them.
+    - **Mastery** (level 10): They explode for 100% of their max life.
   - **Quick Burial**: Eaten minions rise again for free after 5 seconds (if their Souls are still free).
+    - **Mastery** (level 10): They rise again after 1 second.
 - **Blood Offering**: Your other minions heal 30% of their life and deal +40% damage for 6 seconds.
   - **Frenzy**: They also attack 40% faster.
+    - **Mastery** (level 10): They attack 80% faster.
   - **Undying**: They can't die for 3 seconds.
+    - **Mastery** (level 10): They can't die for 6 seconds.
 
 #### Soul Ward
 
@@ -221,10 +263,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Vengeful**: A wisp that blocks a hit strikes the attacker.
   - **Unbroken**: A wisp that blocks flies back in 0.5 seconds.
+    - **Mastery** (level 10): A wisp that blocks comes back at once.
   - **Siphon**: Blocked hits heal you for 50% of their damage.
+    - **Mastery** (level 10): Blocked hits heal you for 100% of their damage.
 - **Detonate**: Cast it again while the ward holds to blow up all your wisps (they fly back), hitting enemies within 320 for each.
   - **Shockwave**: The blast knocks enemies back.
+    - **Mastery** (level 10): It knocks enemies twice as far and stuns them for 1 second.
   - **Afterglow**: Each wisp blown up gives you a shield for 6 seconds.
+    - **Mastery** (level 10): The shield is twice as big.
 
 #### Meat Shield
 
@@ -236,10 +282,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Bulwark**: While it lasts the golem takes 40% less damage.
   - **Regrowth**: While it lasts the golem heals 4% of its max life per second.
+    - **Mastery** (level 10): The golem heals 8% of its max life per second.
   - **Spiked Hide**: While it lasts enemies that attack the golem take 30% of the damage back.
+    - **Mastery** (level 10): Attackers take 60% of the damage back.
 - **Taunt**: The golem draws the attacks of every enemy within 600 while it lasts.
   - **Thick Hide**: While taunting it takes 40% less damage.
+    - **Mastery** (level 10): It takes 80% less damage.
   - **Payback**: When it ends the golem slams back for 50% of the damage it took.
+    - **Mastery** (level 10): It slams back for all the damage it took.
 
 ### R - Ultimate
 

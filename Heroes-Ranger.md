@@ -44,6 +44,8 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 Numbers written as **a→b** are the skill at level 1 → level 10. Regular skills have 10 levels, ultimates 3. At levels 3 and 6 (ultimates: 2 and 3) you pick an upgrade path instead of bigger numbers, so level 10 has eight steps of growth. Ultimate numbers never grow: their levels are all path picks.
 
+**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A mastered skill's button gets a gold border.
+
 ### Q - Light
 
 #### Aimed Shot
@@ -56,10 +58,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Called Shot**: Aimed Shots in a row on the same enemy stack a mark; the 3rd pops it for 100% extra damage.
   - **Exposed**: A popped enemy takes 20% more damage from the whole party for 4 seconds.
+    - **Mastery** (level 10): A popped enemy takes 40% more damage from the whole party.
   - **Trick Shot**: Popping a mark resets Aimed Shot's cooldown.
+    - **Mastery** (level 10): The mark pops on the 2nd shot.
 - **Penetrator**: Pierces at any Focus, and every enemy it passes through adds 15% damage to the hits after it.
   - **Skewer**: The last enemy in the line is pinned in place (stunned) for 1 second.
+    - **Mastery** (level 10): Every enemy in the line is pinned for 1 second.
   - **Line Up**: The shot turns up to 15 degrees toward the line that hits the most enemies.
+    - **Mastery** (level 10): The shot turns any direction toward the line that hits the most enemies.
 
 #### Split Shot
 
@@ -71,10 +77,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Scatter**: Each arrow splits on hit into 2 more for 50% damage, flying at the closest enemies not hit yet.
   - **Shrapnel**: Split arrows explode, hitting enemies within 150 for 50% of their damage.
+    - **Mastery** (level 10): The explosions reach 300.
   - **Cascade**: Split arrows that kill split again.
+    - **Mastery** (level 10): Arrows split into 3 instead of 2.
 - **Echo String**: Fires again 1 second later at the closest enemies then.
   - **Encircle**: The echo goes for enemies the first shot didn't hit first.
+    - **Mastery** (level 10): The echo fires 2 times, each going for enemies no earlier volley hit first.
   - **Stillness**: The echo repeats every second while you stand still, up to 3 times.
+    - **Mastery** (level 10): Repeats up to 6 times.
 
 #### Snare Trap
 
@@ -86,10 +96,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Bear Trap**: A caught enemy is held for 3 seconds.
   - **Bait**: A caught enemy pulls enemies within 300 toward it.
+    - **Mastery** (level 10): Pulls enemies within 600.
   - **Jaws**: A held enemy takes your attack damage every 0.5 seconds.
+    - **Mastery** (level 10): Bites every 0.25 seconds.
 - **Cluster**: Each throw lands as 3 traps spread around the point, each dealing 70% damage.
   - **Tangle**: Enemies caught close together are tied for 4 seconds: damage to one hits the other for 50%.
+    - **Mastery** (level 10): Ties 3 enemies together: damage to one hits each of the others for 50%.
   - **Seeker**: Armed traps roll toward the closest enemy within 300.
+    - **Mastery** (level 10): Traps roll toward enemies within 600, twice as fast.
 
 ### W - Heavy
 
@@ -103,10 +117,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Quickdraw**: Cast it again while aiming to fire early; the damage grows with how long you aimed (at least 30%).
   - **Snap Shot**: Firing early refunds the part of the cooldown you didn't aim for.
+    - **Mastery** (level 10): Firing early also refunds 50% of the part you aimed for.
   - **Second Barrel**: For 3 seconds after a shot you can fire a second one without aiming, for 60% damage.
+    - **Mastery** (level 10): A third barrel: you can fire 2 more shots, all at full damage.
 - **Heavy Bolt**: The shot knocks every enemy it passes 200 forward; bosses are slowed instead.
   - **Pin Down**: An enemy knocked into another enemy or into a wall or tree is stunned for 1.2 seconds.
+    - **Mastery** (level 10): The stun lasts 2.4 seconds.
   - **Recoil**: Firing throws you 300 backward without losing Focus.
+    - **Mastery** (level 10): Throws you 600 back, and landing fills your Focus.
 
 #### Volley
 
@@ -118,10 +136,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Turret Stance**: You can't walk while it runs, but it fires every 0.5 seconds and your Focus stays full.
   - **Bunker**: Enemies that hit you in melee while it runs are shot back at once.
+    - **Mastery** (level 10): Shoots back 2 arrows.
   - **Final Salvo**: When it ends, every enemy in range is shot once.
+    - **Mastery** (level 10): Every enemy in range is shot 2 times.
 - **Run and Gun**: While it runs, walking doesn't drain Focus and you move faster.
   - **Strafe**: Each shot fired at least 150 from the last one hits one more enemy.
+    - **Mastery** (level 10): Those shots hit 2 more enemies.
   - **Ceaseless**: Every kill by its arrows makes it last 0.5 seconds longer.
+    - **Mastery** (level 10): Every kill adds 1 second.
 
 #### Net Volley
 
@@ -133,10 +155,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Weighted Nets**: The nets drag the enemies they hit toward the middle of the cone.
   - **Bundle**: Dragged enemies stay held 1 second longer.
+    - **Mastery** (level 10): Dragged enemies stay held 2 seconds longer.
   - **Snare Line**: An armed trap drops where the nets land.
+    - **Mastery** (level 10): Drops 2 traps.
 - **Hunter's Net**: Your auto attacks on netted enemies deal 2x damage.
   - **Throwback**: Your attacks knock netted enemies 150 back.
+    - **Mastery** (level 10): Knocks them 300 back.
   - **Recast**: When a netted enemy dies, its net flies to the closest enemy within 400.
+    - **Mastery** (level 10): The net flies to the 2 closest enemies.
 
 ### E - Movement
 
@@ -150,10 +176,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Parting Shot**: Fires an Aimed Shot at the closest enemy as you roll.
   - **Reload**: If the Parting Shot kills, Roll Back's cooldown resets.
+    - **Mastery** (level 10): The Parting Shot fires at the 2 closest enemies.
   - **Flash Powder**: Enemies within 250 of where you started miss their attacks for 2 seconds.
+    - **Mastery** (level 10): Enemies miss their attacks for 4 seconds.
 - **Vantage**: Rolls 50% farther; landing at least 600 from every enemy fills your Focus.
   - **High Ground**: After a roll, +200 attack range until you walk.
+    - **Mastery** (level 10): +400 attack range.
   - **Ghost Step**: You are invisible during the roll and for 0.5 seconds after; enemies look for other targets.
+    - **Mastery** (level 10): You stay invisible for 1 second after the roll.
 
 #### Fall Back
 
@@ -165,10 +195,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Kite Line**: Enemies hit by the landing shot are slowed for 2 seconds.
   - **Hamstring**: Your arrows hold (stun) a slowed enemy for 1 second, once per slow.
+    - **Mastery** (level 10): The hold lasts 2 seconds.
   - **Keep Distance**: While every enemy is more than 400 away, its cooldown recovers twice as fast.
+    - **Mastery** (level 10): The cooldown recovers 3 times as fast.
 - **Airborne**: You shoot the closest enemy every 0.1 seconds during the leap, for 50% of the landing shot.
   - **Double Jump**: Cast it again within 2 seconds to leap again.
+    - **Mastery** (level 10): You can leap 3 times.
   - **Grand Finale**: The landing shot's arrows split on hit into 2 more for 50% damage.
+    - **Mastery** (level 10): The arrows split into 4 instead of 2.
 
 #### Tripwire
 
@@ -180,10 +214,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Snapline**: The first enemy to cross snaps the wire, holding everything within 150 of it for 1.5 seconds.
   - **Rewire**: Snapping refunds 50% of the cooldown.
+    - **Mastery** (level 10): Snapping refunds the whole cooldown.
   - **Reel In**: When it snaps, the held enemies are pulled to its middle.
+    - **Mastery** (level 10): Holds them for 3 seconds.
 - **Web**: Cast it again within 4 seconds to dash again; the wires close into a triangle that heavily slows enemies inside.
   - **Killing Floor**: Enemies inside the triangle take 30% more damage from traps and wires.
+    - **Mastery** (level 10): Enemies inside take 60% more damage from traps and wires.
   - **Anchor**: The corners of the wires become armed traps.
+    - **Mastery** (level 10): An armed trap also drops in the middle of the triangle.
 
 ### D - Defense
 
@@ -197,10 +235,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Ghillie**: Inside the Blind, after 1 second without attacking you turn invisible.
   - **Ambush**: Every arrow of your first attack out of hiding deals 2x damage.
+    - **Mastery** (level 10): The arrows deal 3x damage.
   - **Decoy**: When you leave the Blind or it ends, a decoy stays behind that enemies attack for 3 seconds.
+    - **Mastery** (level 10): The decoy lasts 6 seconds.
 - **Watchtower**: The Blind is 60% bigger, lasts its full time when you leave, and allies inside get the same benefits.
   - **Overwatch**: Enemies that enter it while you are inside are marked; your hits on marked enemies deal 2x damage.
+    - **Mastery** (level 10): Your hits on marked enemies deal 3x damage, the rest of the party's 1.5x.
   - **Fallback Point**: Cast it again while the Blind stands to blink back to it.
+    - **Mastery** (level 10): You can blink back 2 times per Blind.
 
 #### Keep Away
 
@@ -212,10 +254,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Crippling Shots**: Its shots also slow enemies for 2 seconds, bosses too.
   - **Pileup**: Enemies knocked into each other are stunned for 1 second.
+    - **Mastery** (level 10): The stun lasts 2 seconds.
   - **Escort**: It also shoots enemies that come close to allies within 600 of you.
+    - **Mastery** (level 10): Covers allies within 1200 of you.
 - **Thorn Ring**: The ring stays where you cast it for 6 seconds; you can walk away from it.
   - **Barbs**: Enemies inside the ring are slowed and take 20% more damage from you.
+    - **Mastery** (level 10): Enemies inside take 40% more damage from you.
   - **Tripline**: You gain 20 Focus whenever an enemy enters the ring while you are outside it.
+    - **Mastery** (level 10): You gain 40 Focus per enemy.
 
 #### Smoke Bomb
 
@@ -227,10 +273,14 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Vanish**: You are invisible inside the smoke; enemies look for other targets.
   - **First Strike**: Your first attack out of the smoke holds its target for 1.5 seconds.
+    - **Mastery** (level 10): Holds the target for 3 seconds.
   - **Smoke Trail**: The cloud moves with you.
+    - **Mastery** (level 10): The cloud reaches 450 around you.
 - **Flashbang**: The bomb first stuns everything in the cloud for 1 second.
   - **Scatter Charges**: Throws 3 smaller bombs around you instead of one.
+    - **Mastery** (level 10): Throws 5 bombs.
   - **Trap Cache**: When the smoke fades, every enemy inside gets an armed trap under it.
+    - **Mastery** (level 10): Those traps deal double damage.
 
 ### R - Ultimate
 
