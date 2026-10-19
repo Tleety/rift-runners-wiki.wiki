@@ -18,7 +18,7 @@ Locked heroes are bought in the [Shard Shop](Shard-Shop).
 ## How skills work
 
 - **No mana.** Heroes have no mana; skills are only limited by their cooldowns (and, for the Blood Knight, life costs).
-- **Five slots.** Skills sit on **Q** (light), **W** (heavy), **E** (movement), **D** (defense) and **R** (ultimate). Each slot holds one skill.
+- **Five slots.** Skills sit on **Q** (light), **W** (heavy), **E** (movement), **D** (defense) and **R** (ultimate). Each slot holds one skill. Movement and defense skills are instant: they go off the moment you press them, with no turning or cast time.
 - **Three builds.** Every slot offers one skill of each of the hero's three builds. Mix freely, but many hero relics need
   "a skill of" one build before they are offered, and the builds are designed to work together.
 - **Learning.** You start with your innate and one free New Ability pick. More skills come from New Ability rewards
