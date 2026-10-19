@@ -17,7 +17,7 @@ Every cleared room pays Shards to every hero in the run, times the floor number:
 | Boss | 10 x floor |
 
 A full floor 1 pays 22-23 Shards (plus 1 per elite room), floor 2 twice that, floor 3 three times. Shards are saved as soon as you earn them,
-so a run that ends early still keeps them. In [Hard Mode](Run-and-Rooms#hard-mode) every clear pays 50% more (rounded).
+so a run that ends early still keeps them. On [Medium](Run-and-Rooms#difficulty) every clear pays 25% more, in Hard Mode 50% more (rounded).
 
 ## The shop
 
@@ -74,7 +74,7 @@ Everything in the shop together costs 2,685 Shards (1,190 for Upgrades, 1,000 fo
 
 ## Your save
 
-Your Shards, purchases and Hard Mode unlock are saved on your own computer in
+Your Shards, purchases and difficulty unlocks are saved on your own computer in
 `Documents\Warcraft III\CustomMapData\roguelite\profile.pld`. In co-op every player keeps their own profile.
 
 - Copy the file to back up your progress, or to move it to another computer.

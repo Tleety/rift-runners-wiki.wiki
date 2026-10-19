@@ -6,7 +6,7 @@
 
 1. **Hero pick.** Every player picks a hero from 3 random cards (only heroes you have unlocked). In co-op each player
    is offered heroes nobody has picked yet; if someone takes a hero you still have on your cards, your cards are rolled again.
-   The **Shard Shop** button sits under the cards, with the **Hard Mode** button above it (see [Hard Mode](#hard-mode)).
+   The **Shard Shop** button sits under the cards, with the **Difficulty** button above it (see [Difficulty](#difficulty)).
 2. **Start room.** You get your hero's innate skill and **1 free New Ability pick** (more with Prepared), then any Heirloom
    relic picks. Gold starts at 0 (plus Fortune).
 3. **Rooms.** Every room is built in the same arena with a new layout. Clear it, take your rewards, then choose the next room through a portal.
@@ -157,15 +157,20 @@ After the first miniboss, life grows 7.5% and damage 3.6% per room, compounding.
 steeper: every room adds another 18% life and 12% damage on top, also compounding. Creeps also step up one tier per floor
 and once more after each miniboss (elites one tier higher still). Bosses have 5 times the life of their base unit on top.
 
-## Hard Mode
+## Difficulty
 
-Beat the **floor 3 boss** once (every floor theme cleared) to unlock Hard Mode. Quick runs don't count. After that, the **Hard Mode**
-button on the hero pick turns it on or off for the whole party; anyone who has it unlocked can switch it, and it stays as set for
-the next runs of the game.
+There are three difficulties. From the first room on, they multiply the life and damage of every enemy, miniboss and boss
+(on top of everything in the scaling table) and the Shards cleared rooms pay:
 
-In Hard Mode, from the first room on:
-- enemies, minibosses and bosses have **2.5x life** and deal **1.75x damage** (on top of everything in the scaling table);
-- cleared rooms pay **50% more Shards**.
+| Difficulty | Unlocked by | Enemy life | Enemy damage | Shards |
+|---|---|---|---|---|
+| Normal | always | 1x | 1x | 1x |
+| Medium | beating the **floor 2 boss** once | 1.6x | 1.3x | +25% |
+| **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 2.5x | 1.75x | +50% |
+
+Quick runs don't unlock anything; unlocking Hard also opens Medium. The **Difficulty** button on the hero pick steps through
+the difficulties the clicking player has unlocked (Normal, Medium, Hard, back to Normal). The choice is for the whole party,
+anyone with an unlock can change it, and it stays as set for the next runs of the game. Old Mossback's Ground Pound is Hard only.
 
 **Room sizes (solo).** Combat rooms hold 2 + floor number + (room ÷ 4) enemies, up to 10. Elite rooms hold 1 + floor ÷ 2 + room ÷ 4 pack enemies (2-6) plus the leader.
 Minibosses come with a few adds; bosses start alone and bring their own adds.

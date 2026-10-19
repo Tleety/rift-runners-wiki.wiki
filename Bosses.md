@@ -57,7 +57,7 @@ Creeps: timber and dire wolves, forest and giant spiders, furbolgs, forest troll
 
 **Phase 2**
 
-- **Overgrowth:** four roots burst up one after another, chasing the target. Keep moving.
+- **Overgrowth:** four roots burst up one after another (a second apart, each marked 1.4 seconds before), chasing the target. A root holds you for a second, but only the first one that catches you; the rest just hurt. Keep moving.
 - **Saplings:** three Grove Saplings take root away from him, then slowly walk to him after 4 seconds. Each one that reaches him **heals him 3%** of his life. Kill them on the way.
 
 **Phase 3**
