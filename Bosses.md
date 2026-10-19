@@ -15,7 +15,7 @@ this order, getting harder every time round:
 
 - **Introduction:** when a miniboss or boss room starts, the picture freezes and zooms in on it while its name is shown. Then you can move again, and 1 second later the fight starts (it can't be hurt before that).
 - Minibosses and bosses get a big life bar at the top of the screen with their name, phase marks and a status line that tells you what to do in special moments.
-- **Telegraphs:** almost every move is marked on the ground in red first (circles, lines, cones, rings with a gap). Step out of the red before it lands.
+- **Telegraphs:** almost every move is marked on the ground in red first (circles, lines, cones, rings with a gap; pale yellow on the Burning Depths, where red is hard to see). Step out of the marks before they land.
 - **Phases:** bosses change phase at 70% and 35% life, minibosses at 50%. A phase change starts with a roar: 1.5 seconds where the boss can't be hurt or moved.
 - **Staggered** bosses take 50% more damage. Each boss has moves that leave it staggered: that is your damage window.
 - With several heroes alive, a move goes at a random other hero instead of the nearest one 30% of the time, so nobody is safe at the back.
