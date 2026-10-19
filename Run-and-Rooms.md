@@ -134,17 +134,17 @@ Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and 
 
 | Room of the run | Enemy life | Enemy damage |
 |---|---|---|
-| Floor 1, room 1 | 65% | 60% |
-| Floor 1, room 5 (first miniboss) | 100% | 100% |
-| Floor 1, boss | 135% | 116% |
-| Floor 2, boss | 248% | 156% |
-| Floor 3, boss | 455% | 209% |
-| Floor 4, miniboss | 1240% | 391% |
-| Floor 4, boss | 3377% | 730% |
-| Floor 5, boss | 25047% | 2544% |
+| Floor 1, room 1 | 85% | 78% |
+| Floor 1, room 5 (first miniboss) | 130% | 130% |
+| Floor 1, boss | 187% | 155% |
+| Floor 2, boss | 385% | 221% |
+| Floor 3, boss | 793% | 315% |
+| Floor 4, miniboss | 2604% | 662% |
+| Floor 4, boss | 8552% | 1392% |
+| Floor 5, boss | 92250% | 6159% |
 
-After the first miniboss, life grows 6.25% and damage 3% per room, compounding. After the floor 3 boss it gets much
-steeper: every room adds another 15% life and 10% damage on top, also compounding. Creeps also step up one tier per floor
+After the first miniboss, life grows 7.5% and damage 3.6% per room, compounding. After the floor 3 boss it gets much
+steeper: every room adds another 18% life and 12% damage on top, also compounding. Creeps also step up one tier per floor
 and once more after each miniboss (elites one tier higher still). Bosses have 5 times the life of their base unit on top.
 
 ## Hard Mode
@@ -165,11 +165,11 @@ Minibosses come with a few adds; bosses start alone and bring their own adds.
 | Heroes | Enemies per room (cap) | Enemy life | Miniboss / boss life |
 |---|---|---|---|
 | 1 | 10 | 100% | 100% |
-| 2 | 15 | 125% | 170% |
-| 3 | 20 | 150% | 240% |
-| 4 | 25 | 175% | 310% |
-| 5 | 30 | 200% | 380% |
-| 6 | 30 | 225% | 450% |
+| 2 | 15 | 130% | 184% |
+| 3 | 20 | 160% | 268% |
+| 4 | 25 | 190% | 352% |
+| 5 | 30 | 220% | 436% |
+| 6 | 30 | 250% | 520% |
 
 Enemy counts grow 50% per extra hero; enemy damage stays the same (every hero has their own life).
 
