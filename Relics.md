@@ -133,23 +133,23 @@ Only offered to the [Gravecaller](Heroes-Gravecaller).
 
 | Relic | Needs | Effect |
 |---|---|---|
-| <img src="images/btnrelictwingraves.png" width="32" alt="Twin Graves"> **Twin Graves** *(locked)* | - | Raising a minion has a 30% chance to raise a free copy for 12 seconds. Copies hold no Souls. |
-| <img src="images/btnrelicboneharvest.png" width="32" alt="Bone Harvest"> **Bone Harvest** | - | Your minions explode when they die, dealing 25% of their max life to nearby enemies. |
+| <img src="images/btnrelictwingraves.png" width="32" alt="Twin Graves"> **Twin Graves** *(locked)* | Legion | Raising a minion has a 30% chance to raise a free copy for 12 seconds. Copies hold no Souls. |
+| <img src="images/btnrelicboneharvest.png" width="32" alt="Bone Harvest"> **Bone Harvest** | - | Your minions explode when they die, dealing 25% of their max life to nearby enemies. Every wisp you spend bursts where it was used for 4 damage per hero level. |
 | <img src="images/btnreliclichphylactery.png" width="32" alt="Lich Phylactery"> **Lich Phylactery** *(locked)* | - | +2 Soul cap, but you lose 25% of your max life. |
-| <img src="images/btnrelicgravepact.png" width="32" alt="Grave Pact"> **Grave Pact** | - | Your attacks command every minion to attack that enemy, and give them +30% attack speed for 3 seconds. |
+| <img src="images/btnrelicgravepact.png" width="32" alt="Grave Pact"> **Grave Pact** | - | Your attacks command every minion to attack that enemy, and give them +30% attack speed for 3 seconds. A ready wisp zaps that enemy too (at most once every 1 second, the wisp isn't spent). |
 | <img src="images/btnwispsplode.png" width="32" alt="Wisp Lantern"> **Wisp Lantern** | Reaper | You can hold 2 wisps beyond your free Souls. |
-| <img src="images/btnrelicgravegorger.png" width="32" alt="Grave Gorger"> **Grave Gorger** *(locked)* | - | When a minion dies, your biggest minion devours it: +25% damage and life per Soul it held (minions without Souls count half), up to +300%. It grows with every meal. If it dies, the next one inherits 50% of its growth. |
+| <img src="images/btnrelicgravegorger.png" width="32" alt="Grave Gorger"> **Grave Gorger** *(locked)* | Legion | When a minion dies, your biggest minion devours it: +25% damage and life per Soul it held (minions without Souls count half), up to +300%. It grows with every meal. If it dies, the next one inherits 50% of its growth. |
 | <img src="images/btndarkritual.png" width="32" alt="Soul Furnace"> **Soul Furnace** | Reaper | Every wisp you spend heals you 2% of your max life. |
 | <img src="images/btnrelicfrostwyrmheart.png" width="32" alt="Frostwyrm Heart"> **Frostwyrm Heart** *(locked)* | Legion | Your minions' attacks add 1 Chill (each minion at most once every 2 seconds). |
-| <img src="images/btngraveyard.png" width="32" alt="Ossuary"> **Ossuary** | - | Every Soul a dying minion held (1 for minions without Souls) fills the ossuary. At 8 it bursts: a bone nova deals 20 damage per hero level around you and 2 Skeleton Warriors rise for 15 seconds (no Souls). |
+| <img src="images/btngraveyard.png" width="32" alt="Ossuary"> **Ossuary** | - | Every Soul a dying minion held (1 for minions without Souls) and every wisp you spend fills the ossuary. At 8 it bursts: a bone nova deals 20 damage per hero level around you and 2 Skeleton Warriors rise for 15 seconds (no Souls). |
 | <img src="images/btnbansheeranger.png" width="32" alt="Haunting"> **Haunting** | Reaper | Your circling wisps hurt enemies they touch for 5 damage per hero level. |
 | <img src="images/btnmeatwagon.png" width="32" alt="Plague Gut"> **Plague Gut** | Golem | Every 5 seconds your golem hooks the farthest enemy within 650 range and drags it in. |
-| <img src="images/btnsacrifice.png" width="32" alt="Sacrificial Dagger"> **Sacrificial Dagger** *(locked)* | - | Every 4th attack you make sacrifices your weakest minion (if you have at least 2): it explodes at your target for 60% of its max life. Raise it again to refill your army. |
-| <img src="images/btnanimatedead.png" width="32" alt="Restless Dead"> **Restless Dead** | - | When a minion holding Souls dies, the skill that raised it is ready again at once. |
+| <img src="images/btnsacrifice.png" width="32" alt="Sacrificial Dagger"> **Sacrificial Dagger** *(locked)* | Legion | Every 4th attack you make sacrifices your weakest minion (if you have at least 2): it explodes at your target for 60% of its max life. Raise it again to refill your army. |
+| <img src="images/btnanimatedead.png" width="32" alt="Restless Dead"> **Restless Dead** | - | When a minion holding Souls dies, the skill that raised it is ready again at once. When your golem falls, it rises again at once (once per room). |
 | <img src="images/btnabomination.png" width="32" alt="Spare Parts"> **Spare Parts** *(locked)* | Golem | Your golem starts every room with a random extra body part that lasts until the room ends. |
-| <img src="images/btnexhumecorpses.png" width="32" alt="Corpse Harvest"> **Corpse Harvest** | - | Enemies your minions kill have a 35% chance to rise as a Skeleton Warrior for 12 seconds (no Souls, up to 5 at once). |
-| <img src="images/btnunholyaura.png" width="32" alt="Legion Banner"> **Legion Banner** *(locked)* | - | Each minion deals +8% damage for every other living minion (up to +80%). |
-| <img src="images/btnskeletallongevity.png" width="32" alt="Hollow Bones"> **Hollow Bones** | - | Every summon holds 1 less Soul (at least 1). |
+| <img src="images/btnexhumecorpses.png" width="32" alt="Corpse Harvest"> **Corpse Harvest** | Legion | Enemies your minions kill have a 35% chance to rise as a Skeleton Warrior for 12 seconds (no Souls, up to 5 at once). |
+| <img src="images/btnunholyaura.png" width="32" alt="Legion Banner"> **Legion Banner** *(locked)* | Legion | Each minion deals +8% damage for every other living minion (up to +80%). |
+| <img src="images/btnskeletallongevity.png" width="32" alt="Hollow Bones"> **Hollow Bones** | Legion | Every summon holds 1 less Soul (at least 1). |
 | <img src="images/btnfleshgolem.png" width="32" alt="Stitched Heart"> **Stitched Heart** | Golem | While your golem stands, 20% of the damage you take goes to it instead. |
 | <img src="images/btnwisp.png" width="32" alt="Will-o'-Wisp"> **Will-o'-Wisp** | Reaper | Every wisp you spend zaps the nearest enemy as it starts flying home (a normal zap's damage). |
 | <img src="images/btntaunt.png" width="32" alt="Iron Bulwark"> **Iron Bulwark** | Golem | Every 15 seconds your golem taunts every enemy within 500 for 3 seconds (not minibosses or bosses). |
