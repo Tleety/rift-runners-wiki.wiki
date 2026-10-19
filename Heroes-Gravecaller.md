@@ -139,7 +139,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btndeathcoil.png" width="40" alt="Soul Volley"> *Reaper · cooldown 6.6→5.98 s*
 
-Fire every wisp you have at an enemy. Each deals 32→85 damage, then flies back to you.
+Fire every wisp you have at an enemy. Each deals 38→101 damage, then flies back to you, zapping all the while.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
