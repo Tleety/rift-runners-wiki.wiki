@@ -92,7 +92,7 @@ From room 2 of a floor, Combat and Elite rooms can hold an event.
 
 | Event | Chance | What happens |
 |---|---|---|
-| Treasure Goblin | 12% | 5 s into the fight a goblin appears (with a chime and its name across the middle of the screen) and runs from you. It stands on a gold ring with its name and the seconds until it escapes over its head. Every 10% of its life you take off pays every hero 6 + 3 × floor gold. Killing it pays 40 + 20 × floor gold each and gives everyone a consumable pick after the clear. After 15 s it escapes. 10% of goblins are **golden** (50% more life): their kill gives a relic pick instead. The room isn't cleared while the goblin is still out. |
+| Treasure Goblin | 12% | 5 s into the fight a goblin appears in the middle of the arena (with a chime and its name across the middle of the screen) and runs from you. It stands on a gold ring with its name and the seconds until it escapes over its head. Every 10% of its life you take off pays every hero 6 + 3 × floor gold. Killing it pays 40 + 20 × floor gold each and gives everyone a consumable pick after the clear. After 15 s it escapes. 10% of goblins are **golden** (50% more life): their kill gives a relic pick instead. The room isn't cleared while the goblin is still out. |
 | Hermit's House | 10% | A house stands in the arena and every second enemy goes for it. If it still stands when the room is clear, the hermit teaches everyone an upgrade (an Upgrade Ability pick). |
 
 **After the clear** (30% of the rooms without a fight event): something waits between the portals.
