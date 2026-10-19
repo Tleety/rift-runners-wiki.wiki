@@ -74,7 +74,7 @@ it can't be pushed, pulled or held by skills that skip bosses.
 | Affix | Effect |
 |---|---|
 | Hasted | 35% faster moves, a third more attacks |
-| Shielded | a shield of half its max life soaks damage first |
+| Shielded | a shield of 35% of its max life soaks damage first (an elite leader: 15%); on the leader it shows under its life bar |
 | Vampiric | heals for 60% of the damage it deals |
 | Explosive | 1.2 s after it dies, a red circle blows up for 3 times its attack (radius 260) |
 | Molten | leaves burning patches (radius 110, 4 s) behind as it walks; standing in one burns for 60% of its attack per second |
