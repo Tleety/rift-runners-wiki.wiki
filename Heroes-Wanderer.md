@@ -37,7 +37,7 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | R | <img src="images/btncyclone.png" width="24" alt="Hurricane Run"> Hurricane Run | <img src="images/btnstarfall.png" width="24" alt="Steel Rain"> Steel Rain | <img src="images/btnomnislash.png" width="24" alt="Thousand Roads"> Thousand Roads |
 
 - **Windrunner**: damage that grows with Momentum. Keep moving and cash it in.
-- **Blademaster**: thrown **blades** stick in an enemy or the ground for 8 seconds, with no limit on how many are out. Momentum throws them farther. Recall and Blade Step use them. Once you know a Blademaster skill, the label above the Momentum bar shows how many blades you have out.
+- **Blademaster**: thrown **blades** stick in an enemy or the ground for 8 seconds, with no limit on how many are out. Momentum throws them farther. Recall uses them; Blade Step throws one and teleports to it. Once you know a Blademaster skill, the label above the Momentum bar shows how many blades you have out.
 - **Shadow Dancer**: **afterimages** are copies of you that stay for 6 seconds, up to 3 at once (the oldest goes), one more at full Momentum. Once a second each one auto attacks an enemy within 300 for 50% of your attack damage, and they copy your Shadow Dancer strikes.
 
 ## Skills
@@ -189,17 +189,17 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnblink.png" width="40" alt="Blade Step"> *Blademaster · cooldown 6.6→5.98 s*
 
-Teleport to the blade nearest the target point (within 1100 of you), pick it up and slash, dealing 45→121 damage to enemies within 220. With no blade out, dash 350 instead.
+Throw a blade toward the target point (up to 700). It sticks in the first enemy it hits or in the ground; you teleport to it and slash, dealing 45→121 damage to enemies within 220. The blade stays.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Whirl Step**: The slash deals +25% damage for each other blade within 500.
-  - **Chain Step**: You can cast it again within 2 seconds to step to another blade.
+  - **Chain Step**: You can cast it again within 2 seconds.
     - **Mastery** (level 10): You can step 2 more times within the window.
-  - **Quick Hands**: Picking up a blade resets Throwing Knife's cooldown.
-    - **Mastery** (level 10): Picking up a blade also resets Recall's cooldown.
-- **Leave Steel**: The blade stays where it is after you step to it.
-  - **Anchor**: Stepping to a blade stuck in an enemy stuns it for 1 second.
+  - **Quick Hands**: Blade Step resets Throwing Knife's cooldown.
+    - **Mastery** (level 10): It also resets Recall's cooldown.
+- **Leave Steel**: You also leave a blade where you stood.
+  - **Anchor**: When the blade sticks in an enemy, that enemy is stunned for 1 second.
     - **Mastery** (level 10): The stun lasts 2 seconds, and the enemy takes Recall's damage.
   - **Parting Throw**: You throw a knife onward when you arrive.
     - **Mastery** (level 10): You throw 3 knives in a fan.
@@ -334,5 +334,5 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 - Never stand still for long: Momentum drains, and every Windrunner number is written per point of Momentum.
 - Tempest Strike spends all your Momentum. Fire it at full and refill it on the way to the next pack (a kill gives half back).
-- Blademaster wants blades on the field before Recall or Blade Step. Throw first, then pull.
+- Blademaster wants blades on the field before Recall. Throw first, then pull; every Blade Step leaves one more.
 - Shadow Dancer scales with how many afterimages are out. Shadow Step and Echo Blade are cheap ways to leave more.
