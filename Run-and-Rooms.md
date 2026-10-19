@@ -60,10 +60,16 @@ After a clear, portals appear at the north end of the arena. Each is labelled wi
 From room 3 on, each offered fight has a 25% chance to be **Elite**:
 
 - creeps one tier stronger (fewer of them),
+- **two waves**: half the pack first; once half of it is dead (or after 20 seconds) circles mark where
+  the rest arrive 2 seconds later, led by an **elite leader**,
 - **double reward** (two skill or relic picks, 200 gold, 6 consumable picks),
 - 2 hero levels and twice the Shards of a normal fight,
 - the Gravecaller's golem gets a body part,
-- every enemy has an **affix** (shown in front of its name):
+- every enemy has an **affix** (shown in front of its name).
+
+**Elite leader.** A creep two tiers above the room's, 35% bigger, with 4 times the life (scaled like a miniboss for the
+party size), 50% more damage, **two different affixes** and the big life bar at the top of the screen. Like minibosses,
+it can't be pushed, pulled or held by skills that skip bosses.
 
 | Affix | Effect |
 |---|---|
@@ -71,8 +77,12 @@ From room 3 on, each offered fight has a 25% chance to be **Elite**:
 | Shielded | a shield of half its max life soaks damage first |
 | Vampiric | heals for 60% of the damage it deals |
 | Explosive | 1.2 s after it dies, a red circle blows up for 3 times its attack (radius 260) |
+| Molten | leaves burning patches (radius 110, 4 s) behind as it walks; standing in one burns for 60% of its attack per second |
+| Frostbound | every 7 s, with a hero near, it stops and a red circle (radius 300) marks a frost nova 1.3 s later: 2 times its attack and a 2.5 s slow |
+| Arcane | every 6 s, with a hero within 800, it stops and a red line marks a beam at the nearest one (800 long), firing 1.2 s later for 2.5 times its attack |
+| Enraged | below 35% life it grows and turns red: 50% more damage, attacks two thirds more often and moves 25% faster |
 
-Minibosses and bosses never get an affix.
+The first Frostbound or Arcane cast comes 2-5 s after the enemy appears. Minibosses and bosses never get an affix.
 
 ## Room events
 
@@ -157,7 +167,7 @@ In Hard Mode, from the first room on:
 - enemies, minibosses and bosses have **2.5x life** and deal **1.75x damage** (on top of everything in the scaling table);
 - cleared rooms pay **50% more Shards**.
 
-**Room sizes (solo).** Combat rooms hold 2 + floor number + (room ÷ 4) enemies, up to 10. Elite rooms hold fewer but stronger ones.
+**Room sizes (solo).** Combat rooms hold 2 + floor number + (room ÷ 4) enemies, up to 10. Elite rooms hold 1 + floor ÷ 2 + room ÷ 4 pack enemies (2-6) plus the leader.
 Minibosses come with a few adds; bosses start alone and bring their own adds.
 
 **Party size.** Rooms are tuned for one hero. Every extra hero (downed ones too) adds:
