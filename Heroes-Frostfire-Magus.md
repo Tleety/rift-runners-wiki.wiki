@@ -50,7 +50,7 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 
 Numbers written as **a→b** are the skill at level 1 → level 10. Regular skills have 10 levels, ultimates 3. At levels 3 and 6 (ultimates: 2 and 3) you pick an upgrade path instead of bigger numbers, so level 10 has eight steps of growth. Ultimate numbers never grow: their levels are all path picks.
 
-**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A mastered skill's button gets a gold border.
+**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A skill's button border shows its progress: bronze with its first path, silver with its second, gold once mastered.
 
 ### Q - Light Spell
 

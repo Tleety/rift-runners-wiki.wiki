@@ -29,7 +29,7 @@ Locked heroes are bought in the [Shard Shop](Shard-Shop).
 - **Upgrade paths.** At level 3 a regular skill asks you to pick one of two paths; at level 6, one of that path's two branches.
   Ultimates pick at levels 2 and 3. Path levels change how the skill works instead of raising its numbers.
 - **Masteries.** At level 10 a regular skill's second path becomes a bigger version of itself (more blades, longer stuns,
-  double damage, ...). Mastered skills get a gold border on their button. Every hero has them.
+  double damage, ...). A skill's button gets a bronze border with its first path, silver with its second and gold once mastered. Every hero has them.
 - **Hero levels** come from clearing rooms and only raise your stats (life, attack, attack speed).
 
 Each hero page lists every skill with its numbers at level 1 and level 10, its cooldown and all its upgrade paths.
