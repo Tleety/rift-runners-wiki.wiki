@@ -25,6 +25,8 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 
 ## Any hero
 
+A "skill hit" is direct damage from one of your skills. Damage over time (bleeds, burns, rot), wisp zaps, Flux pulses and relic damage don't count.
+
 | Relic | Effect | Heroes |
 |---|---|---|
 | <img src="images/btnrelicthunderring.png" width="32" alt="Thunder Ring"> **Thunder Ring** | Every 4th attack releases chain lightning that jumps to 4 more enemies, dealing 100% of the hit (15% less per jump). | All |
@@ -62,6 +64,11 @@ There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one 
 | <img src="images/btnwarstomp.png" width="32" alt="Bulwark Sigil"> **Bulwark Sigil** | Your defensive skill (D) also releases a nova that knocks enemies within 350 back and deals 20 damage per hero level. | All |
 | <img src="images/btnmagicimmunity.png" width="32" alt="Counterstance"> **Counterstance** | For 3 seconds after you use your defensive skill (D), damage you take is stored (up to 50% of your max life). Your next skill hit deals it on top. | All |
 | <img src="images/btndevotion.png" width="32" alt="Aegis Link"> **Aegis Link** | Your defensive skill (D) also shields the nearest ally within 900 (yourself if none) for 15% of their max life for 6 seconds. | All |
+| <img src="images/btnpurge.png" width="32" alt="Arcane Conduit"> **Arcane Conduit** | Every 5th hit of your skills arcs lightning to 3 more enemies, dealing 60% of the hit each. | All |
+| <img src="images/btnincinerate.png" width="32" alt="Searing Sigil"> **Searing Sigil** | Your skill hits sear the target: it burns for 30% of the hit over 3 seconds (a new hit adds to the burn). | All |
+| <img src="images/btnglacier.png" width="32" alt="Rimecaller's Seal"> **Rimecaller's Seal** | Your skill hits add 1 Chill (each enemy at most once every 1.5 seconds). Each stack slows; the 3rd freezes the enemy. | All |
+| <img src="images/btndevourmagic.png" width="32" alt="Spellthief's Ring"> **Spellthief's Ring** | Your skill hits heal you for 4% of their damage, and every enemy a skill hit kills heals you 2% of your max life. | All |
+| <img src="images/btncrystalball.png" width="32" alt="Focus Lens"> **Focus Lens** | Your skill hits have a 15% chance to deal x2 damage. | All |
 
 ## Co-op
 
