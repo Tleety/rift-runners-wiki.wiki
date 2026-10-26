@@ -165,9 +165,13 @@ There are three difficulties. From the first room on, they multiply the life and
 
 | Difficulty | Unlocked by | Enemy life | Enemy damage | Shards |
 |---|---|---|---|---|
-| Normal | always | 1x | 1x | 1x |
+| Normal | always | 0.6x, rising to 1x (see below) | 0.6x, rising to 1x | 1x |
 | Medium | beating the **floor 2 boss** once | 1.2x | 1.04x | +25% |
 | **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 1.8x | 1.28x | +50% |
+
+**Normal eases the first floors.** Enemy life and damage start at 60% of the scaling table in the first room and rise
+evenly every room until they reach the full table at the **floor 2 boss**: about 68% at the first miniboss and 79% at the
+floor 1 boss. Medium and Hard don't ease.
 
 Quick runs don't unlock anything; unlocking Hard also opens Medium. The **Difficulty** button on the hero pick steps through
 the difficulties the clicking player has unlocked (Normal, Medium, Hard, back to Normal). The choice is for the whole party,
