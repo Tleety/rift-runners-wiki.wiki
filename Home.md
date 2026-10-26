@@ -14,7 +14,7 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 2. **Learn your first skill**, then step onto a portal.
 3. **Clear rooms.** Every room is a fresh arena full of enemies. When it is clear you get the reward its portal promised
    (New Ability, Upgrade Ability, Relic, Supplies or Cash), and new portals show what the next rooms offer.
-4. **Floors** are 10 rooms: four fights, a **miniboss**, more fights, a chance to visit the **Shop**, and a **boss**.
+4. **Floors** are 10 rooms: four fights, a **miniboss**, four more fights, a visit to the **Shop**, and a **boss**.
    The floors cycle through the Whispering Woods, the Frozen Wastes and the Burning Depths, harder every time.
 5. **The run ends** when every hero has fallen. Cleared rooms paid you **Shards**, which you keep for the
    [Shard Shop](Shard-Shop): permanent upgrades, new heroes and new relics.

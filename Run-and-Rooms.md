@@ -22,8 +22,8 @@ tougher enemies and bosses that bring their later moves sooner. See [Bosses](Bos
 |---|---|
 | 1-4 | Fights (Combat or Elite), chosen by their reward |
 | 5 | **Miniboss** (its reward is a relic pick) |
-| 6-8 | Fights |
-| 9 | A choice: the **Shop** or one more fight |
+| 6-9 | Fights |
+| Shop | Always the **Shop** after room 9 (an extra room between the last fight and the boss; enemies don't scale up for it) |
 | 10 | **Boss** (a relic pick after the fight, and your hero heals to full) |
 
 After the boss, two portals lead to room 1 of the next floor.
@@ -110,7 +110,7 @@ challenge's reward (all the spoils) is lost. Bots never use these; they only sho
 
 ## The Shop
 
-Room 9 of every floor can be the Shop instead of a fight. The merchant has a separate stock for each player, and each item can be bought once:
+Between room 9 and the boss of every floor there is always a Shop. The merchant has a separate stock for each player, and each item can be bought once:
 
 | Item | Price |
 |---|---|
