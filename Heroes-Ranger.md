@@ -140,8 +140,8 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Final Salvo**: When it ends, every enemy in range is shot once.
     - **Mastery** (level 10): Every enemy in range is shot 2 times.
 - **Run and Gun**: While it runs, walking doesn't drain Focus and you move faster.
-  - **Strafe**: Each shot fired at least 150 from the last one hits one more enemy.
-    - **Mastery** (level 10): Those shots hit 2 more enemies.
+  - **Strafe**: Keep moving while Volley runs: a Volley shot fired at least 150 away from where the previous one was fired hits 4 enemies instead of 3.
+    - **Mastery** (level 10): Those shots hit 5 enemies.
   - **Ceaseless**: Every kill by its arrows makes it last 0.5 seconds longer.
     - **Mastery** (level 10): Every kill adds 1 second.
 
