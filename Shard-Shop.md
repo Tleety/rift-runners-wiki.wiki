@@ -28,7 +28,7 @@ Hover an item's icon or name for its full description. Purchases are saved at on
 
 Permanent upgrades, bought rank by rank. Rank 1's price depends on how much the upgrade changes a run: a starting relic, an extra life or an extra skill cost far more than a stat bump.
 
-*Prices changed in map version 1.6: every profile's purchases were reset once, and the Shards spent on them were refunded (at the old prices), so you can buy again at the new prices.*
+*Prices changed in map version 1.6, so every profile was reset once: Shards and everything bought start over from zero. Medium and Hard stay unlocked.*
 
 | Upgrade | Effect per rank | Ranks | Cost per rank | Total |
 |---|---|---|---|---|
