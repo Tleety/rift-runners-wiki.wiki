@@ -2,7 +2,7 @@
 
 *Map version 1.6*
 
-Six heroes, each with their own resource, an innate passive and three builds. Pick one at the start of every run from
+Seven heroes, each with their own resource, an innate passive and three builds. Pick one at the start of every run from
 3 random cards (only unlocked heroes are offered). In co-op every player gets a different hero while there are enough to go round.
 
 | Hero | Plays as | Resource | Innate | Builds | Starting life | Attack | Availability |
@@ -13,6 +13,7 @@ Six heroes, each with their own resource, an innate passive and three builds. Pi
 | <img src="images/btnarthas.png" width="32" alt="Blood Knight"> [Blood Knight](Heroes-Blood-Knight) | Tough melee knight who pays life for power | Life (Bloodrage, bleeds) | <img src="images/pasbtnvampiricaura.png" width="24" alt="Bloodrage"> Bloodrage | Leech, Bleed, Low Life | 635 | Melee | 60 Shards |
 | <img src="images/btnbansheeranger.png" width="32" alt="Ranger"> [Ranger](Heroes-Ranger) | Archer who hits hardest standing still | Focus | <img src="images/pasbtntrueshot.png" width="24" alt="Steady Aim"> Steady Aim | Marksman, Volley, Trapper | 400 | Ranged | Free |
 | <img src="images/btnheropaladin.png" width="32" alt="Paladin"> [Paladin](Heroes-Paladin) | Holy knight who heals, buffs allies or weakens enemies | Faith | <img src="images/pasbtndevotion.png" width="24" alt="Paladin's Aura"> Paladin's Aura | Mercy, Valor, Judgement | 610 | Melee | Free |
+| <img src="images/btnshadowhunter.png" width="32" alt="Witch Doctor"> [Witch Doctor](Heroes-Witch-Doctor) | Troll caster whose skills hex, curse or poison | Mojo (Fetishes) | <img src="images/btnwitchdoctor.png" width="24" alt="Mojo"> Mojo | Hex, Voodoo, Venom | 425 | Ranged | Free |
 
 Locked heroes are bought in the [Shard Shop](Shard-Shop).
 
@@ -39,4 +40,4 @@ Each hero page lists every skill with its numbers at level 1 and level 10, its c
 ## Relics per hero
 
 Besides the relics any hero can get, every hero has their own (Wanderer 17, Frostfire Magus 17, Gravecaller 20,
-Blood Knight 16, Ranger 15, Paladin 21). See [Relics](Relics).
+Blood Knight 16, Ranger 15, Paladin 21; the Witch Doctor's are still to come). See [Relics](Relics).

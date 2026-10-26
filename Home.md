@@ -9,8 +9,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 ## How a run goes
 
 1. **Pick a hero** from three random cards: the [Wanderer](Heroes-Wanderer), [Frostfire Magus](Heroes-Frostfire-Magus),
-   [Gravecaller](Heroes-Gravecaller), [Blood Knight](Heroes-Blood-Knight), [Ranger](Heroes-Ranger)
-   or [Paladin](Heroes-Paladin).
+   [Gravecaller](Heroes-Gravecaller), [Blood Knight](Heroes-Blood-Knight), [Ranger](Heroes-Ranger),
+   [Paladin](Heroes-Paladin) or [Witch Doctor](Heroes-Witch-Doctor).
 2. **Learn your first skill**, then step onto a portal.
 3. **Clear rooms.** Every room is a fresh arena full of enemies. When it is clear you get the reward its portal promised
    (New Ability, Upgrade Ability, Relic, Supplies or Cash), and new portals show what the next rooms offer.
@@ -26,7 +26,7 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 - Every slot offers a skill from each of your hero's three **builds**. Sticking to one build unlocks its relics.
 - Skills pick an upgrade path at levels 3 and 6. At level 10 every regular skill also gets a
   **Mastery**, a bigger version of its second path (the button border goes bronze, silver, gold as a skill picks its paths and masters).
-- Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus): it is the key to every hero.
+- Learn your hero's **resource** first (Momentum, Temperature, Souls, life, Focus, Faith, Mojo): it is the key to every hero.
 - Read the portal labels. **Elite** rooms are harder but give their reward twice.
 - Watch for [room events](Run-and-Rooms#room-events): a Treasure Goblin to chase, a house to protect, and after some
   clears a chest, altar, champion or horde you can take on for more rewards.

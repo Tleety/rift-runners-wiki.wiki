@@ -8,6 +8,7 @@
   - [Blood Knight](Heroes-Blood-Knight)
   - [Ranger](Heroes-Ranger)
   - [Paladin](Heroes-Paladin)
+  - [Witch Doctor](Heroes-Witch-Doctor)
 - [Relics](Relics)
 - [Consumables](Consumables)
 - [Runs & Rooms](Run-and-Rooms)
