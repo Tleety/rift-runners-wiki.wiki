@@ -61,7 +61,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 <img src="images/btnholybolt.png" width="40" alt="Holy Light"> *Mercy · cooldown 4.75→4.36 s, range 600*
 
-Hurl a bolt of holy light at an enemy within 600. It deals 64→202 damage, and its light heals whoever has the lower share of life, you or the closest ally within 900, for 32→101.
+Hurl a bolt of holy light at an enemy within 600. It deals 64→202 damage, and its light heals whoever has the lower share of life, you or the closest ally within 900, for 5%→14% of their max life.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -120,7 +120,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnheal.png" width="40" alt="Consecration"> *Mercy · cooldown 9.5→8.7 s, range 700*
 
-Consecrate the ground within 300 of the target point for 4 seconds. Over that time enemies on it take 147→460 damage, and you and your allies on it are healed for 45→135.
+Consecrate the ground within 300 of the target point for 4 seconds. Over that time enemies on it take 147→460 damage, and you and your allies on it are healed for 7.5%→20% of their max life.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -179,7 +179,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnblink.png" width="40" alt="Blessed Steps"> *Mercy · cooldown 11.5→10.7 s, instant*
 
-Vanish in a flash of light and reappear up to 600 toward the target point. Enemies within 220 of where you appear take 38→121 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 35→104.
+Vanish in a flash of light and reappear up to 600 toward the target point. Enemies within 220 of where you appear take 38→121 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 6%→16% of their max life.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
