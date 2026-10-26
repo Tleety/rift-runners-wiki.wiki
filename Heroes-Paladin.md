@@ -20,7 +20,7 @@ His casts and hits build **Faith**; at full, his next skill's heal, shield, buff
 ## Resource and innate
 
 **Faith** (0-100): every skill you cast gives 25, every auto attack hit 5. At full Faith your next skill's heal, shield, buff or debuff is doubled
-(heals and shields twice as big, buffs, debuffs and stuns twice as long; Avatar's effect twice as strong; never its damage) and Faith empties.
+(heals and shields twice as big, buffs, debuffs and stuns twice as long; an ultimate's effect twice as strong; never its damage) and Faith empties.
 
 <img src="images/pasbtndevotion.png" width="32" alt="Paladin's Aura"> **Paladin's Aura** (innate): an aura within 600 of you that follows
 the build you have the most skills in (a tie goes to your newest skill). It starts with your first skill.
@@ -31,16 +31,16 @@ the build you have the most skills in (a tie goes to your newest skill). It star
 
 ## Builds
 
-Every slot has a skill per build. The three share a move (a strike, a hammer slam, a charge, a shield, Avatar of Light) and its damage, and each has its own effect.
-You can mix them freely; your aura follows whichever build you have most of.
+Every slot offers one skill from each of his three builds. You can mix them freely; your aura follows whichever build you have most of,
+and many of his relics need a skill of one build ("Needs a ... skill").
 
 | Slot | Mercy | Valor | Judgement |
 |---|---|---|---|
-| Q | <img src="images/btnholybolt.png" width="24" alt="Strike of Mercy"> Strike of Mercy | <img src="images/btninnerfire.png" width="24" alt="Strike of Valor"> Strike of Valor | <img src="images/btnstormhammer.png" width="24" alt="Strike of Judgement"> Strike of Judgement |
-| W | <img src="images/btnheal.png" width="24" alt="Hammer of Mercy"> Hammer of Mercy | <img src="images/btnbloodlust.png" width="24" alt="Hammer of Valor"> Hammer of Valor | <img src="images/btnthunderclap.png" width="24" alt="Hammer of Judgement"> Hammer of Judgement |
-| E | <img src="images/btnrejuvenation.png" width="24" alt="Charge of Mercy"> Charge of Mercy | <img src="images/btnwindwalkon.png" width="24" alt="Charge of Valor"> Charge of Valor | <img src="images/btnstormbolt.png" width="24" alt="Charge of Judgement"> Charge of Judgement |
-| D | <img src="images/btndivineintervention.png" width="24" alt="Shield of Mercy"> Shield of Mercy | <img src="images/btndefend.png" width="24" alt="Shield of Valor"> Shield of Valor | <img src="images/btntaunt.png" width="24" alt="Shield of Judgement"> Shield of Judgement |
-| R | <img src="images/btnresurrection.png" width="24" alt="Avatar of Mercy"> Avatar of Mercy | <img src="images/btnavatar.png" width="24" alt="Avatar of Valor"> Avatar of Valor | <img src="images/btnstarfall.png" width="24" alt="Avatar of Judgement"> Avatar of Judgement |
+| Q | <img src="images/btnholybolt.png" width="24" alt="Holy Light"> Holy Light | <img src="images/btninnerfire.png" width="24" alt="Crusader Strike"> Crusader Strike | <img src="images/btncleavingattack.png" width="24" alt="Reckoning"> Reckoning |
+| W | <img src="images/btnheal.png" width="24" alt="Consecration"> Consecration | <img src="images/btnthunderclap.png" width="24" alt="Hammer of Valor"> Hammer of Valor | <img src="images/btnstormhammer.png" width="24" alt="Hammer of Judgement"> Hammer of Judgement |
+| E | <img src="images/btnblink.png" width="24" alt="Blessed Steps"> Blessed Steps | <img src="images/btnwindwalkon.png" width="24" alt="Charge of Valor"> Charge of Valor | <img src="images/btnwarstomp.png" width="24" alt="Heaven's Fall"> Heaven's Fall |
+| D | <img src="images/btndivineintervention.png" width="24" alt="Divine Shield"> Divine Shield | <img src="images/btndefend.png" width="24" alt="Shield Wall"> Shield Wall | <img src="images/btntaunt.png" width="24" alt="Righteous Defense"> Righteous Defense |
+| R | <img src="images/btnavatar.png" width="24" alt="Avatar of Light"> Avatar of Light | <img src="images/btnrallypoint.png" width="24" alt="Holy Banner"> Holy Banner | <img src="images/btnstarfall.png" width="24" alt="Wrath of Heaven"> Wrath of Heaven |
 
 - **Mercy** heals. A single heal goes to whoever has the lower share of life: you or the closest ally within 900 (solo: always you).
   Area heals reach you and every ally in the area.
@@ -57,11 +57,11 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 ### Q - Light
 
-#### Strike of Mercy
+#### Holy Light
 
-<img src="images/btnholybolt.png" width="40" alt="Strike of Mercy"> *Mercy · cooldown 4.75→4.36 s, range 250*
+<img src="images/btnholybolt.png" width="40" alt="Holy Light"> *Mercy · cooldown 4.75→4.36 s, range 600*
 
-Strike an enemy with holy light for 40→126 damage, and heal whoever has the lower share of life, you or the closest ally within 900, for 32→101.
+Hurl a bolt of holy light at an enemy within 600. It deals 40→126 damage, and its light heals whoever has the lower share of life, you or the closest ally within 900, for 32→101.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -76,11 +76,11 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Lay on Hands**: The heal is doubled on a hero below 40% life.
     - **Mastery** (level 10): Doubled on a hero below 60% life.
 
-#### Strike of Valor
+#### Crusader Strike
 
-<img src="images/btninnerfire.png" width="40" alt="Strike of Valor"> *Valor · cooldown 4.75→4.36 s, range 250*
+<img src="images/btninnerfire.png" width="40" alt="Crusader Strike"> *Valor · cooldown 4.75→4.36 s*
 
-Strike an enemy with holy light for 40→126 damage and rally the closest ally within 900 (or yourself, with no ally near): they attack 30% faster for 4→4.8 seconds.
+Strike an enemy twice in quick succession, 24→76 damage each. The first blow rallies the closest ally within 900 (or you, with no ally near): they attack 30% faster for 4→4.8 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -90,16 +90,16 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Battle Cry**: The buff lasts 2 seconds longer.
     - **Mastery** (level 10): The buff lasts 4 seconds longer.
 - **Swift Justice**: Its cooldown is 30% shorter.
-  - **Twin Strike**: It also hits the closest other enemy within 300 of the target.
-    - **Mastery** (level 10): It also hits the 3 closest other enemies.
+  - **Cleave**: Each strike also hits the closest other enemy within 300 of the target.
+    - **Mastery** (level 10): Each strike also hits the 3 closest other enemies.
   - **Zeal**: Each cast gives 10 more Faith.
     - **Mastery** (level 10): Each cast gives 20 more Faith.
 
-#### Strike of Judgement
+#### Reckoning
 
-<img src="images/btnstormhammer.png" width="40" alt="Strike of Judgement"> *Judgement · cooldown 4.75→4.36 s, range 250*
+<img src="images/btncleavingattack.png" width="40" alt="Reckoning"> *Judgement · cooldown 4.75→4.36 s*
 
-Strike an enemy with holy light for 40→126 damage and pass judgement on it: for 4→4.8 seconds it is Judged and takes 15% more damage from everyone.
+Sweep your hammer in a wide arc toward the closest enemy, hitting every enemy within 260 in front of you for 32→101 damage. Enemies hit are Judged for 4→4.8 seconds: they take 15% more damage from everyone.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -108,7 +108,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
     - **Mastery** (level 10): Deals 100% more damage.
   - **Verdict**: When an enemy it Judged dies, the Judgement jumps to the closest enemy within 500.
     - **Mastery** (level 10): The Judgement jumps to the 2 closest enemies.
-- **Denounce**: Also Judges every enemy within 250 of the target.
+- **Denounce**: The sweep goes all the way around you and reaches 350.
   - **Expose**: Enemies it Judges also deal 25% less damage for the same time.
     - **Mastery** (level 10): Its Judgement lasts twice as long.
   - **Inquisition**: You deal 5% more damage for every Judged enemy within 600 of you (up to 5).
@@ -116,28 +116,28 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 ### W - Heavy
 
-#### Hammer of Mercy
+#### Consecration
 
-<img src="images/btnheal.png" width="40" alt="Hammer of Mercy"> *Mercy · cooldown 9.5→8.7 s*
+<img src="images/btnheal.png" width="40" alt="Consecration"> *Mercy · cooldown 9.5→8.7 s, range 700*
 
-Slam the ground with a burst of holy light: enemies within 300 take 60→190 damage, and you and every ally within 500 are healed for 45→135.
+Consecrate the ground within 300 of the target point for 4 seconds. Over that time enemies on it take 90→284 damage, and you and your allies on it are healed for 45→135.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Blessed Ground**: Leaves holy ground within 300 for 4 seconds that heals allies on it 3% of their max life per second.
+- **Lingering Light**: The holy ground lasts 3 seconds longer.
   - **Sanctuary**: Allies on the holy ground take 20% less damage.
     - **Mastery** (level 10): Allies on it take 35% less damage.
-  - **Wide Blessing**: The holy ground is 50% bigger and lasts 6 seconds.
-    - **Mastery** (level 10): The holy ground is twice as big and lasts 8 seconds.
-- **Shockwave**: Hits enemies within 450.
-  - **Healing Echo**: Heals 10% more for every enemy hit (up to 5).
-    - **Mastery** (level 10): Heals 20% more per enemy hit.
-  - **Repel**: Knocks enemies hit 150 away (not bosses).
+  - **Wide Blessing**: The holy ground is 50% bigger.
+    - **Mastery** (level 10): The holy ground is twice as big.
+- **Shockwave**: It lands with a burst: enemies on it take 50% of its damage at once.
+  - **Healing Echo**: Heals 10% more for every enemy on the holy ground (up to 5).
+    - **Mastery** (level 10): Heals 20% more per enemy on it.
+  - **Repel**: The burst knocks enemies 150 out (not bosses).
     - **Mastery** (level 10): Knocks them 300 away.
 
 #### Hammer of Valor
 
-<img src="images/btnbloodlust.png" width="40" alt="Hammer of Valor"> *Valor · cooldown 9.5→8.7 s*
+<img src="images/btnthunderclap.png" width="40" alt="Hammer of Valor"> *Valor · cooldown 9.5→8.7 s*
 
 Slam the ground with a war cry, dealing 60→190 damage to enemies within 300. You and every ally within 500 deal 20% more damage for 4.5→5.3 seconds (their minions too).
 
@@ -156,34 +156,34 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Hammer of Judgement
 
-<img src="images/btnthunderclap.png" width="40" alt="Hammer of Judgement"> *Judgement · cooldown 9.5→8.7 s*
+<img src="images/btnstormhammer.png" width="40" alt="Hammer of Judgement"> *Judgement · cooldown 9.5→8.7 s*
 
-Bring the hammer down on the enemies within 300, dealing 60→190 damage and weakening them: they deal 25% less damage for 3.5→4.3 seconds.
+Throw your hammer 800 in a line. Every enemy it passes takes 60→190 damage and is weakened: it deals 25% less damage for 3.5→4.3 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Aftershock**: Slams again 1 second later for 50% damage.
-  - **Tremor**: The aftershock stuns enemies for 0.5 seconds (not bosses).
-    - **Mastery** (level 10): The aftershock stuns for 1 second.
-  - **Quake**: Slams twice more instead of once.
-    - **Mastery** (level 10): Slams 3 more times.
+- **Return**: The hammer flies back to you, hitting enemies on its way for 50% damage.
+  - **Tremor**: On its way back it stuns enemies for 0.5 seconds (not bosses).
+    - **Mastery** (level 10): The way back stuns for 1 second.
+  - **Ricochet**: It flies out and back once more.
+    - **Mastery** (level 10): It flies out and back 2 more times.
 - **Brand**: Enemies hit are also Judged (15%) for the same time.
   - **Shame**: Its weakened enemies deal 40% less damage instead of 25%.
     - **Mastery** (level 10): Its weakened enemies deal 55% less damage.
-  - **Gather**: First pulls enemies within 500 to you (not bosses).
-    - **Mastery** (level 10): Pulls enemies within 700.
+  - **Gather**: Enemies it hits are pulled 200 toward you (not bosses).
+    - **Mastery** (level 10): Pulls them 350 toward you.
 
 ### E - Movement
 
-#### Charge of Mercy
+#### Blessed Steps
 
-<img src="images/btnrejuvenation.png" width="40" alt="Charge of Mercy"> *Mercy · cooldown 11.5→10.7 s, instant*
+<img src="images/btnblink.png" width="40" alt="Blessed Steps"> *Mercy · cooldown 11.5→10.7 s, instant*
 
-Rush up to 700 toward the target point to someone's aid. Enemies within 220 of where you land take 40→126 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 35→104.
+Vanish in a flash of light and reappear up to 600 toward the target point. Enemies within 220 of where you appear take 24→76 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 35→104.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Path of Light**: Also heals every ally within 300 of the line you charged along, for the same amount.
+- **Path of Light**: Also heals every ally within 300 of the line between where you left and where you arrive, for the same amount.
   - **Guardian**: Everyone it heals also gets a shield for 50% of the heal for 4 seconds.
     - **Mastery** (level 10): The shield is 100% of the heal.
   - **Swift Mercy**: Its cooldown is 30% shorter.
@@ -213,11 +213,11 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Warpath**: Its buffs last 2 times as long.
     - **Mastery** (level 10): Its buffs last 3 times as long.
 
-#### Charge of Judgement
+#### Heaven's Fall
 
-<img src="images/btnstormbolt.png" width="40" alt="Charge of Judgement"> *Judgement · cooldown 11.5→10.7 s, instant*
+<img src="images/btnwarstomp.png" width="40" alt="Heaven's Fall"> *Judgement · cooldown 11.5→10.7 s, instant*
 
-Crash down up to 700 toward the target point: enemies within 220 of where you land take 40→126 damage and are stunned for 0.8→1 second. Bosses aren't stunned; they are Judged for 3 seconds instead (15% more damage taken).
+Leap up to 700 toward the target point and crash down: enemies within 250 take 52→164 damage and are stunned for 0.8→1 second. Bosses aren't stunned; they are Judged for 3 seconds instead (15% more damage taken).
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -234,9 +234,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 ### D - Defense
 
-#### Shield of Mercy
+#### Divine Shield
 
-<img src="images/btndivineintervention.png" width="40" alt="Shield of Mercy"> *Mercy · cooldown 17→15.4 s, instant*
+<img src="images/btndivineintervention.png" width="40" alt="Divine Shield"> *Mercy · cooldown 17→15.4 s, instant*
 
 Wrap yourself in a shield for 20%→49% of your max life for 5 seconds. When it ends, it breaks into healing light: you and every ally within 500 are healed for what is left of it, at least 40% of its full size.
 
@@ -253,28 +253,28 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Devout**: Its cooldown is 25% shorter.
     - **Mastery** (level 10): Its cooldown is 40% shorter.
 
-#### Shield of Valor
+#### Shield Wall
 
-<img src="images/btndefend.png" width="40" alt="Shield of Valor"> *Valor · cooldown 17→15.4 s, instant*
+<img src="images/btndefend.png" width="40" alt="Shield Wall"> *Valor · cooldown 17→15.4 s, instant*
 
-Shield yourself and the closest ally within 900 for 20%→49% of your max life each, for 5 seconds. With no ally near, your own shield is twice as big.
+Raise a wall of light within 400 of you for 4.3→4.8 seconds. You and every ally inside take 23%→28% less damage.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Linked Shields**: The copy goes to every ally within 600 instead of the closest one.
-  - **Steadfast**: Heroes with its shield deal 15% more damage while it holds.
-    - **Mastery** (level 10): They deal 30% more damage.
-  - **Reinforce**: Its shields are 30% bigger.
-    - **Mastery** (level 10): Its shields are 60% bigger.
-- **Bulwark of Valor**: Its shields last 8 seconds.
-  - **Retaliate**: Enemies that hit its shields take 30% of the damage absorbed.
-    - **Mastery** (level 10): Attackers take 60% of the damage absorbed.
+- **Wide Wall**: The wall is 50% bigger.
+  - **Steadfast**: Allies inside deal 15% more damage.
+    - **Mastery** (level 10): Allies inside deal 30% more damage.
+  - **Reinforce**: Allies inside take another 15% less damage.
+    - **Mastery** (level 10): Allies inside take another 25% less damage.
+- **Bulwark of Valor**: The wall lasts 3 seconds longer.
+  - **Retaliate**: Enemies that hit allies inside take 30% of the hit back.
+    - **Mastery** (level 10): Attackers take 60% of their hit back.
   - **Quick Guard**: Its cooldown is 25% shorter.
     - **Mastery** (level 10): Its cooldown is 40% shorter.
 
-#### Shield of Judgement
+#### Righteous Defense
 
-<img src="images/btntaunt.png" width="40" alt="Shield of Judgement"> *Judgement · cooldown 17→15.4 s, instant*
+<img src="images/btntaunt.png" width="40" alt="Righteous Defense"> *Judgement · cooldown 17→15.4 s, instant*
 
 Raise your shield and call out the enemies within 500: they attack you for 2.2→2.5 seconds (not bosses), and the shield absorbs 20%→49% of your max life for 5 seconds.
 
@@ -293,11 +293,11 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 ### R - Ultimate
 
-#### Avatar of Mercy
+#### Avatar of Light
 
-<img src="images/btnresurrection.png" width="40" alt="Avatar of Mercy"> *Mercy · cooldown 52.5 s*
+<img src="images/btnavatar.png" width="40" alt="Avatar of Light"> *Mercy · cooldown 52.5 s*
 
-Become an avatar of mercy for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and each of your hits heals you and every ally in it for 3% of their max life (at most every 0.5 seconds).
+Become an avatar of light for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and each of your hits heals you and every ally in it for 3% of their max life (at most every 0.5 seconds).
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
@@ -308,39 +308,39 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
   - **Divine Favor**: Your Faith fills when it starts.
   - **Devotion**: Each pulse gives 5 Faith.
 
-#### Avatar of Valor
+#### Holy Banner
 
-<img src="images/btnavatar.png" width="40" alt="Avatar of Valor"> *Valor · cooldown 52.5 s*
+<img src="images/btnrallypoint.png" width="40" alt="Holy Banner"> *Valor · cooldown 52.5 s*
 
-Become an avatar of valor for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and you and every ally in it attack 35% faster.
+Plant a holy banner at your feet for 10 seconds. You and every ally within 700 of it attack 35% faster.
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
-- **Crusade**: You and allies in your aura also deal 15% more damage.
-  - **Unstoppable**: You and allies in your aura get +100 movement speed.
+- **Crusade**: Allies at the banner also deal 15% more damage.
+  - **Unstoppable**: Allies at the banner get +100 movement speed.
   - **Glorious**: Lasts 4 seconds longer.
-- **Herald**: Your attacks also hit enemies within 200 of the target for 40% of the hit.
-  - **Wide Swings**: Those hits reach 350.
-  - **Zealot**: Each of your attack hits gives 5 more Faith.
+- **March**: The banner moves with you.
+  - **Tall Banner**: The banner reaches 1000.
+  - **Zealot**: While it stands, each of your attack hits gives 5 more Faith.
 
-#### Avatar of Judgement
+#### Wrath of Heaven
 
-<img src="images/btnstarfall.png" width="40" alt="Avatar of Judgement"> *Judgement · cooldown 52.5 s*
+<img src="images/btnstarfall.png" width="40" alt="Wrath of Heaven"> *Judgement · cooldown 52.5 s, range 900*
 
-Become an avatar of judgement for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and enemies in it burn for 30 damage per second and take 10% more damage from everyone.
+Call down holy fire within 400 of the target point for 10 seconds. Enemies in it burn for 30 damage per second and take 10% more damage from everyone.
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 - **Pyre**: The burn is 50% stronger.
-  - **Purge**: Enemies that die in your aura explode for 10% of their max life to enemies within 300.
+  - **Purge**: Enemies that die in the fire explode for 10% of their max life to enemies within 300.
   - **Immolate**: Lasts 4 seconds longer.
-- **Doom**: Enemies in your aura take 20% more damage instead of 10%.
-  - **Final Verdict**: When it ends, enemies in your aura are stunned for 1.5 seconds; bosses are weakened for 4 instead.
-  - **Wither**: Enemies in your aura deal 25% less damage.
+- **Doom**: Enemies in the fire take 20% more damage instead of 10%.
+  - **Final Verdict**: When it ends, enemies in the fire are stunned for 1.5 seconds; bosses are weakened for 4 instead.
+  - **Wither**: Enemies in the fire deal 25% less damage.
 
 ## Tips
 
 - Keep Faith in mind: a full bar turns your next heal, shield or stun into a big one. Save it for when it counts.
 - Your aura is short (600), so fight close to your allies, especially as Mercy or Valor.
-- Shield of Judgement pulls enemies off a hurt ally; Hammer of Judgement makes the next wave of hits hurt less.
+- Righteous Defense pulls enemies off a hurt ally; Hammer of Judgement weakens a whole line of them.
 - His 15 own relics are on the [Relics](Relics) page.
