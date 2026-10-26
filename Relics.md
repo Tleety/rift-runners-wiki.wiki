@@ -229,7 +229,7 @@ Only offered to the [Paladin](Heroes-Paladin).
 | <img src="images/btnhammer.png" width="32" alt="Gavel of Order"> **Gavel of Order** | Strike of Judgement | It also hits every enemy within 250 of the target for 50% of its damage. |
 | <img src="images/btnscrolluber.png" width="32" alt="Verdict Scroll"> **Verdict Scroll** | Judgement | When an enemy you Judged dies, you get 10 Faith and heal 2% of your max life. |
 | <img src="images/btnglyph.png" width="32" alt="Reliquary of Faith"> **Reliquary of Faith** | - | Your attack hits fill 10 Faith instead of 5. |
-| <img src="images/btnmanual3.png" width="32" alt="Tome of Devotion"> **Tome of Devotion** | - | A skill cast at full Faith gets its extra 3 times as big instead of twice. |
+| <img src="images/btnmanual3.png" width="32" alt="Tome of Devotion"> **Tome of Devotion** | - | A skill cast at full Faith gets its heal, shield, buff or debuff 3 times as big instead of twice. |
 | <img src="images/btnpriest.png" width="32" alt="Twin Virtues"> **Twin Virtues** | - | Your aura also has the effect of your second biggest build, at 50% strength. |
 | <img src="images/btnarcanitearmor.png" width="32" alt="Oathkeeper"> **Oathkeeper** | An Avatar skill | While your Avatar of Light is up, your regular skills' cooldowns recover 50% faster. |
 | <img src="images/btnhornoffog.png" width="32" alt="Herald's Horn"> **Herald's Horn** | - | Your aura reaches 50% farther. |

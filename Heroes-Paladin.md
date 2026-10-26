@@ -8,7 +8,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 > A holy knight who keeps his allies standing.
 
-His casts and hits build **Faith**; at full, his next skill's extra is doubled. His aura follows the build he has the most skills in. Every slot offers a Mercy (heal), a Valor (buff allies) and a Judgement (debuff enemies) version of the same skill.
+His casts and hits build **Faith**; at full, his next skill's heal, shield, buff or debuff is doubled. His aura follows the build he has the most skills in. Every slot offers a Mercy (healing), a Valor (buffs for allies) and a Judgement (debuffs on enemies) skill.
 
 | | |
 |---|---|
@@ -19,8 +19,8 @@ His casts and hits build **Faith**; at full, his next skill's extra is doubled. 
 
 ## Resource and innate
 
-**Faith** (0-100): every skill you cast gives 25, every auto attack hit 5. At full Faith your next skill's **extra** is doubled
-(heals and shields twice as big, buffs, debuffs and stuns twice as long; Avatar's extra effect twice as strong) and Faith empties.
+**Faith** (0-100): every skill you cast gives 25, every auto attack hit 5. At full Faith your next skill's heal, shield, buff or debuff is doubled
+(heals and shields twice as big, buffs, debuffs and stuns twice as long; Avatar's effect twice as strong; never its damage) and Faith empties.
 
 <img src="images/pasbtndevotion.png" width="32" alt="Paladin's Aura"> **Paladin's Aura** (innate): an aura within 600 of you that follows
 the build you have the most skills in (a tie goes to your newest skill). It starts with your first skill.
@@ -31,7 +31,7 @@ the build you have the most skills in (a tie goes to your newest skill). It star
 
 ## Builds
 
-Every slot has one base skill that works the same in all three builds; the build adds an **extra** in one direction.
+Every slot has a skill per build. The three share a move (a strike, a hammer slam, a charge, a shield, Avatar of Light) and its damage, and each has its own effect.
 You can mix them freely; your aura follows whichever build you have most of.
 
 | Slot | Mercy | Valor | Judgement |
@@ -55,15 +55,13 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 **Judged** enemies take more damage from everyone. **Weakened** enemies deal 25% less damage (unless a path says otherwise). Damage cuts from different Paladin effects don't add up: the biggest one counts.
 
-### Q - Light: Strike
-
-All three: strike an enemy with holy light for **40→126** damage. *Cooldown 4.75→4.36 s, range 250.*
+### Q - Light
 
 #### Strike of Mercy
 
-<img src="images/btnholybolt.png" width="40" alt="Strike of Mercy"> *Mercy*
+<img src="images/btnholybolt.png" width="40" alt="Strike of Mercy"> *Mercy · cooldown 4.75→4.36 s, range 250*
 
-Extra: heals for 32→101 (the lower of you and the closest ally).
+Strike an enemy with holy light for 40→126 damage, and heal whoever has the lower share of life, you or the closest ally within 900, for 32→101.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -80,9 +78,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Strike of Valor
 
-<img src="images/btninnerfire.png" width="40" alt="Strike of Valor"> *Valor*
+<img src="images/btninnerfire.png" width="40" alt="Strike of Valor"> *Valor · cooldown 4.75→4.36 s, range 250*
 
-Extra: 30% attack speed for 4→4.8 seconds (the closest ally, or you).
+Strike an enemy with holy light for 40→126 damage and rally the closest ally within 900 (or yourself, with no ally near): they attack 30% faster for 4→4.8 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -99,9 +97,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Strike of Judgement
 
-<img src="images/btnstormhammer.png" width="40" alt="Strike of Judgement"> *Judgement*
+<img src="images/btnstormhammer.png" width="40" alt="Strike of Judgement"> *Judgement · cooldown 4.75→4.36 s, range 250*
 
-Extra: the enemy is Judged for 4→4.8 seconds: it takes 15% more damage from everyone.
+Strike an enemy with holy light for 40→126 damage and pass judgement on it: for 4→4.8 seconds it is Judged and takes 15% more damage from everyone.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -116,15 +114,13 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Inquisition**: You deal 5% more damage for every Judged enemy within 600 of you (up to 5).
     - **Mastery** (level 10): You deal 8% more damage per Judged enemy.
 
-### W - Heavy: Hammer
-
-All three: slam the ground, dealing **60→190** damage to enemies within 300. *Cooldown 9.5→8.7 s.*
+### W - Heavy
 
 #### Hammer of Mercy
 
-<img src="images/btnheal.png" width="40" alt="Hammer of Mercy"> *Mercy*
+<img src="images/btnheal.png" width="40" alt="Hammer of Mercy"> *Mercy · cooldown 9.5→8.7 s*
 
-Extra: heals you and every ally within 500 for 45→135.
+Slam the ground with a burst of holy light: enemies within 300 take 60→190 damage, and you and every ally within 500 are healed for 45→135.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -141,9 +137,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Hammer of Valor
 
-<img src="images/btnbloodlust.png" width="40" alt="Hammer of Valor"> *Valor*
+<img src="images/btnbloodlust.png" width="40" alt="Hammer of Valor"> *Valor · cooldown 9.5→8.7 s*
 
-Extra: you and every ally within 500 deal 20% more damage for 4.5→5.3 seconds (their minions too).
+Slam the ground with a war cry, dealing 60→190 damage to enemies within 300. You and every ally within 500 deal 20% more damage for 4.5→5.3 seconds (their minions too).
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -160,9 +156,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Hammer of Judgement
 
-<img src="images/btnthunderclap.png" width="40" alt="Hammer of Judgement"> *Judgement*
+<img src="images/btnthunderclap.png" width="40" alt="Hammer of Judgement"> *Judgement · cooldown 9.5→8.7 s*
 
-Extra: enemies hit are weakened (deal 25% less damage) for 3.5→4.3 seconds.
+Bring the hammer down on the enemies within 300, dealing 60→190 damage and weakening them: they deal 25% less damage for 3.5→4.3 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -177,15 +173,13 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Gather**: First pulls enemies within 500 to you (not bosses).
     - **Mastery** (level 10): Pulls enemies within 700.
 
-### E - Movement: Charge
-
-All three: charge up to 700 toward the target point, dealing **40→126** damage to enemies within 220 of where you land. *Cooldown 11.5→10.7 s, instant.*
+### E - Movement
 
 #### Charge of Mercy
 
-<img src="images/btnrejuvenation.png" width="40" alt="Charge of Mercy"> *Mercy*
+<img src="images/btnrejuvenation.png" width="40" alt="Charge of Mercy"> *Mercy · cooldown 11.5→10.7 s, instant*
 
-Extra: on landing, heals for 35→104 (the lower of you and the closest ally).
+Rush up to 700 toward the target point to someone's aid. Enemies within 220 of where you land take 40→126 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 35→104.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -202,9 +196,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Charge of Valor
 
-<img src="images/btnwindwalkon.png" width="40" alt="Charge of Valor"> *Valor*
+<img src="images/btnwindwalkon.png" width="40" alt="Charge of Valor"> *Valor · cooldown 11.5→10.7 s, instant*
 
-Extra: you and every ally within 500 of where you land get +100 movement speed for 2.8→3.3 seconds.
+Lead the charge up to 700 toward the target point, dealing 40→126 damage to enemies within 220 of where you land. You and every ally within 500 of you there get +100 movement speed for 2.8→3.3 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -221,9 +215,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Charge of Judgement
 
-<img src="images/btnstormbolt.png" width="40" alt="Charge of Judgement"> *Judgement*
+<img src="images/btnstormbolt.png" width="40" alt="Charge of Judgement"> *Judgement · cooldown 11.5→10.7 s, instant*
 
-Extra: enemies hit are stunned for 0.8→1 second; bosses are Judged (15%) for 3 seconds instead.
+Crash down up to 700 toward the target point: enemies within 220 of where you land take 40→126 damage and are stunned for 0.8→1 second. Bosses aren't stunned; they are Judged for 3 seconds instead (15% more damage taken).
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -238,15 +232,13 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Relentless**: If it hits a Judged enemy, its cooldown is halved.
     - **Mastery** (level 10): If it hits a Judged enemy, its cooldown resets.
 
-### D - Defense: Shield
-
-All three: shield yourself for **20%→49%** of your max life for 5 seconds. *Cooldown 17→15.4 s, instant.*
+### D - Defense
 
 #### Shield of Mercy
 
-<img src="images/btndivineintervention.png" width="40" alt="Shield of Mercy"> *Mercy*
+<img src="images/btndivineintervention.png" width="40" alt="Shield of Mercy"> *Mercy · cooldown 17→15.4 s, instant*
 
-Extra: when it ends, you and every ally within 500 are healed for what is left of it, at least 40% of its full size.
+Wrap yourself in a shield for 20%→49% of your max life for 5 seconds. When it ends, it breaks into healing light: you and every ally within 500 are healed for what is left of it, at least 40% of its full size.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -263,9 +255,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Shield of Valor
 
-<img src="images/btndefend.png" width="40" alt="Shield of Valor"> *Valor*
+<img src="images/btndefend.png" width="40" alt="Shield of Valor"> *Valor · cooldown 17→15.4 s, instant*
 
-Extra: the closest ally within 900 gets the same shield; with no ally near, yours is twice as big.
+Shield yourself and the closest ally within 900 for 20%→49% of your max life each, for 5 seconds. With no ally near, your own shield is twice as big.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -282,9 +274,9 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 #### Shield of Judgement
 
-<img src="images/btntaunt.png" width="40" alt="Shield of Judgement"> *Judgement*
+<img src="images/btntaunt.png" width="40" alt="Shield of Judgement"> *Judgement · cooldown 17→15.4 s, instant*
 
-Extra: enemies within 500 are taunted: they attack you for 2.2→2.5 seconds (not bosses).
+Raise your shield and call out the enemies within 500: they attack you for 2.2→2.5 seconds (not bosses), and the shield absorbs 20%→49% of your max life for 5 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -299,15 +291,13 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
   - **Challenge**: Taunted enemies deal 25% less damage.
     - **Mastery** (level 10): Taunted enemies are also Judged (15%).
 
-### R - Ultimate: Avatar of Light
-
-All three: for **10** seconds you grow, your aura reaches 1100 and its effect is doubled. *Cooldown 52.5 s.*
+### R - Ultimate
 
 #### Avatar of Mercy
 
-<img src="images/btnresurrection.png" width="40" alt="Avatar of Mercy"> *Mercy*
+<img src="images/btnresurrection.png" width="40" alt="Avatar of Mercy"> *Mercy · cooldown 52.5 s*
 
-Extra: each of your hits heals you and every ally in your aura for 3% of their max life, at most every 0.5 seconds.
+Become an avatar of mercy for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and each of your hits heals you and every ally in it for 3% of their max life (at most every 0.5 seconds).
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
@@ -320,9 +310,9 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Avatar of Valor
 
-<img src="images/btnavatar.png" width="40" alt="Avatar of Valor"> *Valor*
+<img src="images/btnavatar.png" width="40" alt="Avatar of Valor"> *Valor · cooldown 52.5 s*
 
-Extra: you and every ally in your aura attack 35% faster.
+Become an avatar of valor for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and you and every ally in it attack 35% faster.
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
@@ -335,9 +325,9 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 #### Avatar of Judgement
 
-<img src="images/btnstarfall.png" width="40" alt="Avatar of Judgement"> *Judgement*
+<img src="images/btnstarfall.png" width="40" alt="Avatar of Judgement"> *Judgement · cooldown 52.5 s*
 
-Extra: enemies in your aura burn for 30 damage per second and take 10% more damage from everyone.
+Become an avatar of judgement for 10 seconds: you grow, your aura reaches 1100 and is twice as strong, and enemies in it burn for 30 damage per second and take 10% more damage from everyone.
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
