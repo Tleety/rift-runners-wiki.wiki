@@ -95,24 +95,28 @@ Creeps: white wolves, ice trolls, polar furbolgs, tuskarr, wendigos, magnataurs,
 
 His hits add **Chill** to heroes: 3 stacks **freeze** you for 1.5 seconds. Each stack slows you for 2 seconds; the stacks fade 5 seconds after the last one.
 
-**Phase 1**
+Each phase has its own moves.
+
+**Phase 1: the hunt**
 
 - **Ice Spears:** a fan of three marked lines; the spears fly until they hit a wall.
 - **Glacial Slam:** when you are close, a blast around him that leaves slowing ice patches for 8 seconds.
-- **Icicle Fall:** marked spots around the target, and one on every other hero.
+- **Icicle Line:** icicles fall one after another along a line from him out past the target; every other hero gets one too. Step to the side.
 
-**Phase 2**
+**Phase 2: the cage**
 
-- **Ice Wall:** a long line of ice pillars rises between him and the target for 18 seconds.
-- **Boulder:** thrown at the target, with a knockback. It **shatters any pillars** it flies over or lands on: if a wall boxes you in, bait a boulder through it.
+- **Ice Cage:** three marked walls of ice pillars rise around the target, **open on the side facing him**. Right after, he throws a **Boulder** onto the cage, which shatters it. Get out through the open side, toward him.
+- **Boulder:** also thrown at any target out of his slam's reach, with a knockback.
+- **Glacial Slam** when you are close.
 
-**Phase 3**
+**Phase 3: the storm**
 
 - **Whiteout:** freezing fog closes in from the edges over 12 seconds to a safe square in the middle. Outside it you gain Chill and take damage every second.
 - **Avalanche:** three waves sweep across the safe square, each with **one gap**. A wave that hits you freezes you.
-- *Second loop:* Ice Wall from phase 1.
+- **Ice Spears** in a wider fan of five, and **Glacial Slam**.
+- *Second loop:* Ice Cage from phase 1.
 
-*Tips:* don't let Chill stack to 3 near a slam or an avalanche. Keep track of the Avalanche gaps; they move between waves.
+*Tips:* don't let Chill stack to 3 near a slam or an avalanche. When the cage goes up, walk out toward him at once. Keep track of the Avalanche gaps; they move between waves.
 
 ---
 
@@ -139,23 +143,28 @@ Creeps: lava spawns (they split), voidwalkers, red dragon whelps and drakes, sat
 
 *Boss, floor 3 (a red dragon). Phases at 70% and 35%.*
 
-**Phase 1**
+Each phase has its own fight. On the ground he has an answer for every range.
+
+**Phase 1: on the ground**
 
 - **Flame Breath:** a fire sweep across a marked cone in front of him.
 - **Tail Swipe:** if you stand behind him, a wide swipe with a knockback.
-- **Fireball Volley:** seven marked spots around the target that leave burning ground for 6 seconds.
+- **Fire Lance:** at a far target, a jet of fire down a marked line to the wall. It leaves a **wall of burning ground** along the line for 5 seconds. Rocks stop it.
 
-**Phase 2**
+**Phase 2: the sky**
 
-- **Takes Wing:** at once, then every 25 seconds. He rises out of reach (he can't be hurt), strafes three lines of fire across the arena and drops a meteor on every hero.
-  After 8 seconds he lands on a marked spot and is **staggered for 2 seconds**.
+- **Takes Wing:** at once, then 18 seconds after every landing. He rises out of reach (he can't be hurt) and flies **three strafing runs**, each along a marked line from where he is, through the target, to the arena edge. Whoever is under him burns.
+  Then he **dives onto a marked spot** at the target and is **staggered for 3 seconds**.
+- Between flights he uses his phase 1 moves.
 
-**Phase 3**
+**Phase 3: the molten core**
 
+- He flies to the **middle of the arena** and slams down. He doesn't fly any more.
 - **Molten Floor:** lava creeps in from the edges over 12 seconds to a safe square.
 - **Basalt rocks** rise as cover.
-- **Inferno:** a channel, then **two waves of fire roll outward** from him across the whole arena. **Only cover behind a rock or wall saves you**: stay behind it until both waves have passed. He is staggered as they go out.
+- **Inferno:** a channel, then **two waves of fire roll outward** from him across the whole arena. **Only cover behind a rock or wall saves you**: stay behind it until both waves have passed. He is staggered as they go out. The waves **shatter the rocks** and new ones rise elsewhere, so find your next cover early.
 - **Whelps:** every 16 seconds four whelps hatch and run to him. Each one that arrives makes him hit 15% harder (up to 5 times). Kill them first.
+- Flame Breath, Tail Swipe and Fire Lance.
 - *Second loop:* whelps from phase 1.
 
 *Tips:* stay out of the cone and away from his tail; the side is safest. When the status line says "Inferno! Get behind a rock!", do exactly that.
