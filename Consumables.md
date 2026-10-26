@@ -17,23 +17,23 @@ Consumables are never dropped on the ground. Instead you **pick 1 of 3** cards:
 | **Supplies** reward | 3 picks (6 from an elite room) |
 | **Shop** merchant | 2 consumables for sale, 50 gold each (not with a full bag) |
 
-- The 3 cards are always different consumables. Healing Potion and Renewal Potion are three times as common as the others.
+- The 3 cards are always different consumables. Healing Potion is three times as common as the others.
 - A card whose item doesn't fit in your bag (no free slot) can't be taken.
 - **Skip** passes a pick. **Reroll** draws new cards and uses one of the run's rerolls (Rerolls in the [Shard Shop](Shard-Shop)).
 - The consumable picks of a room come before its other reward.
 
-## Potions and bombs
+## Potions and charms
 
 These work once, at once or for a few seconds.
 
 | Consumable | Effect |
 |---|---|
 | <img src="images/btnitemhealingpotion.png" width="32" alt="Healing Potion"> **Healing Potion** | Restores 40% of your max life. |
-| <img src="images/btnitemrenewalpotion.png" width="32" alt="Renewal Potion"> **Renewal Potion** | Takes 8 seconds off all your skill cooldowns. |
+| <img src="images/btnslow.png" width="32" alt="Hourglass of Stillness"> **Hourglass of Stillness** | Stops time for every enemy within 600 for 3 seconds: they can't move, attack or cast. Minibosses and bosses aren't affected. |
 | <img src="images/btnitemrejuvenation.png" width="32" alt="Rejuvenation Draught"> **Rejuvenation Draught** | Restores 60% of your max life over 10 seconds. |
 | <img src="images/btnitemelixiroffury.png" width="32" alt="Elixir of Fury"> **Elixir of Fury** | +50% attack speed for 15 seconds. |
-| <img src="images/btnitemswiftness.png" width="32" alt="Swiftness Tonic"> **Swiftness Tonic** | +120 movement speed for 10 seconds. |
-| <img src="images/btnitemfirebomb.png" width="32" alt="Fire Bomb"> **Fire Bomb** | Throw a bomb (range 700) that explodes after a moment, dealing 40 + 20 per hero level damage to enemies within 250. |
+| <img src="images/btnpotionred.png" width="32" alt="Giant's Draught"> **Giant's Draught** | For 12 seconds you grow huge: you deal 30% more damage and take 20% less. |
+| <img src="images/btngoldring.png" width="32" alt="Gambler's Charm"> **Gambler's Charm** | Roll a die: 1 bad luck (lose 15% of your life), 2 a purse (75 gold), 3 a blessing (heal 50%), 4 a second wind (every cooldown ends), 5 a giant's strength (Giant's Draught for 12 seconds), 6 the jackpot (200 gold and a full heal). |
 
 ## Tonics
 
@@ -65,4 +65,4 @@ How the rooms are counted:
 
 - Bottled Heart and Elixir of Might are best drunk between rooms, so the coming fight counts as their first room.
 - Save Seer's Eye for a stretch with Relic rewards, a miniboss or a boss ahead.
-- Renewal Potion right after casting your ultimate gets it back 8 seconds sooner.
+- Save the Hourglass of Stillness for when you're swarmed: three seconds of free hits on everything around you.
