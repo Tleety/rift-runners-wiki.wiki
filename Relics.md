@@ -4,7 +4,7 @@
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
-There are 119 relics: 32 for any hero, 3 co-op relics and 84 that belong to one hero.
+There are 143 relics: 40 for any hero, 3 co-op relics and 100 that belong to one hero.
 
 **Where relics come from**
 
@@ -209,6 +209,30 @@ Only offered to the [Ranger](Heroes-Ranger).
 | <img src="images/btnspikedbarricades.png" width="32" alt="Razor Wire"> **Razor Wire** | Tripwire | Its wires last twice as long and hit twice. |
 | <img src="images/btnbootsofspeed.png" width="32" alt="Stalker's Boots"> **Stalker's Boots** | - | Walking drains your Focus 50% slower. |
 | <img src="images/btncoldarrows.png" width="32" alt="Twin String"> **Twin String** | - | At full Focus your auto attack fires a second arrow at its target. |
+
+## Paladin
+
+<img src="images/btnheropaladin.png" width="64" alt="Paladin">
+
+Only offered to the [Paladin](Heroes-Paladin).
+
+| Relic | Needs | Effect |
+|---|---|---|
+| <img src="images/btnholywater.png" width="32" alt="Chalice of Light"> **Chalice of Light** | Mercy | Healing from your skills beyond full life becomes a shield on that hero, up to 20% of their max life, for 5 seconds. |
+| <img src="images/btnamulet.png" width="32" alt="Prayer Beads"> **Prayer Beads** | Mercy | Every heal your skills give fills 3 Faith. |
+| <img src="images/btnstaffofsanctuary.png" width="32" alt="Lantern of Hope"> **Lantern of Hope** | Mercy | Your skills heal heroes below 50% life for 30% more. |
+| <img src="images/btnmedalionofcourage.png" width="32" alt="Pilgrim's Token"> **Pilgrim's Token** | Mercy | Healing an ally (not yourself) cuts your regular skills' cooldowns by 0.5 seconds, at most once a second. |
+| <img src="images/btnhornofcenarius.png" width="32" alt="War Horn"> **War Horn** | Valor | Your buffs on heroes (attack speed, damage, movement speed, damage taken) last 50% longer. |
+| <img src="images/btngauntletsofogrepower.png" width="32" alt="Glory Gauntlet"> **Glory Gauntlet** | Valor | Heroes you buff also deal 10% more damage while the buff lasts. |
+| <img src="images/btnhumancaptureflag.png" width="32" alt="Banner of the Host"> **Banner of the Host** | Valor | Your Aura of Valor gives 16% more damage instead of 8%, and 15% attack speed. |
+| <img src="images/btnringlionhead.png" width="32" alt="Inquisitor's Seal"> **Inquisitor's Seal** | Judgement | Enemies you Judge take 10% more damage on top. |
+| <img src="images/btnhammer.png" width="32" alt="Gavel of Order"> **Gavel of Order** | Strike of Judgement | It also hits every enemy within 250 of the target for 50% of its damage. |
+| <img src="images/btnscrolluber.png" width="32" alt="Verdict Scroll"> **Verdict Scroll** | Judgement | When an enemy you Judged dies, you get 10 Faith and heal 2% of your max life. |
+| <img src="images/btnglyph.png" width="32" alt="Reliquary of Faith"> **Reliquary of Faith** | - | Your attack hits fill 10 Faith instead of 5. |
+| <img src="images/btnmanual3.png" width="32" alt="Tome of Devotion"> **Tome of Devotion** | - | A skill cast at full Faith gets its extra 3 times as big instead of twice. |
+| <img src="images/btnpriest.png" width="32" alt="Twin Virtues"> **Twin Virtues** | - | Your aura also has the effect of your second biggest build, at 50% strength. |
+| <img src="images/btnarcanitearmor.png" width="32" alt="Oathkeeper"> **Oathkeeper** | An Avatar skill | While your Avatar of Light is up, your regular skills' cooldowns recover 50% faster. |
+| <img src="images/btnhornoffog.png" width="32" alt="Herald's Horn"> **Herald's Horn** | - | Your aura reaches 50% farther. |
 
 ## Locked relics
 

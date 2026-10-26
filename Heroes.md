@@ -33,9 +33,9 @@ Locked heroes are bought in the [Shard Shop](Shard-Shop).
   double damage, ...). A skill's button gets a bronze border with its first path, silver with its second and gold once mastered. Every hero has them.
 - **Hero levels** come from clearing rooms and only raise your stats (life, attack, attack speed).
 
-Each hero page lists every skill with its numbers at level 1 and level 10, its cooldown and all its upgrade paths (the Paladin has none yet).
+Each hero page lists every skill with its numbers at level 1 and level 10, its cooldown and all its upgrade paths.
 
 ## Relics per hero
 
-Besides the relics any hero can get, every hero has their own (Wanderer 16, Frostfire Magus 17, Gravecaller 20,
-Blood Knight 16, Ranger 15; the Paladin has none yet). See [Relics](Relics).
+Besides the relics any hero can get, every hero has their own (Wanderer 17, Frostfire Magus 17, Gravecaller 20,
+Blood Knight 16, Ranger 15, Paladin 15). See [Relics](Relics).
