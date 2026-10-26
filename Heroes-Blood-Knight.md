@@ -37,7 +37,7 @@ Every slot offers one skill from each of the hero's three builds. You can mix th
 | D | <img src="images/btnantimagicshell.png" width="24" alt="Crimson Ward"> Crimson Ward | <img src="images/btnspikedbarricades.png" width="24" alt="Thorned Blood"> Thorned Blood | <img src="images/btnunholyarmor.png" width="24" alt="Iron Pact"> Iron Pact |
 | R | <img src="images/btndarkritual.png" width="24" alt="Bloodbath"> Bloodbath | <img src="images/btndeathanddecay.png" width="24" alt="Crimson Tide"> Crimson Tide | <img src="images/btnavatar.png" width="24" alt="Undying Rage"> Undying Rage |
 
-- **Leech**: heal off your damage, and turn overhealing into shields.
+- **Leech**: heal off your damage, turn overhealing into shields, and hit harder the healthier you are (Leech skills add a share of your current life to their damage).
 - **Bleed**: stack bleeds, then burst or spread them.
 - **Low Life**: hit harder the lower you are. Hunter's Lunge counts as both a Bleed and a Low Life skill.
 
@@ -72,11 +72,11 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnvampiricaura.png" width="40" alt="Leeching Strike"> *Leech · cooldown 3.75→3.36 s*
 
-Strike an enemy for 40→126 damage and heal 50→66% of the damage dealt, twice that against a bleeding enemy. Costs no life.
+Strike an enemy for 40→126 damage plus 6% of your current life, and heal 50→66% of the damage dealt, twice that while you are below 50% life. Costs no life.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Gorge**: Also heals 1.0% of your max life per bleed stack on the target.
+- **Gorge**: Also heals 3% of your max life.
   - **Sated**: Its healing past full life becomes a shield (up to 15% of your max life) for 5 seconds.
     - **Mastery** (level 10): The shield holds up to 30% of your max life.
   - **Blood Debt**: A kill with it resets its cooldown.
@@ -131,7 +131,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnfrostmourne.png" width="40" alt="Crimson Slam"> *Leech · cooldown 6.5→5.72 s*
 
-Slam the target area, hitting enemies within 260 for 65→212 damage and add a bleed stack. Heal 2.0→4.9% of your max life for each enemy hit. Costs 5% of your max life.
+Slam the target area, hitting enemies within 260 for 65→212 damage plus 6% of your current life, and add a bleed stack. Heal 2.0→4.9% of your max life for each enemy hit. Costs 5% of your max life.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -190,7 +190,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnstampede.png" width="40" alt="Sanguine Leap"> *Leech · cooldown 10.5→9.72 s*
 
-Leap to the target point. On landing, drain every enemy within 250 for 40→126 damage and heal 50% of the damage dealt. Costs 3% of your max life.
+Leap to the target point. On landing, drain every enemy within 250 for 40→126 damage plus 5% of your current life, and heal 50% of the damage dealt. Costs 3% of your max life.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -258,7 +258,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
     - **Mastery** (level 10): The explosion deals double the shield's size.
   - **Fortress**: The shield lasts until you leave the room.
     - **Mastery** (level 10): The shield carries into the next room.
-- **Shared Blood**: While it is up, bleed damage heals you 30% more.
+- **Lifeblood**: While it is up, the damage your skills add from your current life is doubled.
   - **Sanguine Aura**: While it is up, enemies within 300 gain a bleed stack every second.
     - **Mastery** (level 10): Enemies within 300 gain 2 bleed stacks every second.
   - **Long Ward**: The ward lasts 2 seconds longer.
@@ -304,7 +304,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 <img src="images/btndarkritual.png" width="40" alt="Bloodbath"> *Leech · cooldown 52.5 s*
 
-Drain every enemy within 450 range 5 times over 2.5 seconds, dealing 45 damage each time (+20% per bleed stack on the enemy) and healing you for 50% of the damage dealt. Costs 10% of your max life.
+Drain every enemy within 450 range 5 times over 2.5 seconds, dealing 45 damage plus 2% of your current life each time (+20% per bleed stack on the enemy) and healing you for 50% of the damage dealt. Costs 10% of your max life.
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
