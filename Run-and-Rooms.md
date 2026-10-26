@@ -102,7 +102,7 @@ Stand at it (every player's hero, for 1.5 s) to use it, or ignore it and take a 
 |---|---|
 | Cursed Chest | Everyone picks a relic, but the next fight room is **cursed** (the curse shows under the portal labels): either *Hardened* (enemies have 50% more life) or every enemy gets the same affix (Hasted, Shielded, Vampiric or Explosive). Minibosses and bosses are never cursed. |
 | Blood Altar | Personal: each player may use it once. You lose 30% of your max life (it never kills) and click one of your relics at the top left to give it up; you get 2 random relics for it. Only shows when someone has a relic. |
-| Champion's Banner | A champion steps in: a creep one tier stronger than the room's, with 9 times the life and 60% more damage, a name card and a life bar. Beat it and everyone picks a relic. |
+| Champion's Banner | A champion steps in: a creep one tier stronger than the room's, with twice the life and 60% more damage, a name card and a life bar. Beat it and everyone picks a relic. |
 | Horde Brazier | Up to 4 waves (5, 7, 9 and 11 enemies solo, stronger every second wave). Each cleared wave adds to the spoils: 100 gold, then 3 consumable picks, then an upgrade, then a relic. After a wave, stand at the brazier for the next one or at the chest to take the spoils. |
 
 If the whole party falls against a champion or a horde, nobody dies: the enemies leave, everyone gets up and the
