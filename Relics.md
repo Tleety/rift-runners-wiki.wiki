@@ -4,7 +4,7 @@
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
-There are 143 relics: 40 for any hero, 3 co-op relics and 100 that belong to one hero.
+There are 148 relics: 45 for any hero, 3 co-op relics and 100 that belong to one hero.
 
 **Where relics come from**
 
@@ -69,6 +69,11 @@ A "skill hit" is direct damage from one of your skills. Damage over time (bleeds
 | <img src="images/btnglacier.png" width="32" alt="Rimecaller's Seal"> **Rimecaller's Seal** | Your skill hits add 1 Chill (each enemy at most once every 1.5 seconds). Each stack slows; the 3rd freezes the enemy. | All |
 | <img src="images/btndevourmagic.png" width="32" alt="Spellthief's Ring"> **Spellthief's Ring** | Your skill hits heal you for 4% of their damage, and every enemy a skill hit kills heals you 2% of your max life. | All |
 | <img src="images/btncrystalball.png" width="32" alt="Focus Lens"> **Focus Lens** | Your skill hits have a 15% chance to deal x2 damage. | All |
+| <img src="images/btntomered.png" width="32" alt="Prodigy's Tome"> **Prodigy's Tome** | Every skill upgrade you get (Upgrade Ability rewards, level-up upgrades, the Shop's skill upgrade) has a 10% chance to bring one more upgrade pick, offered once your current picks are done. | All |
+| <img src="images/btnlesserrejuvpotion.png" width="32" alt="Rallying Heart"> **Rallying Heart** | Once per room, when you drop below 35% life, you heal 30% of your max life over 4 seconds. | All |
+| <img src="images/btnheadhunterberserker.png" width="32" alt="Troll Charm"> **Troll Charm** | After 3 seconds without taking damage, you heal 3% of your max life per second until you are hit. | All |
+| <img src="images/btnhealingsalve.png" width="32" alt="Wayfarer's Salve"> **Wayfarer's Salve** | Every movement skill (E) you cast heals you for 6% of your max life. | All |
+| <img src="images/btnringvioletspider.png" width="32" alt="Gladiator's Ring"> **Gladiator's Ring** | Every enemy within 400 of you heals you 0.4% of your max life per second, up to 3%. | All |
 
 ## Co-op
 

@@ -31,6 +31,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 - Watch for [room events](Run-and-Rooms#room-events): a Treasure Goblin to chase, a house to protect, and after some
   clears a chest, altar, champion or horde you can take on for more rewards.
 - Relics show at the top left; hover them. Consumables go in your six item slots, one per slot.
+- Your life bar sits above the skill buttons. Any shield you have (from skills or relics) shows on it in pale blue
+  (a segment after your life and a line along the top) and as **+N** after your life numbers.
 - A skill, relic or consumable choice can be put away with its **Hide** button (top left) to see the game; the
   **Show** button under your relics brings it back. Nothing is picked while it is hidden.
 - In co-op, stand on a portal to vote for it. A fallen ally lies in a green circle: stand in it to revive them.
