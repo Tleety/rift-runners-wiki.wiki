@@ -61,7 +61,7 @@ Numbers written as **a→b** are the skill at level 1 → level 10. Regular skil
 
 <img src="images/btnholybolt.png" width="40" alt="Holy Light"> *Mercy · cooldown 4.75→4.36 s, range 600*
 
-Hurl a bolt of holy light at an enemy within 600. It deals 40→126 damage, and its light heals whoever has the lower share of life, you or the closest ally within 900, for 32→101.
+Hurl a bolt of holy light at an enemy within 600. It deals 64→202 damage, and its light heals whoever has the lower share of life, you or the closest ally within 900, for 32→101.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -80,7 +80,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btninnerfire.png" width="40" alt="Crusader Strike"> *Valor · cooldown 4.75→4.36 s*
 
-Strike an enemy twice in quick succession, 24→76 damage each. The first blow rallies the closest ally within 900 (or you, with no ally near): they attack 30% faster for 4→4.8 seconds.
+Strike an enemy twice in quick succession, 38→121 damage each. The first blow rallies the closest ally within 900 (or you, with no ally near): they attack 30% faster for 4→4.8 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -99,7 +99,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btncleavingattack.png" width="40" alt="Reckoning"> *Judgement · cooldown 4.75→4.36 s*
 
-Sweep your hammer in a wide arc toward the closest enemy, hitting every enemy within 260 in front of you for 32→101 damage. Enemies hit are Judged for 4→4.8 seconds: they take 15% more damage from everyone.
+Sweep your hammer in a wide arc toward the closest enemy, hitting every enemy within 260 in front of you for 51→162 damage. Enemies hit are Judged for 4→4.8 seconds: they take 15% more damage from everyone.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -120,7 +120,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnheal.png" width="40" alt="Consecration"> *Mercy · cooldown 9.5→8.7 s, range 700*
 
-Consecrate the ground within 300 of the target point for 4 seconds. Over that time enemies on it take 90→284 damage, and you and your allies on it are healed for 45→135.
+Consecrate the ground within 300 of the target point for 4 seconds. Over that time enemies on it take 147→460 damage, and you and your allies on it are healed for 45→135.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -139,7 +139,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnthunderclap.png" width="40" alt="Hammer of Valor"> *Valor · cooldown 9.5→8.7 s*
 
-Slam the ground with a war cry, dealing 60→190 damage to enemies within 300. You and every ally within 500 deal 20% more damage for 4.5→5.3 seconds (their minions too).
+Slam the ground with a war cry, dealing 98→307 damage to enemies within 300. You and every ally within 500 deal 20% more damage for 4.5→5.3 seconds (their minions too).
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -158,7 +158,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnstormhammer.png" width="40" alt="Hammer of Judgement"> *Judgement · cooldown 9.5→8.7 s*
 
-Throw your hammer 800 in a line. Every enemy it passes takes 60→190 damage and is weakened: it deals 25% less damage for 3.5→4.3 seconds.
+Throw your hammer 800 in a line. Every enemy it passes takes 98→307 damage and is weakened: it deals 25% less damage for 3.5→4.3 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -179,7 +179,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnblink.png" width="40" alt="Blessed Steps"> *Mercy · cooldown 11.5→10.7 s, instant*
 
-Vanish in a flash of light and reappear up to 600 toward the target point. Enemies within 220 of where you appear take 24→76 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 35→104.
+Vanish in a flash of light and reappear up to 600 toward the target point. Enemies within 220 of where you appear take 38→121 damage, and whoever has the lower share of life, you or the closest ally within 900, is healed for 35→104.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -198,7 +198,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnwindwalkon.png" width="40" alt="Charge of Valor"> *Valor · cooldown 11.5→10.7 s, instant*
 
-Lead the charge up to 700 toward the target point, dealing 40→126 damage to enemies within 220 of where you land. You and every ally within 500 of you there get +100 movement speed for 2.8→3.3 seconds.
+Lead the charge up to 700 toward the target point, dealing 64→202 damage to enemies within 220 of where you land. You and every ally within 500 of you there get +100 movement speed for 2.8→3.3 seconds.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -217,7 +217,7 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnwarstomp.png" width="40" alt="Heaven's Fall"> *Judgement · cooldown 11.5→10.7 s, instant*
 
-Leap up to 700 toward the target point and crash down: enemies within 250 take 52→164 damage and are stunned for 0.8→1 second. Bosses aren't stunned; they are Judged for 3 seconds instead (15% more damage taken).
+Leap up to 700 toward the target point and crash down: enemies within 250 take 83→263 damage and are stunned for 0.8→1 second. Bosses aren't stunned; they are Judged for 3 seconds instead (15% more damage taken).
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
@@ -327,7 +327,7 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 <img src="images/btnstarfall.png" width="40" alt="Wrath of Heaven"> *Judgement · cooldown 52.5 s, range 900*
 
-Call down holy fire within 400 of the target point for 10 seconds. Enemies in it burn for 30 damage per second and take 10% more damage from everyone.
+Call down holy fire within 400 of the target point for 10 seconds. Enemies in it burn for 50 damage per second and take 10% more damage from everyone.
 
 Upgrade paths (pick one at level 2, then one of its two at level 3):
 
