@@ -153,8 +153,9 @@ Each phase has its own fight. On the ground he has an answer for every range.
 
 **Phase 2: the sky**
 
-- **Takes Wing:** at once, then 18 seconds after every landing. He rises out of reach (he can't be hurt) and flies **three strafing runs**, each along a marked line from where he is, through the target, to the arena edge. Whoever is under him burns.
-  Then he **dives onto a marked spot** at the target and is **staggered for 3 seconds**.
+- **Takes Wing:** at once, then 18 seconds after every landing. He rises out of reach (he can't be hurt) and **three Cinder Whelps hatch** around the arena (four from the second loop). They are tough and hunt you.
+  **He stays in the air as long as any whelp lives**, flying strafing runs, each along a marked line from where he is, through the target, to the arena edge. Whoever is under him burns.
+  Once the whelps are dead (or after 45 seconds), he **dives onto a marked spot** at the target and is **staggered for 3 seconds**. The status line counts the whelps left.
 - Between flights he uses his phase 1 moves.
 
 **Phase 3: the molten core**
@@ -163,8 +164,6 @@ Each phase has its own fight. On the ground he has an answer for every range.
 - **Molten Floor:** lava creeps in from the edges over 12 seconds to a safe square.
 - **Basalt rocks** rise as cover.
 - **Inferno:** a channel, then **two waves of fire roll outward** from him across the whole arena. **Only cover behind a rock or wall saves you**: stay behind it until both waves have passed. He is staggered as they go out. The waves **shatter the rocks** and new ones rise elsewhere, so find your next cover early.
-- **Whelps:** every 16 seconds four whelps hatch and run to him. Each one that arrives makes him hit 15% harder (up to 5 times). Kill them first.
 - Flame Breath, Tail Swipe and Fire Lance.
-- *Second loop:* whelps from phase 1.
 
 *Tips:* stay out of the cone and away from his tail; the side is safest. When the status line says "Inferno! Get behind a rock!", do exactly that.
