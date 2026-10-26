@@ -4,7 +4,7 @@
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
-There are 169 relics: 45 for any hero, 3 co-op relics and 121 that belong to one hero.
+There are 171 relics: 47 for any hero, 3 co-op relics and 121 that belong to one hero.
 
 **Where relics come from**
 
@@ -74,6 +74,8 @@ A "skill hit" is direct damage from one of your skills. Damage over time (bleeds
 | <img src="images/btnheadhunterberserker.png" width="32" alt="Troll Charm"> **Troll Charm** | After 3 seconds without taking damage, you heal 3% of your max life per second until you are hit. | All |
 | <img src="images/btnhealingsalve.png" width="32" alt="Wayfarer's Salve"> **Wayfarer's Salve** | Every movement skill (E) you cast heals you for 6% of your max life. | All |
 | <img src="images/btnringvioletspider.png" width="32" alt="Gladiator's Ring"> **Gladiator's Ring** | Every enemy within 400 of you heals you 0.4% of your max life per second, up to 3%. | All |
+| <img src="images/btnlionsheart.png" width="32" alt="Titan's Heart"> **Titan's Heart** | Your max life is 30% higher. | All |
+| <img src="images/btnstoneform.png" width="32" alt="Stonehide Charm"> **Stonehide Charm** | After standing still for 1 second, you take 25% less damage and taunt the enemies within 500 (not minibosses or bosses) until you move. | All but the Wanderer |
 
 ## Co-op
 

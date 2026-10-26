@@ -26,22 +26,24 @@ Hover an item's icon or name for its full description. Purchases are saved at on
 
 ### Upgrades
 
-Permanent upgrades, bought rank by rank. Rank 1 always costs 5 Shards.
+Permanent upgrades, bought rank by rank. Rank 1's price depends on how much the upgrade changes a run: a starting relic, an extra life or an extra skill cost far more than a stat bump.
+
+*Prices changed in map version 1.6: every profile's purchases were reset once, and the Shards spent on them were refunded (at the old prices), so you can buy again at the new prices.*
 
 | Upgrade | Effect per rank | Ranks | Cost per rank | Total |
 |---|---|---|---|---|
-| <img src="images/btnperiapt.png" width="32" alt="Vitality"> **Vitality** | Your hero starts every run with +80 max life per rank. | 5 | 5 / 20 / 35 / 50 / 65 | 175 |
-| <img src="images/btnclawsofattack.png" width="32" alt="Might"> **Might** | You and your minions deal +8% damage per rank. | 5 | 5 / 25 / 45 / 65 / 85 | 225 |
-| <img src="images/btnregenerate.png" width="32" alt="Recovery"> **Recovery** | Clearing a room heals 10% of your max life per rank. | 3 | 5 / 25 / 45 | 75 |
-| <img src="images/btnchestofgold.png" width="32" alt="Fortune"> **Fortune** | Start every run with +100 gold per rank. | 3 | 5 / 15 / 25 | 45 |
-| <img src="images/btntome.png" width="32" alt="Head Start"> **Head Start** | Your hero starts every run 1 level higher per rank (stats only). | 3 | 5 / 45 / 85 | 135 |
-| <img src="images/btnankh.png" width="32" alt="Second Chance"> **Second Chance** | Once per run, a killing blow revives you instead: at 30% life (rank 1), 60% (rank 2), and with a blast that hurts nearby enemies (rank 3). | 3 | 5 / 55 / 105 | 165 |
-| <img src="images/btnhelmutpurple.png" width="32" alt="Heirloom"> **Heirloom** | Choose a relic at the start of every run; 1 more per rank. | 2 | 5 / 65 | 70 |
-| <img src="images/btnpolymorph.png" width="32" alt="Rerolls"> **Rerolls** | 1 reroll per rank each run: redraw the cards of a skill, relic or consumable choice. | 3 | 5 / 35 / 65 | 105 |
-| <img src="images/btnspellbookbls.png" width="32" alt="Wider Choice"> **Wider Choice** | Skill choices show 4 cards (rank 1); relic choices too (rank 2). | 2 | 5 / 55 | 60 |
-| <img src="images/btnmerchant.png" width="32" alt="Bargain"> **Bargain** | The merchant's prices are 20% lower per rank. | 2 | 5 / 35 | 40 |
-| <img src="images/btnsnazzyscroll.png" width="32" alt="Prepared"> **Prepared** | Start every run with 1 more new ability pick per rank. | 2 | 5 / 45 | 50 |
-| <img src="images/btnpillage.png" width="32" alt="Bounty"> **Bounty** | Every enemy you or your minions kill drops 1 gold per rank. | 2 | 5 / 40 | 45 |
+| <img src="images/btnperiapt.png" width="32" alt="Vitality"> **Vitality** | Your hero starts every run with +80 max life per rank. | 5 | 10 / 22 / 34 / 46 / 58 | 170 |
+| <img src="images/btnclawsofattack.png" width="32" alt="Might"> **Might** | You and your minions deal +8% damage per rank. | 5 | 15 / 40 / 65 / 90 / 115 | 325 |
+| <img src="images/btnregenerate.png" width="32" alt="Recovery"> **Recovery** | Clearing a room heals 10% of your max life per rank. | 3 | 10 / 30 / 50 | 90 |
+| <img src="images/btnchestofgold.png" width="32" alt="Fortune"> **Fortune** | Start every run with +100 gold per rank. | 3 | 10 / 25 / 40 | 75 |
+| <img src="images/btntome.png" width="32" alt="Head Start"> **Head Start** | Your hero starts every run 1 level higher per rank (stats only). | 3 | 15 / 40 / 65 | 120 |
+| <img src="images/btnankh.png" width="32" alt="Second Chance"> **Second Chance** | Once per run, a killing blow revives you instead: at 30% life (rank 1), 60% (rank 2), and with a blast that hurts nearby enemies (rank 3). | 3 | 40 / 80 / 120 | 240 |
+| <img src="images/btnhelmutpurple.png" width="32" alt="Heirloom"> **Heirloom** | Choose a relic at the start of every run; 1 more per rank. | 2 | 60 / 150 | 210 |
+| <img src="images/btnpolymorph.png" width="32" alt="Rerolls"> **Rerolls** | 1 reroll per rank each run: redraw the cards of a skill, relic or consumable choice. | 3 | 15 / 40 / 65 | 120 |
+| <img src="images/btnspellbookbls.png" width="32" alt="Wider Choice"> **Wider Choice** | Skill choices show 4 cards (rank 1); relic choices too (rank 2). | 2 | 35 / 80 | 115 |
+| <img src="images/btnmerchant.png" width="32" alt="Bargain"> **Bargain** | The merchant's prices are 20% lower per rank. | 2 | 15 / 40 | 55 |
+| <img src="images/btnsnazzyscroll.png" width="32" alt="Prepared"> **Prepared** | Start every run with 1 more new ability pick per rank. | 2 | 40 / 90 | 130 |
+| <img src="images/btnpillage.png" width="32" alt="Bounty"> **Bounty** | Every enemy you or your minions kill drops 1 gold per rank. | 2 | 10 / 35 | 45 |
 
 ### Skill Slots
 
@@ -49,15 +51,15 @@ These buff whatever skill your hero has in that slot, for every hero.
 
 | Upgrade | Effect | Ranks | Cost per rank | Total |
 |---|---|---|---|---|
-| <img src="images/btnglove.png" width="32" alt="Practiced Hand"> **Practiced Hand** (Q) | Every cast of your light skill starts a cooldown 5% / 10% / 15% shorter. | 3 | 5 / 65 / 125 | 195 |
-| <img src="images/btnstormbolt.png" width="32" alt="Encore"> **Encore** (W) | Your heavy skill gets a spare charge: when a cast puts it on cooldown and the spare is ready, the spare is used and the skill is ready again at once. The spare comes back after 4 / 3 / 2 times the skill's cooldown. | 3 | 5 / 95 / 185 | 285 |
-| <img src="images/btnbootsofspeed.png" width="32" alt="Flowing Step"> **Flowing Step** (E) | Casting your movement skill takes 0.5 / 1 / 1.5 seconds off the cooldowns of your light, heavy and defense skills. | 3 | 5 / 65 / 125 | 195 |
-| <img src="images/btndefend.png" width="32" alt="Steadfast"> **Steadfast** (D) | Casting your defense skill heals 4% / 8% / 12% of your max life. | 3 | 5 / 65 / 125 | 195 |
-| <img src="images/btnavatar.png" width="32" alt="Crescendo"> **Crescendo** (R) | Casting your ultimate ends the cooldowns of your light and heavy skills (rank 1), and of your movement and defense skills too (rank 2). | 2 | 5 / 125 | 130 |
+| <img src="images/btnglove.png" width="32" alt="Practiced Hand"> **Practiced Hand** (Q) | Every cast of your light skill starts a cooldown 5% / 10% / 15% shorter. | 3 | 30 / 85 / 140 | 255 |
+| <img src="images/btnstormbolt.png" width="32" alt="Encore"> **Encore** (W) | Your heavy skill gets a spare charge: when a cast puts it on cooldown and the spare is ready, the spare is used and the skill is ready again at once. The spare comes back after 4 / 3 / 2 times the skill's cooldown. | 3 | 40 / 110 / 180 | 330 |
+| <img src="images/btnbootsofspeed.png" width="32" alt="Flowing Step"> **Flowing Step** (E) | Casting your movement skill takes 0.5 / 1 / 1.5 seconds off the cooldowns of your light, heavy and defense skills. | 3 | 30 / 85 / 140 | 255 |
+| <img src="images/btndefend.png" width="32" alt="Steadfast"> **Steadfast** (D) | Casting your defense skill heals 4% / 8% / 12% of your max life. | 3 | 30 / 85 / 140 | 255 |
+| <img src="images/btnavatar.png" width="32" alt="Crescendo"> **Crescendo** (R) | Casting your ultimate ends the cooldowns of your light and heavy skills (rank 1), and of your movement and defense skills too (rank 2). | 2 | 50 / 150 | 200 |
 
 ### Heroes
 
-The Wanderer, Frostfire Magus and Ranger are free. Two heroes have to be unlocked:
+The Wanderer, Frostfire Magus, Ranger, Paladin and Witch Doctor are free. Two heroes have to be unlocked:
 
 | Hero | Cost |
 |---|---|
