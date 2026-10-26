@@ -166,8 +166,8 @@ There are three difficulties. From the first room on, they multiply the life and
 | Difficulty | Unlocked by | Enemy life | Enemy damage | Shards |
 |---|---|---|---|---|
 | Normal | always | 1x | 1x | 1x |
-| Medium | beating the **floor 2 boss** once | 1.5x | 1.3x | +25% |
-| **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 2.25x | 1.6x | +50% |
+| Medium | beating the **floor 2 boss** once | 1.2x | 1.04x | +25% |
+| **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 1.8x | 1.28x | +50% |
 
 Quick runs don't unlock anything; unlocking Hard also opens Medium. The **Difficulty** button on the hero pick steps through
 the difficulties the clicking player has unlocked (Normal, Medium, Hard, back to Normal). The choice is for the whole party,
