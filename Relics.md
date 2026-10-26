@@ -4,7 +4,7 @@
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
-There are 154 relics: 45 for any hero, 3 co-op relics and 106 that belong to one hero.
+There are 169 relics: 45 for any hero, 3 co-op relics and 121 that belong to one hero.
 
 **Where relics come from**
 
@@ -244,6 +244,30 @@ Only offered to the [Paladin](Heroes-Paladin).
 | <img src="images/btnscrollofhealing.png" width="32" alt="Hallowed Ground"> **Hallowed Ground** | Consecration | Enemies on your holy ground take 25% more damage from your skills and are Judged while they stand on it. |
 | <img src="images/btnsunkey.png" width="32" alt="Dawnbringer"> **Dawnbringer** | Holy Light | The bolt bounces on to 2 more enemies (each within 500 of the last), hitting and healing again at each. |
 | <img src="images/btnstarwand.png" width="32" alt="Exaltation"> **Exaltation** | - | A skill cast at full Faith also deals 2x damage with its hits in the next 1.5 seconds. |
+
+## Witch Doctor
+
+<img src="images/btnshadowhunter.png" width="64" alt="Witch Doctor">
+
+Only offered to the [Witch Doctor](Heroes-Witch-Doctor).
+
+| Relic | Needs | Effect |
+|---|---|---|
+| <img src="images/btncharm.png" width="32" alt="Brittle Charm"> **Brittle Charm** | Hex | When your skills hit a hexed enemy, the hex shatters: it ends, and the enemy takes 60% of the hit again. |
+| <img src="images/btnagitatingtotem.png" width="32" alt="Croaking Idol"> **Croaking Idol** | Hex | Enemies you have hexed take 20% more damage from the party. |
+| <img src="images/btninfectiousghoulcharm.png" width="32" alt="Wicked Pox"> **Wicked Pox** | Hex | When one of your hexes runs out, it jumps to the closest enemy within 300 that isn't hexed, for 50% of its time (once). |
+| <img src="images/btnshamanclaws.png" width="32" alt="Pin Cushion"> **Pin Cushion** | Voodoo | Your curse bursts also curse every enemy they hit, for 30% of the burst (those curses don't spread again). |
+| <img src="images/btnbonechimes.png" width="32" alt="Juju Bones"> **Juju Bones** | Voodoo | An enemy killed by one of your curse bursts bursts too: enemies within 250 take 20% of its max life. |
+| <img src="images/btnenvenomedspear.png" width="32" alt="Viper Fang"> **Viper Fang** | Venom | Your attack hits also poison the enemy for 60% of their damage. |
+| <img src="images/btnpotiongreen.png" width="32" alt="Venom Sac"> **Venom Sac** | Venom | Your poison works twice as fast: the same damage in half the time. |
+| <img src="images/btnorbofvenom.png" width="32" alt="Rot Gut"> **Rot Gut** | Venom | An enemy that dies poisoned by you bursts: enemies within 250 are poisoned for 10% of its max life. |
+| <img src="images/btnnerubiannecklace.png" width="32" alt="Fetish Necklace"> **Fetish Necklace** | - | Your Fetishes cast their skill again at full damage instead of 50%. |
+| <img src="images/btnbagofdust.png" width="32" alt="Mojo Bag"> **Mojo Bag** | - | You gain 50% more Mojo from everything. |
+| <img src="images/btntaurentotem.png" width="32" alt="Totem Pole"> **Totem Pole** | A ward (W) | You can have 2 more wards at once. |
+| <img src="images/btndeepseabag.png" width="32" alt="Gris-Gris Pouch"> **Gris-Gris Pouch** | - | Your skills deal 8% more damage for every build (Hex, Voodoo, Venom) you have a skill in. |
+| <img src="images/btnbonestaff.png" width="32" alt="Voodoo Drum"> **Voodoo Drum** | An ultimate | Your ultimate lasts 3 seconds longer and pulses every 0.75 seconds instead of every second. |
+| <img src="images/btnhornofthelostspirits.png" width="32" alt="Spirit Path"> **Spirit Path** | A spirit walk (E) | Enemies within 150 of the line you walk take the arrival hit too, the way its build lands it. |
+| <img src="images/btnsobimask.png" width="32" alt="Ethereal Ward"> **Ethereal Ward** | A spirit form (D) | While you are in spirit form, your other skills' cooldowns run 50% faster. |
 
 ## Locked relics
 

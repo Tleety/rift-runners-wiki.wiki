@@ -53,7 +53,7 @@ Mix them freely.
 
 Numbers written as **a→b** are the skill at level 1 → level 10. Regular skills have 10 levels, ultimates 3. At levels 3 and 6 (ultimates: 2 and 3) you will pick an upgrade path instead of bigger numbers, so level 10 has eight steps of growth. Ultimate numbers never grow.
 
-*His upgrade paths, masteries and own relics are still to come.*
+**Masteries.** Every second-level path of a regular skill has a mastery: at level 10 that path gets a bigger version of itself (listed under it). A skill's button border shows its progress: bronze with its first path, silver with its second, gold once mastered.
 
 ### Q - Light
 
@@ -66,17 +66,56 @@ Cooldown 4.75→4.36 s.
 
 Every enemy hit is hexed for 0.9→1.1 seconds.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Spreading Hex**: The bolt jumps on 2 more times.
+  - **Hexbreaker**: An enemy that is already hexed takes 50% more damage from it.
+    - **Mastery** (level 10): Already hexed enemies take 100% more damage from it.
+  - **Long Hex**: Its hexes last 50% longer.
+    - **Mastery** (level 10): Its hexes last twice as long.
+- **Malice**: Deals 40% more damage.
+  - **Frog Juju**: Every enemy it hits gives 4 Mojo.
+    - **Mastery** (level 10): Every enemy it hits gives 8 Mojo.
+  - **Quick Hex**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
+
 #### Cursed Bolt
 
 <img src="images/btncurse.png" width="40" alt="Cursed Bolt"> *Voodoo · cooldown 4.75→4.36 s, range 700*
 
 Its hits are Voodoo: half now, half a curse that bursts around each enemy.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Wide Curse**: Its curses burst within 330 instead of 220.
+  - **Heavy Curse**: 75% of each hit goes into the curse instead of 50%.
+    - **Mastery** (level 10): All of each hit goes into the curse.
+  - **Death Curse**: An enemy its curse kills curses the closest enemy within 400 with the same curse.
+    - **Mastery** (level 10): It curses the 2 closest enemies.
+- **Swift Curse**: Its curses burst after 1 second instead of 2.
+  - **Hungry Curse**: Every enemy its bursts hit gives 2 Mojo.
+    - **Mastery** (level 10): Every enemy its bursts hit gives 4 Mojo.
+  - **Jumping Curse**: The bolt jumps on 2 more times.
+    - **Mastery** (level 10): The bolt jumps on 4 more times.
+
 #### Toxic Bolt
 
 <img src="images/btnpoisonsting.png" width="40" alt="Toxic Bolt"> *Venom · cooldown 4.75→4.36 s, range 700*
 
 Its hits are poison (62→197 over 4 seconds).
+
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Virulent**: Its poison is 30% stronger.
+  - **Fast Acting**: Its poison works in 2 seconds instead of 4 (the same damage, sooner).
+    - **Mastery** (level 10): Its poison works in 1 second.
+  - **Epidemic**: An enemy that dies poisoned by it passes the poison left to the closest enemy within 400.
+    - **Mastery** (level 10): It passes the poison to the 2 closest enemies.
+- **Barbed Bolt**: The bolt jumps on 2 more times.
+  - **Toxic Juju**: Every enemy it hits gives 4 Mojo.
+    - **Mastery** (level 10): Every enemy it hits gives 8 Mojo.
+  - **Quick Toss**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
 
 ### W - Heavy
 
@@ -89,17 +128,56 @@ You can have 3 wards at once (the oldest goes). Cooldown 11.5→10.7 s.
 
 Every 4th shot bursts: every enemy within 200 of its target is hit and hexed for 1.1→1.3 seconds.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Stasis Field**: The burst comes every 3rd shot.
+  - **Deep Stasis**: Its hexes last 50% longer.
+    - **Mastery** (level 10): Its hexes last twice as long.
+  - **Wide Stasis**: The burst reaches 300 instead of 200.
+    - **Mastery** (level 10): The burst reaches 400.
+- **Sturdy Totem**: Its wards last 5 seconds longer.
+  - **Rapid Fire**: It shoots 30% faster.
+    - **Mastery** (level 10): It shoots 60% faster.
+  - **Totem Juju**: Each burst gives 10 Mojo.
+    - **Mastery** (level 10): Each burst gives 20 Mojo.
+
 #### Grim Ward
 
 <img src="images/btngrimward.png" width="40" alt="Grim Ward"> *Voodoo · cooldown 11.5→10.7 s, range 800*
 
 Its shots are Voodoo: half now, half a curse that bursts around the enemy.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Twin Shot**: It shoots the 2 closest enemies.
+  - **Rapid Fire**: It shoots 30% faster.
+    - **Mastery** (level 10): It shoots 60% faster.
+  - **Long Watch**: Its wards last 5 seconds longer.
+    - **Mastery** (level 10): Its wards last 10 seconds longer.
+- **Grim Doom**: Its curses burst within 330 instead of 220.
+  - **Grim Harvest**: Every enemy its bursts kill makes your grim wards last 1 second longer.
+    - **Mastery** (level 10): Every kill adds 2 seconds.
+  - **Ward Juju**: Each shot gives 2 Mojo.
+    - **Mastery** (level 10): Each shot gives 4 Mojo.
+
 #### Serpent Ward
 
 <img src="images/btnserpentward.png" width="40" alt="Serpent Ward"> *Venom · cooldown 11.5→10.7 s, range 800*
 
 It spits poison at the 2 closest enemies instead, 13→41 over 4 seconds each.
+
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Hydra**: It spits at the 3 closest enemies.
+  - **Rapid Spit**: It shoots 30% faster.
+    - **Mastery** (level 10): It shoots 60% faster.
+  - **Coiled Venom**: Its poison is 30% stronger.
+    - **Mastery** (level 10): Its poison is 60% stronger.
+- **Brood**: Its wards last 5 seconds longer.
+  - **Spitting Juju**: Each spit gives 1 Mojo.
+    - **Mastery** (level 10): Each spit gives 2 Mojo.
+  - **Spreading Venom**: An enemy that dies poisoned by it passes the poison left to the closest enemy within 400.
+    - **Mastery** (level 10): It passes the poison to the 2 closest enemies.
 
 ### E - Movement
 
@@ -112,17 +190,56 @@ take **56→177** damage. Cooldown 11.5→10.7 s.
 
 Before you arrive, enemies within 380 of the spot are pulled in (not bosses); the enemies hit there are hexed for 0.7→0.9 seconds.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Far Walk**: You walk up to 900 instead of 650.
+  - **Snare Juju**: Every enemy it pulls gives 3 Mojo.
+    - **Mastery** (level 10): Every enemy it pulls gives 6 Mojo.
+  - **Swift Spirit**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
+- **Wide Snare**: It pulls enemies within 570 instead of 380.
+  - **Deep Snare**: Its hexes last 50% longer.
+    - **Mastery** (level 10): Its hexes last twice as long.
+  - **Crushing Snare**: The hit where you arrive deals 50% more damage.
+    - **Mastery** (level 10): The hit where you arrive deals 100% more damage.
+
 #### Effigy Step
 
 <img src="images/btnvoodoolounge.png" width="40" alt="Effigy Step"> *Voodoo · cooldown 11.5→10.7 s*
 
 The arrival hits as usual. Instead of the hit where you leave, a voodoo doll stays there: 2 seconds later it bursts, dealing 56→177 damage to every enemy within 300 of it.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Big Effigy**: The doll bursts within 450 instead of 300.
+  - **Swift Effigy**: The doll bursts after 1 second instead of 2.
+    - **Mastery** (level 10): The doll bursts after 0.5 seconds.
+  - **Heavy Effigy**: The doll deals 50% more damage.
+    - **Mastery** (level 10): The doll deals 100% more damage.
+- **Far Walk**: You walk up to 900 instead of 650.
+  - **Walking Juju**: Each cast gives 15 more Mojo.
+    - **Mastery** (level 10): Each cast gives 30 more Mojo.
+  - **Swift Spirit**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
+
 #### Plague of Toads
 
 <img src="images/btnacidbomb.png" width="40" alt="Plague of Toads"> *Venom · cooldown 11.5→10.7 s*
 
 The hits are poison, and 5 toads hop out from where you arrive; each pops after 320, poisoning enemies within 150 for 50% of the damage.
+
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **More Toads**: 8 toads hop out instead of 5.
+  - **Fat Toads**: The toads pop within 225 instead of 150.
+    - **Mastery** (level 10): The toads pop within 300.
+  - **Toxic Toads**: Each toad poisons for 100% of the damage instead of 50%.
+    - **Mastery** (level 10): Each toad poisons for 150% of the damage.
+- **Far Walk**: You walk up to 900 instead of 650.
+  - **Walking Juju**: Each cast gives 15 more Mojo.
+    - **Mastery** (level 10): Each cast gives 30 more Mojo.
+  - **Swift Spirit**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
 
 ### D - Defense
 
@@ -135,17 +252,56 @@ Cooldown 15.25→14.1 s.
 
 The enemies hit are hexed for 1.3→1.5 seconds.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Wide Shroud**: The burst reaches 450 instead of 300.
+  - **Deep Shroud**: Its hexes last 50% longer.
+    - **Mastery** (level 10): Its hexes last twice as long.
+  - **Second Shroud**: When the form ends, the burst comes again at 50% damage (and hexes again).
+    - **Mastery** (level 10): The second burst deals full damage.
+- **Thick Spirit**: You take 15% less damage on top in the form.
+  - **Long Form**: The form lasts 2 seconds longer.
+    - **Mastery** (level 10): The form lasts 4 seconds longer.
+  - **Quick Form**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
+
 #### Vengeful Spirits
 
 <img src="images/btnspiritofvengeance.png" width="40" alt="Vengeful Spirits"> *Voodoo · cooldown 15.25→14.1 s*
 
 The burst is Voodoo. When the form ends, the spirits take revenge: enemies within 300 take 100% of the damage you took in the form.
 
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Vengeance**: The revenge deals 150% of the damage you took instead of 100%.
+  - **Wide Revenge**: The revenge reaches 450 instead of 300.
+    - **Mastery** (level 10): The revenge reaches 600.
+  - **Spirit Juju**: When the form ends you gain 30 Mojo.
+    - **Mastery** (level 10): You gain 60 Mojo.
+- **Thick Spirit**: You take 15% less damage on top in the form.
+  - **Long Form**: The form lasts 2 seconds longer.
+    - **Mastery** (level 10): The form lasts 4 seconds longer.
+  - **Quick Form**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
+
 #### Plague Cloud
 
 <img src="images/btnplaguecloud.png" width="40" alt="Plague Cloud"> *Venom · cooldown 15.25→14.1 s*
 
 The burst is poison, and a cloud follows you while it lasts: every second, enemies within 300 are poisoned for another 25% of the burst.
+
+Upgrade paths (pick one at level 3, then one of its two at level 6):
+
+- **Thick Cloud**: The cloud poisons for 40% of the burst every second instead of 25%.
+  - **Wide Cloud**: The cloud reaches 450 instead of 300.
+    - **Mastery** (level 10): The cloud reaches 600.
+  - **Fast Acting**: Its poison works in 2 seconds instead of 4 (the same damage, sooner).
+    - **Mastery** (level 10): Its poison works in 1 second.
+- **Thick Spirit**: You take 15% less damage on top in the form.
+  - **Long Form**: The form lasts 2 seconds longer.
+    - **Mastery** (level 10): The form lasts 4 seconds longer.
+  - **Quick Form**: Its cooldown is 25% shorter.
+    - **Mastery** (level 10): Its cooldown is 40% shorter.
 
 ### R - Ultimate
 
@@ -158,11 +314,29 @@ Casting it again replaces your area. Cooldown 52.5 s.
 
 Each pulse hexes them for 0.6 seconds.
 
+Upgrade paths (pick one at level 2, then one of its two at level 3):
+
+- **Wide Storm**: Its area is 30% bigger.
+  - **Long Storm**: Lasts 3 seconds longer.
+  - **Vortex**: Each pulse pulls the enemies inside 80 toward the middle (not bosses).
+- **Thunder Hex**: Its pulses deal 50% more damage.
+  - **Storm Juju**: Each pulse gives 10 Mojo.
+  - **Frog Rain**: Each pulse hexes for 1.2 seconds instead of 0.6.
+
 #### Big Bad Voodoo
 
 <img src="images/btnbigbadvoodoospell.png" width="40" alt="Big Bad Voodoo"> *Voodoo · cooldown 52.5 s, range 900*
 
 The pulses are Voodoo: half now, half a curse that bursts around each enemy.
+
+Upgrade paths (pick one at level 2, then one of its two at level 3):
+
+- **Wide Voodoo**: Its area is 30% bigger.
+  - **Long Voodoo**: Lasts 3 seconds longer.
+  - **Voodoo Dance**: The area moves with you.
+- **Bigger Voodoo**: Its pulses deal 50% more damage.
+  - **Voodoo Juju**: Each pulse gives 10 Mojo.
+  - **Swift Voodoo**: Its curses burst after 1 second instead of 2.
 
 #### Locust Plague
 
@@ -170,9 +344,19 @@ The pulses are Voodoo: half now, half a curse that bursts around each enemy.
 
 The pulses are poison.
 
+Upgrade paths (pick one at level 2, then one of its two at level 3):
+
+- **Wide Swarm**: Its area is 30% bigger.
+  - **Long Swarm**: Lasts 3 seconds longer.
+  - **Following Swarm**: The area moves with you.
+- **Hungry Swarm**: Its pulses deal 50% more damage.
+  - **Swarm Juju**: Each pulse gives 10 Mojo.
+  - **Epidemic**: An enemy that dies poisoned by it passes the poison left to the closest enemy within 400.
+
 ## Tips
 
 - Hex is your safety: a Hex bolt or Hex Shroud stops a pack before it reaches you.
 - Voodoo rewards packed enemies. Curse the middle of a group (Spirit Snare's pull pairs well with it if you mix builds).
 - Venom does the most damage in total, but late: start poisoning before the fight gets close.
 - Watch the Mojo bar: a full bar on your ultimate or ward doubles it up with a Fetish.
+- His 15 own relics are on the [Relics](Relics) page.
