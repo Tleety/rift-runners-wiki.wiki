@@ -39,4 +39,4 @@ Each hero page lists every skill with its numbers at level 1 and level 10, its c
 ## Relics per hero
 
 Besides the relics any hero can get, every hero has their own (Wanderer 17, Frostfire Magus 17, Gravecaller 20,
-Blood Knight 16, Ranger 15, Paladin 15). See [Relics](Relics).
+Blood Knight 16, Ranger 15, Paladin 21). See [Relics](Relics).

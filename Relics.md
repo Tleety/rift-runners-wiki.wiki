@@ -4,7 +4,7 @@
 
 Relics are permanent powerups for the rest of the run. They never take an inventory slot: they show as icons at the
 top left of the screen (hover one for its effect; an icon lights up while its relic is working and shows stacks or charges).
-There are 148 relics: 45 for any hero, 3 co-op relics and 100 that belong to one hero.
+There are 154 relics: 45 for any hero, 3 co-op relics and 106 that belong to one hero.
 
 **Where relics come from**
 
@@ -238,6 +238,12 @@ Only offered to the [Paladin](Heroes-Paladin).
 | <img src="images/btnpriest.png" width="32" alt="Twin Virtues"> **Twin Virtues** | - | Your aura also has the effect of your second biggest build, at 50% strength. |
 | <img src="images/btnarcanitearmor.png" width="32" alt="Oathkeeper"> **Oathkeeper** | An ultimate | While your ultimate (Avatar of Light, Holy Banner or Wrath of Heaven) is active, your regular skills' cooldowns recover 50% faster. |
 | <img src="images/btnhornoffog.png" width="32" alt="Herald's Horn"> **Herald's Horn** | - | Your aura reaches 50% farther. |
+| <img src="images/btnlightningshield.png" width="32" alt="Chain of Judgement"> **Chain of Judgement** | Judgement | When your skills hit a Judged enemy, every other Judged enemy within 400 takes 30% of that hit too. |
+| <img src="images/btnspiritofvengeance.png" width="32" alt="Wrathful Mercy"> **Wrathful Mercy** | Mercy | Every heal your skills give also hits the enemy nearest the healed hero (within 600) for 50% of the heal. |
+| <img src="images/btnorcmeleeupthree.png" width="32" alt="Twin Hammers"> **Twin Hammers** | Hammer of Valor or Hammer of Judgement | Your hammers strike twice: the slam repeats, or the hammer is thrown again, 0.5 seconds later for 60% damage. |
+| <img src="images/btnscrollofhealing.png" width="32" alt="Hallowed Ground"> **Hallowed Ground** | Consecration | Enemies on your holy ground take 25% more damage from your skills and are Judged while they stand on it. |
+| <img src="images/btnsunkey.png" width="32" alt="Dawnbringer"> **Dawnbringer** | Holy Light | The bolt bounces on to 2 more enemies (each within 500 of the last), hitting and healing again at each. |
+| <img src="images/btnstarwand.png" width="32" alt="Exaltation"> **Exaltation** | - | A skill cast at full Faith also deals 2x damage with its hits in the next 1.5 seconds. |
 
 ## Locked relics
 
