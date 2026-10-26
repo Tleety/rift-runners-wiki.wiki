@@ -11,13 +11,13 @@ Every cleared room pays Shards to every hero in the run, times the floor number:
 
 | Room | Shards |
 |---|---|
-| Combat | 1 x floor |
-| Elite | 2 x floor |
-| Miniboss | 5 x floor |
-| Boss | 10 x floor |
+| Combat | 1.5 x floor |
+| Elite | 3 x floor |
+| Miniboss | 7.5 x floor |
+| Boss | 15 x floor |
 
-A full floor 1 pays 22-23 Shards (plus 1 per elite room), floor 2 twice that, floor 3 three times. Shards are saved as soon as you earn them,
-so a run that ends early still keeps them. On [Medium](Run-and-Rooms#difficulty) every clear pays 25% more, in Hard Mode 50% more (rounded).
+Half Shards carry over to the next clear, so nothing is lost. A full floor 1 pays about 34 Shards (plus 1.5 per elite room), floor 2 twice that, floor 3 three times. Shards are saved as soon as you earn them,
+so a run that ends early still keeps them. On [Medium](Run-and-Rooms#difficulty) every clear pays 25% more, in Hard Mode 50% more.
 
 ## The shop
 
