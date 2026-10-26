@@ -144,17 +144,18 @@ Gold comes from Cash rewards, Fortune, Bounty, Lucky Chest and Greedy Idol, and 
 
 | Room of the run | Enemy life | Enemy damage |
 |---|---|---|
-| Floor 1, room 1 | 85% | 78% |
-| Floor 1, room 5 (first miniboss) | 130% | 130% |
-| Floor 1, boss | 187% | 155% |
-| Floor 2, boss | 385% | 221% |
-| Floor 3, boss | 793% | 315% |
-| Floor 4, miniboss | 2604% | 662% |
-| Floor 4, boss | 8552% | 1392% |
-| Floor 5, boss | 92250% | 6159% |
+| Floor 1, room 1 | 211% | 136% |
+| Floor 1, room 5 (first miniboss) | 325% | 228% |
+| Floor 1, boss | 467% | 272% |
+| Floor 2, boss | 1116% | 419% |
+| Floor 3, boss | 2669% | 646% |
+| Floor 4, miniboss | 9445% | 1414% |
+| Floor 4, boss | 33418% | 3094% |
+| Floor 5, boss | 418356% | 14824% |
 
-After the first miniboss, life grows 7.5% and damage 3.6% per room, compounding. After the floor 3 boss it gets much
-steeper: every room adds another 18% life and 12% damage on top, also compounding. Creeps also step up one tier per floor
+After the first miniboss, life grows 7.5% and damage 3.6% per room, compounding. From floor 2 on every room adds another
+1.5% life and 0.8% damage on top, and after the floor 3 boss it gets much steeper: every room adds another 18% life and
+12% damage, also compounding. Creeps also step up one tier per floor
 and once more after each miniboss (elites one tier higher still). Bosses have 5 times the life of their base unit on top.
 
 ## Difficulty
@@ -165,8 +166,8 @@ There are three difficulties. From the first room on, they multiply the life and
 | Difficulty | Unlocked by | Enemy life | Enemy damage | Shards |
 |---|---|---|---|---|
 | Normal | always | 1x | 1x | 1x |
-| Medium | beating the **floor 2 boss** once | 1.6x | 1.3x | +25% |
-| **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 2.5x | 1.75x | +50% |
+| Medium | beating the **floor 2 boss** once | 1.5x | 1.3x | +25% |
+| **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 2.25x | 1.6x | +50% |
 
 Quick runs don't unlock anything; unlocking Hard also opens Medium. The **Difficulty** button on the hero pick steps through
 the difficulties the clicking player has unlocked (Normal, Medium, Hard, back to Normal). The choice is for the whole party,
