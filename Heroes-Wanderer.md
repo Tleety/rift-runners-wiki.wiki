@@ -310,8 +310,8 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 - **Monsoon**: The rain follows you.
   - **Downpour**: It lasts twice as long.
   - **Pinned Field**: Enemies inside are slowed.
-- **Colossus**: One giant blade falls instead, dealing 250 damage within 300 and stunning for 1.5 seconds. It sticks like any blade.
-  - **Colossal Blade**: When Recalled, the giant blade counts as 5 blades.
+- **Colossus**: One giant blade falls instead, dealing 250 damage within 300 and stunning for 1.5 seconds. It sticks like any blade; Recalled, it deals that damage again to every enemy within 250 of its way back.
+  - **Colossal Blade**: The Recalled giant blade deals 100% more damage and counts as 5 blades for everything that counts them.
   - **Earthsplitter**: Its landing sends out a shockwave that hits enemies up to 700 away for 50% damage.
 
 #### Thousand Roads
