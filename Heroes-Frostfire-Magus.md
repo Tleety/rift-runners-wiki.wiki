@@ -1,4 +1,4 @@
-Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus) · [Gravecaller](Heroes-Gravecaller) · [Blood Knight](Heroes-Blood-Knight) · [Ranger](Heroes-Ranger)
+Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus) · [Gravecaller](Heroes-Gravecaller) · [Blood Knight](Heroes-Blood-Knight) · [Ranger](Heroes-Ranger) · [Paladin](Heroes-Paladin)
 
 # Frostfire Magus
 

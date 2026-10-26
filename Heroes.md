@@ -2,7 +2,7 @@
 
 *Map version 1.6*
 
-Five heroes, each with their own resource, an innate passive and three builds. Pick one at the start of every run from
+Six heroes, each with their own resource, an innate passive and three builds. Pick one at the start of every run from
 3 random cards (only unlocked heroes are offered). In co-op every player gets a different hero while there are enough to go round.
 
 | Hero | Plays as | Resource | Innate | Builds | Starting life | Attack | Availability |
@@ -12,6 +12,7 @@ Five heroes, each with their own resource, an innate passive and three builds. P
 | <img src="images/btnnecromancer.png" width="32" alt="Gravecaller"> [Gravecaller](Heroes-Gravecaller) | Frail necromancer with an undead army | Souls | <img src="images/btnsoulgem.png" width="24" alt="Soul Harvest"> Soul Harvest | Legion, Reaper, Golem | 350 | Ranged | 60 Shards |
 | <img src="images/btnarthas.png" width="32" alt="Blood Knight"> [Blood Knight](Heroes-Blood-Knight) | Tough melee knight who pays life for power | Life (Bloodrage, bleeds) | <img src="images/pasbtnvampiricaura.png" width="24" alt="Bloodrage"> Bloodrage | Leech, Bleed, Low Life | 635 | Melee | 60 Shards |
 | <img src="images/btnbansheeranger.png" width="32" alt="Ranger"> [Ranger](Heroes-Ranger) | Archer who hits hardest standing still | Focus | <img src="images/pasbtntrueshot.png" width="24" alt="Steady Aim"> Steady Aim | Marksman, Volley, Trapper | 400 | Ranged | Free |
+| <img src="images/btnheropaladin.png" width="32" alt="Paladin"> [Paladin](Heroes-Paladin) | Holy knight who heals, buffs allies or weakens enemies | Faith | <img src="images/pasbtndevotion.png" width="24" alt="Paladin's Aura"> Paladin's Aura | Mercy, Valor, Judgement | 610 | Melee | Free |
 
 Locked heroes are bought in the [Shard Shop](Shard-Shop).
 
@@ -32,9 +33,9 @@ Locked heroes are bought in the [Shard Shop](Shard-Shop).
   double damage, ...). A skill's button gets a bronze border with its first path, silver with its second and gold once mastered. Every hero has them.
 - **Hero levels** come from clearing rooms and only raise your stats (life, attack, attack speed).
 
-Each hero page lists every skill with its numbers at level 1 and level 10, its cooldown and all its upgrade paths.
+Each hero page lists every skill with its numbers at level 1 and level 10, its cooldown and all its upgrade paths (the Paladin has none yet).
 
 ## Relics per hero
 
 Besides the relics any hero can get, every hero has their own (Wanderer 16, Frostfire Magus 17, Gravecaller 20,
-Blood Knight 16, Ranger 15). See [Relics](Relics).
+Blood Knight 16, Ranger 15; the Paladin has none yet). See [Relics](Relics).

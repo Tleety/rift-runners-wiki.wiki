@@ -9,7 +9,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 ## How a run goes
 
 1. **Pick a hero** from three random cards: the [Wanderer](Heroes-Wanderer), [Frostfire Magus](Heroes-Frostfire-Magus),
-   [Gravecaller](Heroes-Gravecaller), [Blood Knight](Heroes-Blood-Knight) or [Ranger](Heroes-Ranger).
+   [Gravecaller](Heroes-Gravecaller), [Blood Knight](Heroes-Blood-Knight), [Ranger](Heroes-Ranger)
+   or [Paladin](Heroes-Paladin).
 2. **Learn your first skill**, then step onto a portal.
 3. **Clear rooms.** Every room is a fresh arena full of enemies. When it is clear you get the reward its portal promised
    (New Ability, Upgrade Ability, Relic, Supplies or Cash), and new portals show what the next rooms offer.

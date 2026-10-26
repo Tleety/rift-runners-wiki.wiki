@@ -7,6 +7,7 @@
   - [Gravecaller](Heroes-Gravecaller)
   - [Blood Knight](Heroes-Blood-Knight)
   - [Ranger](Heroes-Ranger)
+  - [Paladin](Heroes-Paladin)
 - [Relics](Relics)
 - [Consumables](Consumables)
 - [Runs & Rooms](Run-and-Rooms)
