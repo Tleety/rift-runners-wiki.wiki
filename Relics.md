@@ -261,7 +261,7 @@ Only offered to the [Witch Doctor](Heroes-Witch-Doctor).
 | <img src="images/btnshamanclaws.png" width="32" alt="Pin Cushion"> **Pin Cushion** | Voodoo | Your curse bursts also curse every enemy they hit, for 30% of the burst (those curses don't spread again). |
 | <img src="images/btnbonechimes.png" width="32" alt="Juju Bones"> **Juju Bones** | Voodoo | An enemy killed by one of your curse bursts bursts too: enemies within 250 take 20% of its max life. |
 | <img src="images/btnenvenomedspear.png" width="32" alt="Viper Fang"> **Viper Fang** | Venom | Your attack hits also poison the enemy for 60% of their damage. |
-| <img src="images/btnpotiongreen.png" width="32" alt="Venom Sac"> **Venom Sac** | Venom | Your poison works twice as fast: the same damage in half the time. |
+| <img src="images/btnpotiongreen.png" width="32" alt="Venom Sac"> **Venom Sac** | Venom | Your poison stacks deal 50% more damage. |
 | <img src="images/btnorbofvenom.png" width="32" alt="Rot Gut"> **Rot Gut** | Venom | An enemy that dies poisoned by you bursts: enemies within 250 are poisoned for 10% of its max life. |
 | <img src="images/btnmaskofdeath.png" width="32" alt="Loa Mask"> **Loa Mask** | - | While a Loa possesses you, each of your attack hits gives back 6 Mojo, so the possession lasts longer. |
 | <img src="images/btnbagofdust.png" width="32" alt="Mojo Bag"> **Mojo Bag** | - | You gain 50% more Mojo from everything. |

@@ -8,7 +8,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 > A troll witch doctor who curses from afar.
 
-His casts and hits build **Mojo**; at full, a Loa **possesses** him for a few seconds: he attacks and recovers faster, and every skill lashes out with spirit bolts. Every slot has the same skill in three builds: Hex (freezes enemies; heroes attacking them gain shields), Voodoo (curses that burst on their neighbours) and Venom (poison that grows the longer it lasts).
+His casts and hits build **Mojo**; at full, a Loa **possesses** him for a few seconds: he attacks and recovers faster, and every skill lashes out with spirit bolts. Every slot has the same skill in three builds: Hex (freezes enemies; heroes attacking them gain shields), Voodoo (curses that burst on their neighbours) and Venom (poison stacks that never run out).
 
 | | |
 |---|---|
@@ -50,9 +50,9 @@ Mix them freely.
   the shield fades 5 seconds after the last such hit. Minions' hits shield their hero.
 - **Voodoo** is explosive area damage. It deals 50% of a hit at once; the rest is a **curse** that bursts 2 seconds later on every enemy within 220 of the cursed one
   (even if it died meanwhile), so packed enemies take more.
-- **Venom** is for long fights. It turns a hit into **poison**: 120% of its damage over 4 seconds. Poison from the same skill adds up on an enemy (the 4 seconds start over).
-  **The longer an enemy stays poisoned, the more its poison deals: 3% more every second, up to +45%** (after 15 seconds); it starts over once all
-  poison on it runs out. A green number over a poisoned enemy shows the poison damage still to come, then the bonus it has built up.
+- **Venom** is for long fights. A Venom hit deals no damage itself: it adds **poison stacks**, 1 for every 10 damage of the hit (rounded down).
+  **Every stack deals 1 damage a second until the enemy dies.** Stacks never run out and have no cap, so the longer an enemy lives, the more
+  poison it carries. A green number over a poisoned enemy shows its stacks.
 
 ## Skills
 
@@ -107,15 +107,15 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnpoisonsting.png" width="40" alt="Toxic Bolt"> *Venom · cooldown 4.75→4.36 s, range 700*
 
-Its hits are poison (62→197 over 4 seconds).
+Its hits are poison: **5→16** stacks each.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
-- **Virulent**: Its poison is 30% stronger.
-  - **Fast Acting**: Its poison works in 2 seconds instead of 4 (the same damage, sooner).
-    - **Mastery** (level 10): Its poison works in 1 second.
-  - **Epidemic**: An enemy that dies poisoned by it passes the poison left to the closest enemy within 400.
-    - **Mastery** (level 10): It passes the poison to the 2 closest enemies.
+- **Virulent**: Its hits add 30% more poison stacks.
+  - **Fast Acting**: Its hits also deal 50% of their damage at once (besides the poison stacks).
+    - **Mastery** (level 10): Its hits also deal 100% of their damage at once.
+  - **Epidemic**: An enemy that dies poisoned by it passes its poison stacks to the closest enemy within 400.
+    - **Mastery** (level 10): It passes the stacks to the 2 closest enemies.
 - **Barbed Bolt**: The bolt jumps on 2 more times.
   - **Toxic Juju**: Every enemy it hits gives 4 Mojo.
     - **Mastery** (level 10): Every enemy it hits gives 8 Mojo.
@@ -169,20 +169,20 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 <img src="images/btnserpentward.png" width="40" alt="Serpent Ward"> *Venom · cooldown 11.5→10.7 s, range 800*
 
-It spits poison at the 2 closest enemies instead, 13→41 over 4 seconds each.
+It spits poison at the 2 closest enemies instead, **1→3** stacks each.
 
 Upgrade paths (pick one at level 3, then one of its two at level 6):
 
 - **Hydra**: It spits at the 3 closest enemies.
   - **Rapid Spit**: It shoots 30% faster.
     - **Mastery** (level 10): It shoots 60% faster.
-  - **Coiled Venom**: Its poison is 30% stronger.
-    - **Mastery** (level 10): Its poison is 60% stronger.
+  - **Coiled Venom**: Its spits add 30% more poison stacks.
+    - **Mastery** (level 10): Its spits add 60% more poison stacks.
 - **Brood**: Its wards last 5 seconds longer.
   - **Spitting Juju**: Each spit gives 1 Mojo.
     - **Mastery** (level 10): Each spit gives 2 Mojo.
-  - **Spreading Venom**: An enemy that dies poisoned by it passes the poison left to the closest enemy within 400.
-    - **Mastery** (level 10): It passes the poison to the 2 closest enemies.
+  - **Spreading Venom**: An enemy that dies poisoned by it passes its poison stacks to the closest enemy within 400.
+    - **Mastery** (level 10): It passes the stacks to the 2 closest enemies.
 
 ### E - Movement
 
@@ -300,8 +300,8 @@ Upgrade paths (pick one at level 3, then one of its two at level 6):
 - **Thick Cloud**: The cloud poisons for 40% of the burst every second instead of 25%.
   - **Wide Cloud**: The cloud reaches 450 instead of 300.
     - **Mastery** (level 10): The cloud reaches 600.
-  - **Fast Acting**: Its poison works in 2 seconds instead of 4 (the same damage, sooner).
-    - **Mastery** (level 10): Its poison works in 1 second.
+  - **Fast Acting**: Its hits also deal 50% of their damage at once (besides the poison stacks).
+    - **Mastery** (level 10): Its hits also deal 100% of their damage at once.
 - **Thick Spirit**: You take 15% less damage on top in the form.
   - **Long Form**: The form lasts 2 seconds longer.
     - **Mastery** (level 10): The form lasts 4 seconds longer.
@@ -356,12 +356,12 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
   - **Following Swarm**: The area moves with you.
 - **Hungry Swarm**: Its pulses deal 50% more damage.
   - **Swarm Juju**: Each pulse gives 10 Mojo.
-  - **Epidemic**: An enemy that dies poisoned by it passes the poison left to the closest enemy within 400.
+  - **Epidemic**: An enemy that dies poisoned by it passes its poison stacks to the closest enemy within 400.
 
 ## Tips
 
 - Hex is your safety: a Hex bolt or Hex Shroud stops a pack before it reaches you, and keeping a boss hexed keeps your melee allies shielded.
 - Voodoo rewards packed enemies. Curse the middle of a group (Spirit Snare's pull pairs well with it if you mix builds).
-- Venom wins long fights: keep the poison on a boss without a break so its bonus keeps climbing.
+- Venom wins long fights: start stacking a boss early, since every stack keeps working until it dies. Against packs that die fast, Fast Acting or another build does more.
 - Keep casting: possession comes faster, and every cast while possessed sends more spirit bolts.
 - His 15 own relics are on the [Relics](Relics) page.
