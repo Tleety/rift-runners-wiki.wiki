@@ -13,7 +13,7 @@ Seven heroes, each with their own resource, an innate passive and three builds. 
 | <img src="images/btnarthas.png" width="32" alt="Blood Knight"> [Blood Knight](Heroes-Blood-Knight) | Tough melee knight who pays life for power | Life (Bloodrage, bleeds) | <img src="images/pasbtnvampiricaura.png" width="24" alt="Bloodrage"> Bloodrage | Leech, Bleed, Low Life | 635 | Melee | 60 Shards |
 | <img src="images/btnbansheeranger.png" width="32" alt="Ranger"> [Ranger](Heroes-Ranger) | Archer who hits hardest standing still | Focus | <img src="images/pasbtntrueshot.png" width="24" alt="Steady Aim"> Steady Aim | Marksman, Volley, Trapper | 400 | Ranged | Free |
 | <img src="images/btnheropaladin.png" width="32" alt="Paladin"> [Paladin](Heroes-Paladin) | Holy knight who heals, buffs allies or weakens enemies | Faith | <img src="images/pasbtndevotion.png" width="24" alt="Paladin's Aura"> Paladin's Aura | Mercy, Valor, Judgement | 610 | Melee | Free |
-| <img src="images/btnshadowhunter.png" width="32" alt="Witch Doctor"> [Witch Doctor](Heroes-Witch-Doctor) | Troll caster whose skills hex, curse or poison | Mojo (Fetishes) | <img src="images/btnwitchdoctor.png" width="24" alt="Mojo"> Mojo | Hex, Voodoo, Venom | 425 | Ranged | Free |
+| <img src="images/btnshadowhunter.png" width="32" alt="Witch Doctor"> [Witch Doctor](Heroes-Witch-Doctor) | Troll caster whose skills hex, curse or poison | Mojo (Loa possession) | <img src="images/btnwitchdoctor.png" width="24" alt="Mojo"> Mojo | Hex, Voodoo, Venom | 425 | Ranged | Free |
 
 Locked heroes are bought in the [Shard Shop](Shard-Shop).
 

@@ -8,7 +8,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 > A troll witch doctor who curses from afar.
 
-His casts and hits build **Mojo**; at full, his next skill plants a **Fetish** that casts it again. Every slot has the same skill in three builds: Hex (hits at once and freezes enemies), Voodoo (curses that burst on their neighbours) and Venom (stacking poison).
+His casts and hits build **Mojo**; at full, a Loa **possesses** him for a few seconds: he attacks and recovers faster, and every skill lashes out with spirit bolts. Every slot has the same skill in three builds: Hex (freezes enemies; heroes attacking them gain shields), Voodoo (curses that burst on their neighbours) and Venom (poison that grows the longer it lasts).
 
 | | |
 |---|---|
@@ -19,17 +19,18 @@ His casts and hits build **Mojo**; at full, his next skill plants a **Fetish** t
 
 ## Resource and innate
 
-<img src="images/btnwitchdoctor.png" width="32" alt="Mojo"> **Mojo** (innate, 0-100): every skill you cast gives 25, every auto attack hit 5. At full Mojo your next skill also plants a
-**Fetish** where it lands, and Mojo empties. 1 second later the Fetish casts the skill again from there, at 50% of its damage
-(with the full hex, curse or poison of its build).
+<img src="images/btnwitchdoctor.png" width="32" alt="Mojo"> **Mojo** (innate, 0-100): every skill you cast gives 25, every auto attack hit 5. At full Mojo a Loa
+**possesses** you for **6 seconds**: the bar turns purple and drains back to 0, and nothing fills it while it runs.
 
-Where each skill's Fetish stands and what it repeats:
+While **Possessed**:
 
-- **Q** bolt: at the target; it throws a new bolt at the closest enemy (it jumps too).
-- **W** ward: next to your ward; it plants a second ward (half damage; it doesn't count toward your 3 wards).
-- **E** walk: where you arrive; it repeats the arrival hit.
-- **D** form: where you changed; it repeats the burst.
-- **R** ultimate: in the area; it opens a second area there at half damage.
+- You attack **30% faster**, and your other skills' cooldowns run **30% faster** (not your ultimate's).
+- **Spirit Lash:** every skill you cast lashes out. A spirit bolt flies from where the skill lands to each of the **2 closest enemies within 600**,
+  dealing **25% of the skill's hit** the way its build lands (Hex: hexed for 0.5 seconds; Voodoo: half now, half a curse; Venom: poison).
+  A skill's hit is one bolt hit (Q), 3 ward shots (W), the arrival hit (E), the burst (D) or one pulse (R).
+
+Casting nonstop fills Mojo fast, and possession is when that pays off: the more you cast while it lasts, the more bolts fly.
+On the damage meter the bolts are listed as **Mojo**.
 
 ## Builds
 
@@ -44,10 +45,14 @@ Mix them freely.
 | D | a spirit form: a burst, then less damage taken | <img src="images/btnetherealformon.png" width="24" alt="Hex Shroud"> Hex Shroud | <img src="images/btnspiritofvengeance.png" width="24" alt="Vengeful Spirits"> Vengeful Spirits | <img src="images/btnplaguecloud.png" width="24" alt="Plague Cloud"> Plague Cloud |
 | R | a big area that pulses | <img src="images/btnwitchdoctormaster.png" width="24" alt="Hex Storm"> Hex Storm | <img src="images/btnbigbadvoodoospell.png" width="24" alt="Big Bad Voodoo"> Big Bad Voodoo | <img src="images/btnlocustswarm.png" width="24" alt="Locust Plague"> Locust Plague |
 
-- **Hex** deals its damage at once. **Hexed** enemies can't move, attack or cast (a frog sits on their head); minibosses and bosses are slowed instead.
-- **Voodoo** deals 50% of a hit at once; the rest is a **curse** that bursts 2 seconds later on every enemy within 220 of the cursed one
+- **Hex** is control that protects the party. It deals its damage at once. **Hexed** enemies can't move, attack or cast (a frog sits on their head); minibosses and bosses are slowed instead.
+  Every attack hit any hero of your party lands on a hexed enemy (or boss) **shields that hero for 3% of its max life**, up to 15%;
+  the shield fades 5 seconds after the last such hit. Minions' hits shield their hero.
+- **Voodoo** is explosive area damage. It deals 50% of a hit at once; the rest is a **curse** that bursts 2 seconds later on every enemy within 220 of the cursed one
   (even if it died meanwhile), so packed enemies take more.
-- **Venom** turns a hit into **poison**: 120% of its damage over 4 seconds. Poison from the same skill stacks on an enemy (the 4 seconds start over).
+- **Venom** is for long fights. It turns a hit into **poison**: 120% of its damage over 4 seconds. Poison from the same skill adds up on an enemy (the 4 seconds start over).
+  **The longer an enemy stays poisoned, the more its poison deals: 3% more every second, up to +45%** (after 15 seconds); it starts over once all
+  poison on it runs out. A green number over a poisoned enemy shows the poison damage still to come, then the bonus it has built up.
 
 ## Skills
 
@@ -355,8 +360,8 @@ Upgrade paths (pick one at level 2, then one of its two at level 3):
 
 ## Tips
 
-- Hex is your safety: a Hex bolt or Hex Shroud stops a pack before it reaches you.
+- Hex is your safety: a Hex bolt or Hex Shroud stops a pack before it reaches you, and keeping a boss hexed keeps your melee allies shielded.
 - Voodoo rewards packed enemies. Curse the middle of a group (Spirit Snare's pull pairs well with it if you mix builds).
-- Venom does the most damage in total, but late: start poisoning before the fight gets close.
-- Watch the Mojo bar: a full bar on your ultimate or ward doubles it up with a Fetish.
+- Venom wins long fights: keep the poison on a boss without a break so its bonus keeps climbing.
+- Keep casting: possession comes faster, and every cast while possessed sends more spirit bolts.
 - His 15 own relics are on the [Relics](Relics) page.
