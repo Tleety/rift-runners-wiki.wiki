@@ -8,7 +8,7 @@ Heroes: [Wanderer](Heroes-Wanderer) · [Frostfire Magus](Heroes-Frostfire-Magus)
 
 > A troll witch doctor who curses from afar.
 
-His casts and hits build **Mojo**; at full, a Loa **possesses** him for a few seconds: he attacks and recovers faster, and every skill lashes out with spirit bolts. Every slot has the same skill in three builds: Hex (freezes enemies; heroes attacking them gain shields), Voodoo (curses that burst on their neighbours) and Venom (poison stacks that never run out).
+His casts and hits build **Mojo**; at full, a Loa **possesses** him for a few seconds: his skills are ready again at once, he attacks faster, and every skill lashes out with spirit bolts. Every slot has the same skill in three builds: Hex (freezes enemies; heroes attacking them gain shields), Voodoo (curses that burst on their neighbours) and Venom (poison stacks that never run out).
 
 | | |
 |---|---|
@@ -24,7 +24,8 @@ His casts and hits build **Mojo**; at full, a Loa **possesses** him for a few se
 
 While **Possessed**:
 
-- You attack **30% faster**, and your other skills' cooldowns run **30% faster** (not your ultimate's).
+- **The Loa refreshes you:** when possession starts, all your skills come off cooldown at once (not your ultimate), including the one that filled the bar.
+- You attack **30% faster**.
 - **Spirit Lash:** every skill you cast lashes out. A spirit bolt flies from where the skill lands to each of the **2 closest enemies within 600**,
   dealing **25% of the skill's hit** the way its build lands (Hex: hexed for 0.5 seconds; Voodoo: half now, half a curse; Venom: poison).
   A skill's hit is one bolt hit (Q), 3 ward shots (W), the arrival hit (E), the burst (D) or one pulse (R).
