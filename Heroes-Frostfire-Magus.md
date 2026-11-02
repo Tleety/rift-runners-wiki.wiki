@@ -15,7 +15,7 @@ Fire spells build **Heat**, ice spells build **Cold**; every swing of the gauge 
 | Starting life | 375 (about +25 per level) |
 | Attack | Ranged |
 | Primary attribute | Intelligence |
-| Availability | Free from the start |
+| Availability | Locked: 60 Shards in the [Shard Shop](Shard-Shop) |
 
 ## Resource and innate
 

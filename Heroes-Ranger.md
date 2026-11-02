@@ -15,7 +15,7 @@ Standing still builds **Focus**, walking drains it. At full Focus her attacks fi
 | Starting life | 400 (about +25 per level) |
 | Attack | Ranged |
 | Primary attribute | Agility |
-| Availability | Free from the start |
+| Availability | Locked: 60 Shards in the [Shard Shop](Shard-Shop) |
 
 ## Resource and innate
 

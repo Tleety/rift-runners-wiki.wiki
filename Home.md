@@ -38,8 +38,8 @@ upgrade paths, relics and consumables until you fall. Then spend the Shards you 
 - In co-op, stand on a portal to vote for it. A fallen ally lies in a green circle: stand in it to revive them.
 - The in-game quest log (**F9**) has a short guide.
 
-New players: start with the **Wanderer** (fast melee) or the **Ranger** (stand still and shoot). Buy **Rerolls**,
-**Vitality** and **Recovery** early in the Shard Shop; the Gravecaller and Blood Knight cost 60 Shards each.
+New players: start with the **Blood Knight** (tough melee) or the **Paladin** (heals and shields). Buy **Rerolls**,
+**Vitality** and **Recovery** early in the Shard Shop; the Wanderer, Frostfire Magus and Ranger cost 60 Shards each.
 
 ## Pages
 

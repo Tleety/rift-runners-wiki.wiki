@@ -15,7 +15,7 @@ His skills cost **life**. The more life he is missing, the harder he hits (**Blo
 | Starting life | 635 (about +45 per level) |
 | Attack | Melee |
 | Primary attribute | Strength |
-| Availability | Locked: 60 Shards in the [Shard Shop](Shard-Shop) |
+| Availability | Free from the start |
 
 ## Resource and innate
 

@@ -15,7 +15,7 @@ Every skill raises his **Soul** cap; minions hold Souls while they live. Every s
 | Starting life | 350 (about +20 per level) |
 | Attack | Ranged |
 | Primary attribute | Intelligence |
-| Availability | Locked: 60 Shards in the [Shard Shop](Shard-Shop) |
+| Availability | Free from the start |
 
 ## Resource and innate
 

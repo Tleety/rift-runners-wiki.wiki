@@ -59,12 +59,16 @@ These buff whatever skill your hero has in that slot, for every hero.
 
 ### Heroes
 
-The Wanderer, Frostfire Magus, Ranger, Paladin and Witch Doctor are free. Two heroes have to be unlocked:
+The Gravecaller, Blood Knight, Paladin and Witch Doctor are free. Three heroes have to be unlocked:
 
 | Hero | Cost |
 |---|---|
-| <img src="images/btnnecromancer.png" width="32" alt="Gravecaller"> [Gravecaller](Heroes-Gravecaller) | 60 Shards |
-| <img src="images/btnarthas.png" width="32" alt="Blood Knight"> [Blood Knight](Heroes-Blood-Knight) | 60 Shards |
+| <img src="images/btnheroblademaster.png" width="32" alt="Wanderer"> [Wanderer](Heroes-Wanderer) | 60 Shards |
+| <img src="images/btnjaina.png" width="32" alt="Frostfire Magus"> [Frostfire Magus](Heroes-Frostfire-Magus) | 60 Shards |
+| <img src="images/btnbansheeranger.png" width="32" alt="Ranger"> [Ranger](Heroes-Ranger) | 60 Shards |
+
+Older profiles had the Gravecaller and Blood Knight locked instead: Shards spent on them come back the first time the
+profile loads (60 each), and the Wanderer, Frostfire Magus and Ranger have to be bought like for everyone else.
 
 ### Relics
 

@@ -15,7 +15,7 @@ Moving builds **Momentum**, standing still drains it. He can't be slowed. Every 
 | Starting life | 450 (about +30 per level) |
 | Attack | Melee |
 | Primary attribute | Agility |
-| Availability | Free from the start |
+| Availability | Locked: 60 Shards in the [Shard Shop](Shard-Shop) |
 
 ## Resource and innate
 
