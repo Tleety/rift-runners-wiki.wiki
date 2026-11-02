@@ -180,9 +180,9 @@ There are three difficulties. From the first room on, they multiply the life and
 | Medium | beating the **floor 2 boss** once | 1.2x | 1.04x | +25% |
 | **Hard** | beating the **floor 3 boss** once (every floor theme cleared) | 1.8x | 1.28x | +50% |
 
-**Normal eases the first floors.** Enemy life and damage start at 60% of the scaling table in the first room (about 40%
-easier) and rise evenly every room until they reach the full table at the **floor 3 boss** (the dragon): about 66% at the
-first miniboss, 72% at the floor 1 boss and 86% at the floor 2 boss. Medium and Hard don't ease.
+**Normal eases floor 1.** Enemy life and damage start at 60% of the scaling table in the first room (about 40%
+easier) and rise slowly to 65% at the first miniboss, then quickly (about 79% in room 7) back to the full table at the
+**floor 1 boss**. From there on Normal uses the full table. Medium and Hard don't ease.
 
 Quick runs don't unlock anything; unlocking Hard also opens Medium. The **Difficulty** button on the hero pick steps through
 the difficulties the clicking player has unlocked (Normal, Medium, Hard, back to Normal). The choice is for the whole party,
